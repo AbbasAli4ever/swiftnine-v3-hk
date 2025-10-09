@@ -43,7 +43,9 @@ export const LazyLoadingSection = (): JSX.Element => {
         </p>
 
         <div className="flex flex-col items-center gap-3 mt-8">
-          <Button className="h-auto px-6 py-3 bg-[#6d05fe] hover:bg-[#6d05fe]/90 rounded-xl shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] relative overflow-hidden">
+          <Button
+            onClick={() => window.open("https://wa.me/447848102776", "_blank")}
+            className="h-auto px-6 py-3 bg-[#6d05fe] hover:bg-[#6d05fe]/90 rounded-xl shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] relative overflow-hidden">
             <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
             <span className="relative font-semibold text-base leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
               CLAIM YOUR HK COMPANY NOW

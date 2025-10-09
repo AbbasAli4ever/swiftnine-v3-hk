@@ -37,7 +37,7 @@ export const Desktop = (): JSX.Element => {
               alt="Frame"
               src="/frame-12.svg"
             />
-            <div className="font-bold text-[#eeeeee] text-sm sm:text-base leading-tight whitespace-nowrap">
+            <div className="cursor-pointer font-bold text-[#eeeeee] text-sm sm:text-base leading-tight whitespace-nowrap" onClick={() => window.open("https://wa.me/447848102776", "_blank")}>
               Let Chat
             </div>
 

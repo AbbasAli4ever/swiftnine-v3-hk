@@ -42,10 +42,11 @@ export const NavBar = (): JSX.Element => {
           {/* Desktop actions */}
           <div className="hidden lg:flex items-center gap-3">
             <button
+              onClick={() => window.open("https://wa.me/447848102776", "_blank")}
               className="inline-flex items-center gap-2.5 px-6 py-2.5
-                         bg-[#6c04fd] hover:opacity-95 active:opacity-90
-                         rounded-lg overflow-hidden transition
-                         focus:outline-none focus:ring-2 focus:ring-white/40"
+             bg-[#6c04fd] hover:opacity-95 active:opacity-90
+             rounded-lg overflow-hidden transition cursor-pointer
+             focus:outline-none focus:ring-2 focus:ring-white/40"
             >
               <img className="w-6 h-[20px]" alt="Chat" src="/frame-12.svg" />
               <span className="font-semibold text-[#eeeeee] tracking-wide">
@@ -53,6 +54,7 @@ export const NavBar = (): JSX.Element => {
               </span>
               <span className="absolute -z-10 top-2.5 -left-14 w-[98px] h-[70px] rounded-[49px/35px] bg-[#d9d9d9] blur-[27px]" />
             </button>
+
           </div>
 
           {/* Mobile menu button */}
@@ -84,6 +86,7 @@ export const NavBar = (): JSX.Element => {
               className="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3
                          bg-[#6c04fd] rounded-lg overflow-hidden
                          focus:outline-none focus:ring-2 focus:ring-white/40"
+              onClick={() => window.open("https://wa.me/447848102776", "_blank")}
             >
               <img className="w-6 h-[20px]" alt="Chat" src="/frame-12.svg" />
               <span className="font-semibold text-[#eeeeee] tracking-wide">
