@@ -1,0 +1,134 @@
+import React, { useEffect, useRef } from "react";
+import { Badge } from "../../../../components/ui/badge";
+import { Button } from "../../../../components/ui/button";
+import gsap from "gsap";
+
+const featureBadges = [
+  { icon: "✓", text: "PayPal with 6% Dispute Rate" },
+  { icon: "✓", text: "Airwallex + Payoneer" },
+  { icon: "✓", text: "VIP Account Managers" },
+];
+
+export const HeroSection = (): JSX.Element => {
+  const illustrationRef = useRef<HTMLImageElement>(null);
+  const mobileIllustrationRef = useRef<HTMLImageElement>(null);
+
+  useEffect(() => {
+    const animate = (el: HTMLImageElement | null) => {
+      if (!el) return;
+
+      gsap.fromTo(
+        el,
+        { opacity: 0, scale: 0.95, y: 20 },
+        {
+          opacity: 1,
+          scale: 1,
+          y: 0,
+          duration: 1.5,
+          ease: "power3.out",
+          delay: 0.3,
+        }
+      );
+
+      gsap.to(el, {
+        y: -10,
+        repeat: -1,
+        yoyo: true,
+        ease: "sine.inOut",
+        duration: 3,
+      });
+    };
+
+    animate(illustrationRef.current);
+    animate(mobileIllustrationRef.current);
+  }, []);
+
+  return (
+    <section className="relative flex flex-col items-center justify-center w-full gap-8 px-4 py-12 md:px-8 lg:px-0 md:py-16">
+      {/* Background Light */}
+      <img
+        className="absolute mt-[-15%] left-0 w-full object-cover opacity-70 blur-[66px] backdrop-blur-[100px]"
+        alt="Light"
+        src="/bgse.png"
+      />
+
+      {/* Floating Illustration */}
+      <img
+        ref={illustrationRef}
+        className="hidden lg:block relative w-[100%] max-w-none sm:w-full sm:max-w-[1000px] md:max-w-[100%] h-auto object-contain mx-auto"
+        alt="Illustration"
+        src="/illustration.svg"
+      />
+      <img
+        ref={mobileIllustrationRef}
+        className="block lg:hidden relative w-[100%] max-w-none sm:w-full sm:max-w-[1000px] md:max-w-[100%] h-auto object-contain mx-auto"
+        alt="MIllustration"
+        src="/Millustration.svg"
+      />
+
+      <div className="relative flex flex-col items-center w-full gap-14 max-w-7xl">
+        {/* Top Badge */}
+        <div className="flex flex-col items-center w-full gap-6">
+          <Badge className="inline-flex items-center justify-center gap-2.5 px-4 py-1.5 bg-[#ffffff0f] rounded-full h-auto text-center text-sm md:text-base hover:bg-[#ffffff0f]">
+            <div className="relative w-[20px] h-[20px] md:w-[26px] md:h-[26px] bg-[#6c04fd4c] rounded-full overflow-hidden">
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-2.5 h-2.5 md:w-3 md:h-3 bg-[#6c04fd] rounded-md" />
+            </div>
+
+            <span className="font-normal leading-6 text-center text-white">
+              1,000+ Stores Processing Millions Monthly Through Our HK Setups
+            </span>
+          </Badge>
+
+          {/* Headline + Description */}
+          <div className="flex flex-col items-center w-full gap-5 px-2">
+            <h1
+              className="text-[40px] sm:text-[48px] md:text-[64px] lg:text-[78px] leading-tight md:leading-[80px] lg:leading-[90px] font-bold text-center tracking-tight bg-clip-text text-transparent"
+              style={{
+                backgroundImage:
+                  "radial-gradient(50% 50% at 49% 13%, #b171ff 0%, #ffffff 100%)",
+                WebkitBackgroundClip: "text",
+                WebkitTextFillColor: "transparent",
+              }}
+            >
+              BANNED BY PAYPAL?
+              <br />
+              HELD BY STRIPE?
+            </h1>
+
+            <p className="text-center text-[#99a0ad] text-sm sm:text-lg md:text-xl leading-6 sm:leading-7 md:leading-[33px] px-2 max-w-2xl">
+              Get Hong Kong Payment Processing Setup and HK company in 7 days
+              <br />
+              and scale your business without limits or bans ever.
+            </p>
+
+            {/* Feature Badges */}
+            <div className="flex flex-wrap justify-center w-full gap-3 sm:gap-4">
+              {featureBadges.map((badge, index) => (
+                <Badge
+                  key={index}
+                  variant="secondary"
+                  className="inline-flex items-center gap-2 py-1 px-2 md:px-3 md:py-2 bg-[#1d1c20b2] rounded-xl text-sm sm:text-base backdrop-blur-[2px] text-white"
+                >
+                  <span className="text-green-400">{badge.icon}</span>
+                  <span className="whitespace-nowrap">{badge.text}</span>
+                </Badge>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* CTA */}
+        <div className="flex flex-col items-center w-full gap-4 px-4">
+          <Button className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#6d05fe] rounded-xl text-white text-sm sm:text-base font-semibold relative overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] hover:bg-[#6d05fe] backdrop-blur-[6px]">
+            <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
+            <span className="relative z-10">CLAIM YOUR HK COMPANY NOW</span>
+          </Button>
+
+          <p className="px-2 text-sm leading-5 text-center text-zinc-400">
+            🔒 Secure Setup • 💳 Card or Bank Transfer • ⚡ 7-Day Delivery
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+};

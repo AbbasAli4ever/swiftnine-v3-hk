@@ -1,0 +1,60 @@
+import React from "react";
+import { Button } from "../../../../components/ui/button";
+
+export const LazyLoadingSection = (): JSX.Element => {
+  return (
+    <section
+      className="relative w-full overflow-hidden bg-cover bg-center bg-no-repeat mt-52 mb-52 rounded-[17px]"
+      style={{ backgroundImage: "url(/div-lazy-background-image.png)" }}
+    >
+      <div className="absolute top-[-9.66%] left-[-5.32%] w-[110.64%] h-[31.46%] opacity-50 flex items-start pt-[221.34px]">
+        <img
+          className="absolute w-full h-full top-[-4682.08%] left-[-2.65%]"
+          alt="Div lazy background"
+          src="/div-lazy-background-image-mask.png"
+        />
+        <img
+          className="relative flex-1 h-px mb-[-1.00px]"
+          alt="Div"
+          src="/div.svg"
+        />
+      </div>
+
+      <img
+        className="absolute w-full h-full top-0 left-0 rounded-lg "
+        alt="Image"
+        src="/bluebg.png"
+      />
+
+      <div className="relative flex flex-col items-center gap-4 mx-auto px-4 py-[143px]">
+        <h1 className="max-w-[755px] text-center font-bold text-[56px] leading-[70.1px] tracking-[0] [font-family:'Roboto',Helvetica] bg-[linear-gradient(180deg,rgba(255,255,255,1)_22%,rgba(255,255,255,0.7)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent]">
+          Don&#39;t Let Payment Processors
+          <br />
+          Destroy Your Business
+        </h1>
+
+        <p className="max-w-[591px] text-center font-normal text-[26px] leading-10 tracking-[-0.06px] [font-family:'Roboto',Helvetica]">
+          <span className="text-[#9b96b0]">
+            One setup with us prevents all the nightmares.{" "}
+          </span>
+          <span className="font-medium text-[#ffffff]">
+            Join 1,000+ successful eCommerce entrepreneurs who chose protection.
+          </span>
+        </p>
+
+        <div className="flex flex-col items-center gap-3 mt-8">
+          <Button className="h-auto px-6 py-3 bg-[#6d05fe] hover:bg-[#6d05fe]/90 rounded-xl shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] relative overflow-hidden">
+            <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
+            <span className="relative font-semibold text-base leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
+              CLAIM YOUR HK COMPANY NOW
+            </span>
+          </Button>
+
+          <p className="font-normal text-sm leading-5 tracking-[0] text-zinc-400 text-center [font-family:'Figtree',Helvetica]">
+            ⚡ 100% Money-Back Guarantee
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+};
