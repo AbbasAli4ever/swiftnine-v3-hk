@@ -32,10 +32,28 @@ s.parentNode.insertBefore(t,s)}(window,document,'script',
 fbq('track', 'PageView');
 </script>
 <noscript>
+
+
  <img height="1" width="1" 
 src="https://www.facebook.com/tr?id=1148793583586846&ev=PageView
 &noscript=1"/>
 </noscript>
+<!-- Event snippet for Contact conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-11491128608/AmTLCJ-WhfYZEKDqsucq',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
 <!-- End Meta Pixel Code -->
     <title>Swiftnine</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
