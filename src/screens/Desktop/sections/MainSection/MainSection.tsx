@@ -184,7 +184,7 @@ export const MainSection = (): JSX.Element => {
       // Row 1 moves upward
       tl1 = gsap.to(row1, {
         y: -totalHeight,
-        duration: 20, // slower = smoother
+        duration: 65, // slower = smoother
         backgroundColor: "transparent",
         ease: "none",
         repeat: -1,
@@ -199,7 +199,7 @@ export const MainSection = (): JSX.Element => {
       // Row 2 moves downward
       tl2 = gsap.to(row2, {
         y: totalHeight,
-        duration: 20,
+        duration: 65,
         backgroundColor: "transparent",
         ease: "none",
         repeat: -1,
@@ -213,12 +213,12 @@ export const MainSection = (): JSX.Element => {
 
       // 🐢 Hover slow motion
       const slowDown = () => {
-        tl1.timeScale(0.3);
-        tl2.timeScale(0.3);
+        tl1.timeScale(0.2);
+        tl2.timeScale(0.2);
       };
       const speedUp = () => {
-        tl1.timeScale(1);
-        tl2.timeScale(1);
+        tl1.timeScale(0.4);
+        tl2.timeScale(0.4);
       };
 
       wrapper.addEventListener("mouseenter", slowDown);

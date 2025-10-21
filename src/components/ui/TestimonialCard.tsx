@@ -17,7 +17,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
   mask,
 }) => {
   return (
-    <div className="relative w-[90vw]  sm:w-[480px] md:w-[420px] lg:w-[460px] xl:w-[420px] sm:h-[280px] md:h-[300px] lg:h-[320px] xl:h-[285px] rounded-2xl border border-[#2a2a3a] bg-[#1b1b29] overflow-hidden shadow-lg">
+    <div className="relative w-[90vw]  sm:w-[480px] md:w-[420px] lg:w-[460px] xl:w-[420px] sm:h-[280px] md:h-[300px] lg:h-[320px] xl:h-[285px] rounded-2xl border border-[#2a2a3a] bg-[#18181c] overflow-hidden shadow-lg">
       {/* Inner content */}
       <div className="relative z-10 flex flex-col items-start gap-2 p-4 sm:gap-3 sm:p-6">
         <img className="w-full mt-3 sm:mt-4 lg:mt-5" alt="Stars" src={stars} />
