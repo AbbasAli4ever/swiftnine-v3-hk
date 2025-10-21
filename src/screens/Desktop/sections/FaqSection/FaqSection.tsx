@@ -15,12 +15,7 @@ const faqItems = [
     answer:
       "If your account is already banned with a provider, opening a new, compliant account in a different jurisdiction may still be possible. We help structure a clean application with proper KYB/KYC, fresh supporting docs, and risk-aligned operational flows. Note: this does not reverse old bans or guarantee approval.",
   },
-  {
-    id: "item-2",
-    question: "How do I maintain control with a nominee?",
-    answer:
-      "You keep control via notarized service agreements, powers of attorney (limited and revocable), board resolutions, and banking mandates that define who can act and how. We separate beneficial ownership from day-to-day representation while documenting your rights and protections.",
-  },
+ 
   {
     id: "item-3",
     question: "What about taxes in my country?",

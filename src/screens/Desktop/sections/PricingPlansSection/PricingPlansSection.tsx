@@ -32,7 +32,6 @@ const pricingPlans = [
       "Airwallex Account + Payments",
       "Payoneer VIP Account and\n5+ more banks",
       "Access to 9+ PayPal Reps",
-      "24/7 Nominee WhatsApp Access",
       "Unlimited PayPal Reactivations",
     ],
     investment: {
