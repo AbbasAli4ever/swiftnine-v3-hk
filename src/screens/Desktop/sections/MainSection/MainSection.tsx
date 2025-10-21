@@ -7,6 +7,7 @@ import {
 import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
 import gsap from "gsap";
+import TestimonialCard from "../../../../components/ui/TestimonialCard";
 
 const testimonials = [
   {
@@ -90,7 +91,6 @@ const testimonials = [
     mask: "/pseudo-mask-group-7.svg",
   },
 ];
-
 
 export const MainSection = (): JSX.Element => {
   const row1Ref = useRef<HTMLDivElement>(null);
@@ -185,6 +185,7 @@ export const MainSection = (): JSX.Element => {
       tl1 = gsap.to(row1, {
         y: -totalHeight,
         duration: 20, // slower = smoother
+        backgroundColor: "transparent",
         ease: "none",
         repeat: -1,
         modifiers: {
@@ -199,6 +200,7 @@ export const MainSection = (): JSX.Element => {
       tl2 = gsap.to(row2, {
         y: totalHeight,
         duration: 20,
+        backgroundColor: "transparent",
         ease: "none",
         repeat: -1,
         modifiers: {
@@ -242,9 +244,6 @@ export const MainSection = (): JSX.Element => {
     };
   }, []);
 
-
-
-
   return (
     <section className="flex flex-col w-full items-center gap-[30px] pt-[3px] pb-[72px] px-4 sm:px-0 relative mt-20 mb-20">
       <div className="relative w-full max-w-[1440px]  h-[261px] z-[1]">
@@ -272,7 +271,7 @@ export const MainSection = (): JSX.Element => {
 
       <div className="inline-flex flex-col sm:flex-row items-start  gap-[21.9px] relative flex-[0_0_auto] z-0 w-full max-w-[1216px]">
         <Card className="relative w-full sm:w-[387.73px] h-[578.4px] bg-[#15151a] rounded-[21.9px] border-0 overflow-hidden flex-shrink-0">
-          <CardContent className="p-0 relative w-full h-full">
+          <CardContent className="relative w-full h-full p-0">
             {/* Video */}
             <video
               ref={videoRef}
@@ -314,7 +313,7 @@ export const MainSection = (): JSX.Element => {
                   className="w-[45px] h-[45px] sm:w-[60px] sm:h-[60px] flex items-center justify-center"
                 >
                   <img
-                    className="w-full h-full object-contain"
+                    className="object-contain w-full h-full"
                     alt="arrow left"
                     src="/arrow-left.png"
                   />
@@ -326,7 +325,7 @@ export const MainSection = (): JSX.Element => {
                   className="w-[45px] h-[45px] sm:w-[60px] sm:h-[60px] flex items-center justify-center"
                 >
                   <img
-                    className="w-full h-full object-contain"
+                    className="object-contain w-full h-full"
                     alt="arrow right"
                     src="/arrow-right.png"
                   />
@@ -336,131 +335,49 @@ export const MainSection = (): JSX.Element => {
           </CardContent>
         </Card>
 
-
         <div
           ref={wrapperRef}
           className="relative w-full max-w-full h-[70vh] sm:h-[580px] overflow-hidden flex-shrink-0 mx-auto"
         >
           <div className="absolute top-0 left-0 w-full h-full flex gap-4 sm:gap-[21.9px]">
             {/* Row 1 (moves upward) */}
-            <div ref={row1Ref} className="flex flex-col  ">
+            <div ref={row1Ref} className="flex flex-col gap-2">
               {testimonials.map((testimonial, index) => (
-                <div key={`row1-${index}`} className="flex w-full justify-center">
-                  <Card
-                    className="
-    w-[90vw]                 /* Mobile: takes almost full width */
-    sm:w-[480px]             /* Small screens (>=640px): fixed width */
-    md:w-[420px]             /* Medium tablets (>=768px) */
-    lg:w-[460px]             /* Laptops (>=1024px) */
-    xl:w-[420px]             /* Large desktops (>=1280px) */
-
-    h-auto                   /* Auto height for flexible content */
-    sm:h-[280px]             /* Small screens */
-    md:h-[300px]             /* Tablets */
-    lg:h-[320px]             /* Laptops */
-    xl:h-[285px]             /* Large desktops */
-
-    rounded-2xl border-0 relative
-   
-  "
-                  >
-
-                    <CardContent className="flex flex-col items-start gap-2 sm:gap-3 p-4 sm:p-6">
-                      <img className="w-full  mt-3 sm:mt-4 lg:mt-5" alt="Container" src={testimonial.stars} />
-
-                      <div className="flex w-full items-start">
-                        <p className="text-sm sm:text-sm leading-6 text-neutral-40 font-inter">
-                          {testimonial.text}
-                        </p>
-                      </div>
-
-                      <div className="flex w-full items-center gap-3 sm:gap-4">
-                        <Avatar className="w-10 h-10 sm:w-8 sm:h-8 rounded-full">
-                          <AvatarImage src={"/profile.png"} alt={testimonial.name} />
-                          <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
-                        </Avatar>
-                        <div className="flex flex-col">
-                          <div className="text-sm sm:text-xs font-medium text-[#f4f0ff]">
-                            {testimonial.name}
-                          </div>
-                          <div className="text-xs sm:text-sm text-[#efedfd99]">
-                            {testimonial.handle}
-                          </div>
-                        </div>
-                      </div>
-                    </CardContent>
-                    <img
-                      className="absolute top-0 left-0 w-full h-full pointer-events-none rounded-2xl"
-                      alt="Pseudo mask group"
-                      src={testimonial.mask}
-                    />
-                  </Card>
+                <div
+                  key={`row1-${index}`}
+                  className="flex justify-center w-full"
+                >
+                  <TestimonialCard
+                    stars={testimonial.stars}
+                    text={testimonial.text}
+                    name={testimonial.name}
+                    handle={testimonial.handle}
+                    mask={testimonial.mask}
+                  />
                 </div>
               ))}
             </div>
 
             {/* Row 2 (moves downward) */}
-            <div ref={row2Ref} className="flex flex-col ">
+            <div ref={row2Ref} className="flex flex-col gap-2">
               {testimonials.map((testimonial, index) => (
-                <div key={`row2-${index}`} className="flex w-full justify-center">
-                  <Card
-                    className="
-    w-[90vw]                 /* Mobile: takes almost full width */
-    sm:w-[480px]             /* Small screens (>=640px): fixed width */
-    md:w-[420px]             /* Medium tablets (>=768px) */
-    lg:w-[460px]             /* Laptops (>=1024px) */
-    xl:w-[420px]             /* Large desktops (>=1280px) */
-
-    h-auto                   /* Auto height for flexible content */
-    sm:h-[280px]             /* Small screens */
-    md:h-[300px]             /* Tablets */
-    lg:h-[320px]             /* Laptops */
-    xl:h-[285px]             /* Large desktops */
-
-    rounded-2xl border-0 relative
-    bg-[radial-gradient(50%_50%_at_50%_50%,rgba(120,123,255,0.06)_0%,rgba(120,123,255,0)_100%),
-       linear-gradient(180deg,rgba(255,255,255,0)_54%,rgba(255,255,255,0.04)_100%),
-       linear-gradient(0deg,rgba(255,255,255,0.01)_0%,rgba(255,255,255,0.01)_100%)]
-  "
-                  >
-
-                    <CardContent className="flex flex-col items-start gap-2 sm:gap-3 p-4 sm:p-6">
-                      <img className="w-full mt-3 sm:mt-4 lg:mt-5  " alt="Container" src={testimonial.stars} />
-
-                      <div className="flex w-full items-start">
-                        <p className="text-sm sm:text-sm leading-6 text-neutral-40 font-inter">
-                          {testimonial.text}
-                        </p>
-                      </div>
-
-                      <div className="flex w-full items-center gap-3 sm:gap-4">
-                        <Avatar className="w-10 h-10 sm:w-8 sm:h-8 rounded-full">
-                          <AvatarImage src={"/profile.png"} alt={testimonial.name} />
-                          <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
-                        </Avatar>
-                        <div className="flex flex-col">
-                          <div className="text-sm sm:text-xs font-medium text-[#f4f0ff]">
-                            {testimonial.name}
-                          </div>
-                          <div className="text-xs sm:text-sm text-[#efedfd99]">
-                            {testimonial.handle}
-                          </div>
-                        </div>
-                      </div>
-                    </CardContent>
-                    <img
-                      className="absolute top-0 left-0 w-full h-full pointer-events-none rounded-2xl"
-                      alt="Pseudo mask group"
-                      src={testimonial.mask}
-                    />
-                  </Card>
+                <div
+                  key={`row2-${index}`}
+                  className="flex justify-center w-full"
+                >
+                  <TestimonialCard
+                    stars={testimonial.stars}
+                    text={testimonial.text}
+                    name={testimonial.name}
+                    handle={testimonial.handle}
+                    mask={testimonial.mask}
+                  />
                 </div>
               ))}
             </div>
           </div>
           <div className="absolute w-full h-full top-0 left-0 bg-[linear-gradient(180deg,rgba(0,0,0,1)_0%,rgba(0,0,0,0.5)_17%,rgba(3,0,20,0)_33%,rgba(3,0,20,0)_50%,rgba(3,0,20,0)_67%,rgba(0,0,0,0.5)_83%,rgba(0,0,0,1)_100%)] pointer-events-none" />
         </div>
-
       </div>
     </section>
   );
