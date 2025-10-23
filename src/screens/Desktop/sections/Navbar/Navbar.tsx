@@ -7,14 +7,30 @@ import { Menu, X } from 'lucide-react';
 export const NavBar = (): JSX.Element => {
   const [open, setOpen] = useState(false);
 
-  // Close the mobile menu when resizing up to desktop
   useEffect(() => {
+    // Close the mobile menu when resizing up to desktop
     const onResize = () => {
       if (window.innerWidth >= 1024) setOpen(false);
     };
     window.addEventListener('resize', onResize);
+
+    // Optional cleanup on unmount
     return () => window.removeEventListener('resize', onResize);
   }, []);
+
+  // ✅ Function to handle WhatsApp button click
+  const handleContactClick = () => {
+    // Example Google Analytics tracking event (safe even if gtag isn't defined)
+    if (typeof window !== 'undefined' && (window as any).gtag) {
+      (window as any).gtag('event', 'contact_button_click', {
+        event_category: 'engagement',
+        event_label: 'WhatsApp Chat',
+      });
+    }
+
+    // ✅ Open WhatsApp chat
+    window.open('https://wa.me/447848102776', '_blank');
+  };
 
   return (
     <header className="fixed inset-x-0 top-0 z-50">
@@ -27,7 +43,6 @@ export const NavBar = (): JSX.Element => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <a href="/" className="flex items-center gap-3" aria-label="Home">
-            {/* You can keep img if you prefer; Image is just nicer for Next.js */}
             <div className="relative h-10 w-[180px]">
               <Image
                 src="/frame-427322003.png"
@@ -42,11 +57,12 @@ export const NavBar = (): JSX.Element => {
           {/* Desktop actions */}
           <div className="hidden lg:flex items-center gap-3">
             <button
-              onClick={() => window.open("https://wa.me/447848102776", "_blank")}
-              className="inline-flex items-center gap-2.5 px-6 py-2.5
-             bg-[#6c04fd] hover:opacity-95 active:opacity-90
-             rounded-lg overflow-hidden transition cursor-pointer
-             focus:outline-none focus:ring-2 focus:ring-white/40"
+              id="contactButton"
+              onClick={handleContactClick}
+              className="relative inline-flex items-center gap-2.5 px-6 py-2.5
+                         bg-[#6c04fd] hover:opacity-95 active:opacity-90
+                         rounded-lg overflow-hidden transition cursor-pointer
+                         focus:outline-none focus:ring-2 focus:ring-white/40"
             >
               <img className="w-6 h-[20px]" alt="Chat" src="/frame-12.svg" />
               <span className="font-semibold text-[#eeeeee] tracking-wide">
@@ -54,7 +70,6 @@ export const NavBar = (): JSX.Element => {
               </span>
               <span className="absolute -z-10 top-2.5 -left-14 w-[98px] h-[70px] rounded-[49px/35px] bg-[#d9d9d9] blur-[27px]" />
             </button>
-
           </div>
 
           {/* Mobile menu button */}
@@ -81,12 +96,11 @@ export const NavBar = (): JSX.Element => {
                       ${open ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}
         >
           <div className="pt-3 pb-4 flex flex-col gap-3">
-            {/* Keep it simple since your desktop only had the button */}
             <button
               className="w-full inline-flex items-center justify-center gap-2.5 px-6 py-3
                          bg-[#6c04fd] rounded-lg overflow-hidden
                          focus:outline-none focus:ring-2 focus:ring-white/40"
-              onClick={() => window.open("https://wa.me/447848102776", "_blank")}
+              onClick={handleContactClick}
             >
               <img className="w-6 h-[20px]" alt="Chat" src="/frame-12.svg" />
               <span className="font-semibold text-[#eeeeee] tracking-wide">
