@@ -11,7 +11,7 @@ const issues = [
 
 export const BackgroundSection = (): JSX.Element => {
   return (
-    <section className="relative flex justify-center w-full overflow-hidden rounded-3xl">
+    <section className="relative container flex justify-center w-full overflow-hidden rounded-3xl">
       {/* Background Image */}
       <img
   className="absolute object-cover w-full h-screen -translate-x-1/2 left-1/2 sm:h-auto"

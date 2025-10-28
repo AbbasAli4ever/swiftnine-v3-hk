@@ -1,7 +1,8 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import gsap from "gsap";
+import { Modal } from "../../../../components/ui/Modal";
 
 const featureBadges = [
   { icon: "✓", text: "PayPal with 6% Dispute Rate" },
@@ -12,6 +13,7 @@ const featureBadges = [
 export const HeroSection = (): JSX.Element => {
   const illustrationRef = useRef<HTMLImageElement>(null);
   const mobileIllustrationRef = useRef<HTMLImageElement>(null);
+  const [showCalendly, setShowCalendly] = useState(false);
 
   useEffect(() => {
     const animate = (el: HTMLImageElement | null) => {
@@ -119,40 +121,68 @@ export const HeroSection = (): JSX.Element => {
 
         {/* CTA */}
         <div className="flex flex-col items-center w-full gap-4 px-4">
-        <Button
-  onClick={() => {
-    // ✅ Google Analytics example (safe check)
-    if (typeof window !== 'undefined' && (window as any).gtag) {
-      (window as any).gtag('event', 'contact_button_click', {
-        event_category: 'engagement',
-        event_label: 'Claim HK Company',
-      });
-    }
+          <div className="flex flex-col sm:flex-row gap-3">
+            <Button
+              onClick={() => {
+                // ✅ Google Analytics example (safe check)
+                if (typeof window !== "undefined" && (window as any).gtag) {
+                  (window as any).gtag("event", "contact_button_click", {
+                    event_category: "engagement",
+                    event_label: "Claim HK Company",
+                  });
+                }
 
-    // ✅ Meta Pixel example (optional)
-    if (typeof window !== 'undefined' && (window as any).fbq) {
-      (window as any).fbq('track', 'Contact');
-    }
+                // ✅ Meta Pixel example (optional)
+                if (typeof window !== "undefined" && (window as any).fbq) {
+                  (window as any).fbq("track", "Contact");
+                }
 
-    // ✅ Open WhatsApp chat
-    window.open('https://wa.me/447848102776', '_blank');
-  }}
-  className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#6d05fe]
-             rounded-xl text-white text-sm sm:text-base font-semibold relative
+                // ✅ Open WhatsApp chat
+                window.open("https://wa.me/447848102776", "_blank");
+              }}
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#6d05fe]
+             rounded-lg text-white text-sm sm:text-base font-semibold relative
              overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
              inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3]
              hover:bg-[#6d05fe] backdrop-blur-[6px]"
->
-  <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
-  <span className="relative z-10">CLAIM YOUR HK COMPANY NOW</span>
-</Button>
-
+            >
+              <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
+              <span className="relative z-10 uppercase">
+                Contact Sales Team Now!
+              </span>
+            </Button>
+             <Button
+           
+          
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-black
+             rounded-lg text-white text-sm sm:text-base font-semibold relative
+             overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
+             inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] border border-white
+             backdrop-blur-[6px]"
+            >
+              <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
+              <span className="relative z-10 uppercase">
+                  Schedule a Meeting!
+              </span>
+            </Button>
+          
+          </div>
 
           <p className="px-2 text-sm leading-5 text-center text-zinc-400">
             🔒 Secure Setup • 💳 Card or Bank Transfer • ⚡ 7-Day Delivery
           </p>
         </div>
       </div>
+      <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
+        <iframe
+          src="https://calendly.com/numair-swiftnine/30min"
+          width="100%"
+          height="550"
+          frameBorder="0"
+          allowFullScreen
+          className="rounded-b-xl"
+        ></iframe>
+      </Modal>
     </section>
   );
 };

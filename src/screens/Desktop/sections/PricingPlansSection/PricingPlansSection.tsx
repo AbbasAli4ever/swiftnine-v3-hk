@@ -220,7 +220,7 @@ export const PricingPlansSection = (): JSX.Element => {
 
       </div>
 
-      <Alert className="flex flex-col gap-2 p-[25px] w-full bg-[#9767e41a] rounded-2xl border border-solid border-[#9767e433]">
+      <Alert className="flex flex-col container gap-2 p-[25px] w-full bg-[#9767e41a] rounded-2xl border border-solid border-[#9767e433]">
         <AlertDescription className="flex items-center justify-center w-full mt-[-1.00px] [font-family:'Inter',Helvetica] font-normal text-zinc-50 text-3xl sm:text-4xl text-center tracking-[0] leading-7">
           🎁 BONUS: Order Today, Save €200
         </AlertDescription>

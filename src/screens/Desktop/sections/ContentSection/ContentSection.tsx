@@ -30,7 +30,7 @@ const steps = [
 
 export const ContentSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col items-center gap-[73px] py-0 w-full my-52 px-4 sm:px-0">
+    <section className="flex container flex-col items-center gap-[73px] py-0 w-full my-52 px-4 sm:px-0">
       <header className="flex flex-col items-start gap-[19.31px] w-full">
         <div className="flex flex-col items-center w-full">
           <h2 className="text-[32px] sm:text-[56px] leading-[40px] sm:leading-[57.9px] font-normal text-center tracking-[-1.45px] font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">

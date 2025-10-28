@@ -94,7 +94,7 @@ export const UserExperienceSection = (): JSX.Element => {
         src="/rectangle-16.svg"
       />
 
-      <div className="relative w-full max-w-[1240px] mx-auto px-5">
+      <div className="relative w-full  mx-auto px-5">
         <header className="flex flex-col items-center gap-5 mb-14">
           <Badge
             variant="outline"

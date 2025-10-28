@@ -59,7 +59,7 @@ export const ExperienceWrapperSection = (): JSX.Element => {
       <div className="relative w-full">
         <div className="absolute top-0 right-0 w-[455px] h-[455px] bg-[#9345ff33] rounded-full blur-[118px]" />
 
-        <div className="relative flex flex-col items-center gap-14 max-w-[1241px] mx-auto px-4">
+        <div className="relative flex flex-col items-center gap-14 mx-auto px-4">
           <header className="inline-flex flex-col items-center gap-5">
             <Badge
               variant="outline"
