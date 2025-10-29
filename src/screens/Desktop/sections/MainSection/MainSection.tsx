@@ -4,8 +4,6 @@ import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
 import gsap from "gsap";
 import TestimonialCard from "../../../../components/ui/TestimonialCard";
-import { Button } from "../../../../components/ui/button";
-import { Modal } from "../../../../components/ui/Modal";
 
 const testimonials = [
   {
@@ -94,7 +92,7 @@ export const MainSection = (): JSX.Element => {
   const row1Ref = useRef<HTMLDivElement>(null);
   const row2Ref = useRef<HTMLDivElement>(null);
   const wrapperRef = useRef<HTMLDivElement>(null);
-
+  const [isMuted, setIsMuted] = useState(true);
   const videoTestimonials = [
     {
       video: "/videos/Bravo1.mp4",
@@ -140,6 +138,13 @@ export const MainSection = (): JSX.Element => {
 
   // 👇 Type hint for the video element
   const videoRef = useRef<HTMLVideoElement | null>(null);
+  useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.load();
+      videoRef.current.muted = isMuted; // ensure consistency
+      videoRef.current.play().catch(() => {});
+    }
+  }, [currentIndex, isMuted]);
 
   useEffect(() => {
     if (videoRef.current) {
@@ -279,6 +284,25 @@ export const MainSection = (): JSX.Element => {
             {/* Gradient Overlay */}
             <div className="absolute left-[15px] bottom-3.5 w-[calc(100%-30px)] sm:w-[359px] h-[549px] rounded-[17.9px] bg-[linear-gradient(180deg,rgba(102,102,102,0)_0%,rgba(0,0,0,1)_100%)]" />
 
+            {/* Mute/Unmute Button */}
+            <button
+  onClick={() => {
+    if (videoRef.current) {
+      const newMuted = !isMuted;
+      videoRef.current.muted = newMuted;
+      setIsMuted(newMuted);
+    }
+  }}
+  className="absolute top-5 right-5 z-10 bg-[#c4c4c4] text-white rounded-full w-[40px] h-[40px] flex items-center justify-center transition-all"
+  aria-label="Toggle sound"
+>
+  <img
+    src={isMuted ? "/mute.png" : "/unmute.png"}
+    alt={isMuted ? "Muted" : "Unmuted"}
+    className="w-5 h-5 transition-opacity duration-200"
+  />
+</button>
+
             {/* Bottom content: Avatar + Arrows */}
             <div className="absolute left-[29px] bottom-[31px] w-[calc(100%-58px)] flex items-center justify-between">
               {/* Left side: user info */}
@@ -372,8 +396,6 @@ export const MainSection = (): JSX.Element => {
           <div className="absolute w-full h-full top-0 left-0 bg-[linear-gradient(180deg,rgba(0,0,0,1)_0%,rgba(0,0,0,0.5)_17%,rgba(3,0,20,0)_33%,rgba(3,0,20,0)_50%,rgba(3,0,20,0)_67%,rgba(0,0,0,0.5)_83%,rgba(0,0,0,1)_100%)] pointer-events-none" />
         </div>
       </div>
-
-        
     </section>
   );
 };

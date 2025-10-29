@@ -20,7 +20,7 @@ export const BackgroundSection = (): JSX.Element => {
 />
 
       <Card className="relative z-10 border-none bg-transparent w-full max-w-[1440px]">
-        <CardContent className="flex flex-col items-center w-full gap-10 px-5 py-12 sm:px-10 lg:px-16 sm:py-16 lg:py-20">
+        <CardContent className="flex flex-col items-center w-full gap-10 px-2 py-12 sm:px-10 lg:px-16 sm:py-16 lg:py-20">
           
           {/* Header Section */}
           <div className="flex flex-col items-center w-full gap-4 text-center">

@@ -33,7 +33,7 @@ export const ContentSection = (): JSX.Element => {
     <section className="flex container flex-col items-center gap-[73px] py-0 w-full my-52 px-4 sm:px-0">
       <header className="flex flex-col items-start gap-[19.31px] w-full">
         <div className="flex flex-col items-center w-full">
-          <h2 className="text-5xl font-semibold sm:text-[56px] leading-tight sm:leading-[57.9px]  text-center  font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+          <h2 className="text-5xl font-medium sm:text-[56px] leading-tight sm:leading-[57.9px]  text-center  font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
             Start Your Hong Kong Setup
             <br className="hidden sm:block" />
             in 60 Seconds

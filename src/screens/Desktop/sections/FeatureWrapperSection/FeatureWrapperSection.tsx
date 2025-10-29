@@ -6,7 +6,8 @@ import { Card, CardContent } from "../../../../components/ui/card";
 export const FeatureWrapperSection = (): JSX.Element => {
   return (
     <section className="relative w-full rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)]">
-      <div className="flex flex-col items-center gap-8 p-8 lg:flex-row lg:gap-12 lg:p-14">
+       <div className="flex flex-col-reverse items-center gap-8 p-8 lg:flex-row lg:gap-12 lg:p-14">
+
         <Card className="w-full border-0 lg:w-[464px] h-[376px] bg-[#1d1c20] rounded-3xl overflow-hidden">
           <CardContent className="relative w-full h-full p-0">
             <img
@@ -42,16 +43,15 @@ export const FeatureWrapperSection = (): JSX.Element => {
         </Card>
 
         <div className="inline-flex flex-col items-start flex-1 gap-6 text-center lg:text-left lg:items-start">
-        <h2 className="relative w-fit text-[56px] leading-[64px] font-normal tracking-[0] font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
-  There's a reason the
-  <br />
-  smartest dropshippers
-  <br />
-  all have one thing
-  <br />
-  in common
-</h2>
-
+          <h2 className="relative w-fit text-[56px] leading-[64px] font-normal tracking-[0] font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+            There's a reason the
+            <br />
+            smartest dropshippers
+            <br />
+            all have one thing
+            <br />
+            in common
+          </h2>
 
           <p className="relative w-full max-w-[618px] [font-family:'Inter',Helvetica] font-light text-white text-2xl tracking-[0] leading-[34px]">
             A Hong Kong Company With Protected Payment Processing

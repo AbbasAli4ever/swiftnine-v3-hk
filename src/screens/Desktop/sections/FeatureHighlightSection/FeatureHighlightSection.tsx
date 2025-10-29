@@ -1,4 +1,4 @@
-import React from "react";
+
 import { Card, CardContent } from "../../../../components/ui/card";
 
 export const FeatureHighlightSection = (): JSX.Element => {
@@ -7,9 +7,9 @@ export const FeatureHighlightSection = (): JSX.Element => {
       <div className="flex flex-col gap-8 p-6 lg:flex-row sm:p-8 lg:p-12">
         {/* LEFT TEXT */}
         <div className="flex flex-col items-center flex-1 gap-6 text-center lg:text-left lg:items-start">
-          <h2 className="text-6xl sm:text-[60px] font-medium lg:text-[70px] leading-tight sm:leading-[48px] lg:leading-[64px]  font-['Inter'] tracking-[0] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+          <h2 className="text-6xl sm:text-[60px] font-medium lg:text-[70px]  sm:leading-[48px] lg:leading-[64px]  font-['Inter']  text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
             You built a real business.
-            <br />
+            <br/>
             You serve real customers.
           </h2>
 
@@ -39,8 +39,8 @@ export const FeatureHighlightSection = (): JSX.Element => {
 
               <div className="relative flex-1">
                 <div className="absolute top-[40%] left-2 sm:left-4 flex flex-col gap-1">
-                  <div className="flex items-center gap-2">
-                    <span className="opacity-80 text-white text-sm sm:text-[15px] font-medium">
+                  <div className="flex items-center gap-2 pt-2 lg:pt-0">
+                    <span className="opacity-80  text-white text-sm sm:text-[15px] font-medium">
                       10 products sold
                     </span>
 
@@ -77,7 +77,7 @@ export const FeatureHighlightSection = (): JSX.Element => {
 
               <div className="relative flex-1">
                 <div className="absolute top-[10%]  left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5">
-                  <p className="opacity-80 text-white text-sm sm:text-[15px] text-center font-medium">
+                  <p className="opacity-80 text-white text-[12px] sm:text-[15px] text-center font-medium">
                     Since previous
                     <br />
                     30 days

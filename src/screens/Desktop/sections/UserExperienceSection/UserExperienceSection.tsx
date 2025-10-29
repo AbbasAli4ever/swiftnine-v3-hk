@@ -94,7 +94,7 @@ export const UserExperienceSection = (): JSX.Element => {
         src="/rectangle-16.svg"
       />
 
-      <div className="relative w-full  mx-auto px-5">
+      <div className="relative w-full  mx-auto">
         <header className="flex flex-col items-center gap-5 mb-14">
           <Badge
             variant="outline"
@@ -105,7 +105,7 @@ export const UserExperienceSection = (): JSX.Element => {
               Critical Business Risk
             </span>
           </Badge>
-          <h2 className="text-[56px] leading-[61.6px] text-center font-normal tracking-[0] font-['Inter'] bg-clip-text text-transparent bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+          <h2 className="text-5xl font-medium text-center   font-['Inter'] bg-clip-text text-transparent bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
             The Silent Business Killer
             <br />
             Destroying eCommerce Dreams
@@ -160,8 +160,8 @@ export const UserExperienceSection = (): JSX.Element => {
                   </div>
 
                   {/* Text Content */}
-                  <div className="text-center sm:text-left">
-                    <h3 className="font-medium text-white text-[18px] sm:text-[22px] leading-7">
+                  <div className="text-left sm:text-left">
+                    <h3 className="font-medium text-white text-[22px] sm:text-[22px] leading-7">
                       Shopify stores suspended
                       <br />
                       without warning
@@ -199,7 +199,7 @@ export const UserExperienceSection = (): JSX.Element => {
                       </div>
                     </div>
 
-                    <p className="w-[266px] [font-family:'Inter',Helvetica] font-medium text-white text-[22px] leading-7">
+                    <p className="w-[266px] text-left [font-family:'Inter',Helvetica] font-medium text-white text-[22px] leading-7">
                       PayPal limiting accounts at 1% dispute rate
                     </p>
                   </div>
@@ -337,8 +337,8 @@ export const UserExperienceSection = (): JSX.Element => {
                   </div>
 
                   {/* Text Content */}
-                  <div className="text-center sm:text-left ">
-                    <h3 className="font-medium text-white text-[18px] sm:text-[22px] leading-7">
+                  <div className="text-left sm:text-left ">
+                    <h3 className="font-medium text-white text-[22px] sm:text-[22px] leading-7">
                       Stripe accounts frozen with
                       <br />
                       thousands inside
@@ -410,8 +410,8 @@ export const UserExperienceSection = (): JSX.Element => {
                   </div>
 
                   {/* Text Content */}
-                  <div className="text-center sm:text-left ">
-                    <h3 className="font-medium text-white text-[18px] sm:text-[22px] leading-7">
+                  <div className="text-left sm:text-left ">
+                    <h3 className="font-medium text-white text-[22px] sm:text-[22px] leading-7">
                       Business dreams crushed
                       <br />
                       by algorithmic decisions

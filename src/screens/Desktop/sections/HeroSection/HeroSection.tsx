@@ -71,8 +71,8 @@ export const HeroSection = (): JSX.Element => {
       <div className="relative flex flex-col items-center w-full gap-14 max-w-7xl">
         {/* Top Badge */}
         <div className="flex flex-col items-center w-full gap-6">
-          <Badge className="inline-flex items-center justify-center gap-2.5 px-4 py-1.5 bg-[#ffffff0f] rounded-full h-auto text-center text-sm md:text-base hover:bg-[#ffffff0f]">
-            <div className="relative w-[30px] h-[20px] md:w-[26px] md:h-[26px] bg-[#6c04fd4c] rounded-full overflow-hidden">
+          <Badge className="inline-flex items-center justify-center gap-2.5 px-2 py-1.5 bg-[#382c4a] rounded-full h-auto text-center text-sm md:text-base hover:bg-[#ffffff0f]">
+            <div className="relative w-[50px] h-[30px] md:w-[26px] md:h-[26px] bg-[#6c04fd4c] rounded-full overflow-hidden">
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 md:w-3 md:h-3 bg-[#6c04fd] rounded-md" />
             </div>
 
@@ -109,7 +109,7 @@ export const HeroSection = (): JSX.Element => {
                 <Badge
                   key={index}
                   variant="secondary"
-                  className="inline-flex items-center gap-2 py-1 px-2 md:px-3 md:py-2 bg-[#1d1c20b2] rounded-xl text-sm sm:text-base backdrop-blur-[2px] text-white"
+                  className="inline-flex font-normal items-center gap-2 py-1 px-2 md:px-3 md:py-2 bg-[#1d1c20b2] rounded-xl text-sm sm:text-base backdrop-blur-[2px] text-white"
                 >
                   <span className="text-green-400">{badge.icon}</span>
                   <span className="whitespace-nowrap">{badge.text}</span>
