@@ -40,19 +40,19 @@ export const FaqSection = (): JSX.Element => {
   return (
   <section className="flex flex-col sm:flex-row w-full items-start justify-center gap-10 sm:gap-14 px-5 sm:px-[120px] py-14 sm:py-20">
   {/* Left: Header content */}
-  <div className="flex flex-col items-start gap-4 sm:flex-1 w-full">
-    <Badge className="inline-flex items-center pl-[15px] pr-[13.75px] pt-[5px] pb-[7px] bg-[#ffffff01] rounded-[32px] border border-solid border-[#4c2f8c] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] h-auto">
+  <div className="flex flex-col items-center lg:items-start text-center lg:text-start gap-4 sm:flex-1 w-full">
+    <Badge className="inline-flex  pl-[15px] pr-[13.75px] pt-[5px] pb-[7px] bg-[#ffffff01] rounded-[32px] border border-solid border-[#4c2f8c] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] h-auto">
       <span className="justify-center w-fit mt-[-1.00px] [font-family:'Inter',Helvetica] font-medium text-[#ffffff66] text-sm tracking-[0] leading-5 whitespace-nowrap">
         FAQ
       </span>
     </Badge>
 
-    <h2 className="text-[32px] leading-[53px] sm:text-[56px] sm:leading-[56px] font-normal tracking-[-1.68px] font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+    <h2 className="text-5xl leading-tight sm:text-[56px] sm:leading-[56px] font-semibold  font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
       Your Burning <br className="hidden sm:block" />
       Questions, Answered:
     </h2>
 
-    <p className="[font-family:'Figtree',Helvetica] text-zinc-400 text-sm sm:text-base tracking-[-0.32px] leading-6 sm:leading-7 font-normal">
+    <p className="[font-family:'Figtree',Helvetica] text-zinc-400 text-md t sm:text-base sm:leading-7 ">
       We know Web3 security can sound like a black box. That&apos;s why
       we&apos;ve answered the most important questions so you can explore
       how Cirius keeps your finances safe, smart, and future-ready.
@@ -70,9 +70,9 @@ export const FaqSection = (): JSX.Element => {
         <AccordionItem
           key={item.id}
           value={item.id}
-          className="flex flex-col items-start gap-4 p-4 sm:p-6 rounded-xl overflow-hidden border border-solid border-[#1d1c20] shadow-regular-shadow-medium"
+          className="flex flex-col items-start gap-4 px-3 py-2  rounded-xl overflow-hidden border border-solid border-[#1d1c20] shadow-regular-shadow-medium"
         >
-          <AccordionTrigger className="group flex items-center gap-4 w-full [font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-sm sm:text-base tracking-[-0.32px] leading-6 sm:leading-7 hover:no-underline [&>svg:last-child]:hidden">
+          <AccordionTrigger className="group flex items-center gap-4 w-full [font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-md sm:text-base tracking-[-0.32px] leading-6 sm:leading-7 hover:no-underline [&>svg:last-child]:hidden">
             <span className="flex-1 text-left">{item.question}</span>
 
             <PlusIcon className="w-5 h-5 shrink-0 transition duration-200 group-data-[state=open]:hidden" />

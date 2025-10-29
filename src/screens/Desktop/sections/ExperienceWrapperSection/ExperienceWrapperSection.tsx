@@ -80,7 +80,7 @@ export const ExperienceWrapperSection = (): JSX.Element => {
               />
             </Badge>
  
-            <h2 className="text-[56px] leading-[61.6px] font-normal text-center tracking-[0] font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+            <h2 className="text-5xl lg:text-[56px]  font-medium text-center  font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
               The SwiftNine
               <br />
               HK Fortress Package

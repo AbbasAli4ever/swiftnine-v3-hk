@@ -38,11 +38,11 @@ export const LazyLoadingSection = (): JSX.Element => {
           Destroy Your Business
         </h1>
 
-        <p className="max-w-[591px] text-center font-normal text-[26px] leading-10 tracking-[-0.06px] [font-family:'Roboto',Helvetica]">
+        <p className="max-w-[591px] text-center text-[18px] lg:text-[26px] leading-8  [font-family:'Roboto',Helvetica]">
           <span className="text-[#9b96b0]">
             One setup with us prevents all the nightmares.{" "}
           </span>
-          <span className="font-medium text-[#ffffff]">
+          <span className=" text-[#ffffff]">
             Join 1,000+ successful eCommerce entrepreneurs who chose protection.
           </span>
         </p>

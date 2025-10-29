@@ -22,9 +22,9 @@ export const FooterSection = (): JSX.Element => {
     >
       <div className="flex flex-col w-full gap-8">
         {/* Top Footer: Info + Contact */}
-        <div className="flex flex-col items-start justify-center w-full gap-10 lg:flex-row lg:gap-8">
+        <div className="flex flex-col p-8 items-start justify-center w-full gap-10 lg:flex-row lg:gap-8">
           {/* Left Column */}
-          <div className="flex flex-col w-full lg:w-[560px] items-start gap-4">
+          <div className="flex flex-col  w-full lg:w-[560px] items-start gap-4">
             <img
               className="w-[160px] lg:w-[214px] h-auto"
               alt="Rectangle"

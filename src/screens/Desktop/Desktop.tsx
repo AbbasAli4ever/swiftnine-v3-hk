@@ -14,7 +14,6 @@ import { MainSection } from "./sections/MainSection";
 import { PricingPlansSection } from "./sections/PricingPlansSection";
 import { TestimonialsSection } from "./sections/TestimonialsSection";
 import { UserExperienceSection } from "./sections/UserExperienceSection";
-import { X } from "lucide-react";
 import { Modal } from "../../components/ui/Modal";
 
 export const Desktop = (): JSX.Element => {
@@ -96,7 +95,7 @@ export const Desktop = (): JSX.Element => {
         <iframe
           src="https://calendly.com/numair-swiftnine/30min"
           width="100%"
-          height="580"
+          height="850"
           frameBorder="0"
           allowFullScreen
           className="rounded-b-xl"

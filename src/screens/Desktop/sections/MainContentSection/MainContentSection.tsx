@@ -145,7 +145,7 @@ export const MainContentSection = (): JSX.Element => {
               />
             </Badge>
 
-           <h2 className="text-[32px] leading-[40px] sm:text-[40px] sm:leading-[48px] lg:text-[56px] lg:leading-[61.6px] font-normal text-center tracking-[0] font-['Inter'] text-transparent bg-clip-text whitespace-normal sm:whitespace-nowrap bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+           <h2 className="text-5xl font-medium sm:text-[40px] sm:leading-[48px] lg:text-[56px] lg:leading-[61.6px]  text-center tracking-[0] font-['Inter'] text-transparent bg-clip-text whitespace-normal sm:whitespace-nowrap bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
   Why Hong Kong? Why Now?
 </h2>
 

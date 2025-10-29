@@ -245,24 +245,19 @@ export const MainSection = (): JSX.Element => {
   return (
     <section className="flex flex-col w-full items-center gap-[30px] pt-[3px] pb-[72px] px-4 sm:px-0 relative mt-20 mb-20">
       <div className="relative w-full max-w-[1440px]  h-[261px] z-[1]">
-        <Badge className="absolute top-0 left-1/2 -translate-x-1/2 bg-[#ffffff01] rounded-[32px] border border-solid border-[#4c2f8c] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] px-[15px] py-[5px] h-auto">
+        <Badge className="bg-[#100e15] mb-4 mx-auto flex justify-center w-fit rounded-[32px] border border-solid border-[#4c2f8c] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] px-[15px] py-[5px] h-auto">
           <span className="[font-family:'Inter',Helvetica] font-medium text-[#ffffff66] text-sm tracking-[0] leading-5">
             Wall of love
           </span>
-          <img
-            className="absolute top-0 left-0 w-[106px] h-8"
-            alt="Pseudo mask group"
-            src="/pseudo-mask-group-6.svg"
-          />
         </Badge>
 
-        <h2 className="absolute top-14 left-1/2 -translate-x-1/2 flex flex-col items-center justify-center text-[22px] leading-[30px] sm:text-[56px] sm:leading-[64px] font-medium text-center tracking-[0] font-['Roboto'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+        <h2 className="flex flex-col items-center justify-center text-5xl sm:text-[56px] sm:leading-[64px] font-medium text-center  font-['Roboto'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
           Our Clients Come
           <br />
           First, Always
         </h2>
 
-        <p className="absolute top-[200px] left-1/2 -translate-x-1/2 text-[14px] leading-[22px] sm:text-base sm:leading-6 w-[90%] sm:w-auto [font-family:'Inter',Helvetica] font-normal text-[#efedfdb2] text-center tracking-[0] whitespace-normal">
+        <p className="absolute top-[200px] left-1/2 pt-3 -translate-x-1/2 text-[14px] leading-[22px] sm:text-base sm:leading-6 w-[90%] sm:w-auto [font-family:'Inter',Helvetica] font-normal text-[#efedfdb2] text-center tracking-[0] whitespace-normal">
           We take pride in the moment our clients become our friends.
         </p>
       </div>

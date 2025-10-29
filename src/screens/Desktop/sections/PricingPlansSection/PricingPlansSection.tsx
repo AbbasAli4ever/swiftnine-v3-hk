@@ -67,19 +67,19 @@ export const PricingPlansSection = (): JSX.Element => {
   return (
     <section className="flex flex-col items-center gap-[63px] py-0 w-full">
       <header className="flex flex-col justify-center gap-[19.38px] items-center">
-      <h2 className=" text-3xl sm:text-4xl lg:text-[56px] leading-[1.2] font-normal text-center tracking-tight font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] px-4">
+      <h2 className=" text-5xl sm:text-4xl lg:text-[56px] leading-[1.2] font-normal text-center tracking-tight font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] px-4">
   Choose Your Armor Level
 </h2>
 
 
-       <p className="max-w-[658px] px-4 font-['PP_Neue_Montreal-Medium'] font-medium text-[#6f6f6f] text-base sm:text-lg text-center leading-relaxed">
+       <p className="max-w-[658px] px-4   text-[#6f6f6f] text-lg sm:text-lg text-center leading-relaxed">
   Choose a plan that suits your needs and budget. Each plan is designed to offer maximum value and flexibility.
 </p>
 
 
        <Alert className="inline-flex items-center gap-2 px-3 py-2 mx-4 sm:mx-0 bg-[#d0323230] rounded-[48px] border border-solid border-[#d03232]">
-  <img className="w-5 h-5 sm:w-6 sm:h-6" alt="Frame" src="/frame-13.svg" />
-  <AlertDescription className="font-['Open_Sans'] font-semibold text-[#d03232] text-sm sm:text-base text-center leading-snug">
+  <img className="w-7 h-7 sm:w-6 sm:h-6" alt="Frame" src="/frame-13.svg" />
+  <AlertDescription className="font-['Open_Sans'] ml-3 text-[#d03232] text-[16px] sm:text-base text-left lg:text-center ">
     Prices Increase November 1st • Lock in current pricing before October 31st
   </AlertDescription>
 </Alert>

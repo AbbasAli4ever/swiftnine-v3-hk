@@ -7,7 +7,7 @@ export const FeatureHighlightSection = (): JSX.Element => {
       <div className="flex flex-col gap-8 p-6 lg:flex-row sm:p-8 lg:p-12">
         {/* LEFT TEXT */}
         <div className="flex flex-col items-center flex-1 gap-6 text-center lg:text-left lg:items-start">
-          <h2 className="text-[50px] sm:text-[60px] lg:text-[70px] leading-[38px] sm:leading-[48px] lg:leading-[64px] font-normal font-['Inter'] tracking-[0] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+          <h2 className="text-6xl sm:text-[60px] font-medium lg:text-[70px] leading-tight sm:leading-[48px] lg:leading-[64px]  font-['Inter'] tracking-[0] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
             You built a real business.
             <br />
             You serve real customers.

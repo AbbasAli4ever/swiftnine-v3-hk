@@ -72,11 +72,11 @@ export const HeroSection = (): JSX.Element => {
         {/* Top Badge */}
         <div className="flex flex-col items-center w-full gap-6">
           <Badge className="inline-flex items-center justify-center gap-2.5 px-4 py-1.5 bg-[#ffffff0f] rounded-full h-auto text-center text-sm md:text-base hover:bg-[#ffffff0f]">
-            <div className="relative w-[20px] h-[20px] md:w-[26px] md:h-[26px] bg-[#6c04fd4c] rounded-full overflow-hidden">
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-2.5 h-2.5 md:w-3 md:h-3 bg-[#6c04fd] rounded-md" />
+            <div className="relative w-[30px] h-[20px] md:w-[26px] md:h-[26px] bg-[#6c04fd4c] rounded-full overflow-hidden">
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 md:w-3 md:h-3 bg-[#6c04fd] rounded-md" />
             </div>
 
-            <span className="font-normal leading-6 text-center text-white">
+            <span className="font-normal text-left lg:text-center text-white">
               1,000+ Stores Processing Millions Monthly Through Our HK Setups
             </span>
           </Badge>
@@ -84,7 +84,7 @@ export const HeroSection = (): JSX.Element => {
           {/* Headline + Description */}
           <div className="flex flex-col items-center w-full gap-5 px-2">
             <h1
-              className="text-[40px] sm:text-[48px] md:text-[64px] lg:text-[78px] leading-tight md:leading-[80px] lg:leading-[90px] font-bold text-center tracking-tight bg-clip-text text-transparent"
+              className="text-6xl sm:text-[48px] md:text-[64px] lg:text-[78px] md:leading-[80px] lg:leading-[90px] font-bold text-center tracking-tight bg-clip-text text-transparent"
               style={{
                 backgroundImage:
                   "radial-gradient(50% 50% at 49% 13%, #b171ff 0%, #ffffff 100%)",
@@ -97,7 +97,7 @@ export const HeroSection = (): JSX.Element => {
               HELD BY STRIPE?
             </h1>
 
-            <p className="text-center text-[#99a0ad] text-sm sm:text-lg md:text-xl leading-6 sm:leading-7 md:leading-[33px] px-2 max-w-2xl">
+            <p className="text-center text-[#99a0ad] text-[16px] sm:text-lg md:text-xl leading-6 sm:leading-7 md:leading-[33px] px-2 max-w-2xl">
               Get Hong Kong Payment Processing Setup and HK company in 7 days
               <br />
               and scale your business without limits or bans ever.
@@ -153,7 +153,7 @@ export const HeroSection = (): JSX.Element => {
             </Button>
              <Button
            
-          
+           onClick={() => setShowCalendly(true)}
               className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-black
              rounded-lg text-white text-sm sm:text-base font-semibold relative
              overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
