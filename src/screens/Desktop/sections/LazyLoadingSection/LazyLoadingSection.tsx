@@ -105,7 +105,7 @@ export const LazyLoadingSection = (): JSX.Element => {
               <iframe
                 src="https://calendly.com/numair-swiftnine/30min"
                 width="100%"
-                height="550"
+                height="850"
                 frameBorder="0"
                 allowFullScreen
                 className="rounded-b-xl"

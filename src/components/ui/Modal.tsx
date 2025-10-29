@@ -15,7 +15,7 @@ export const Modal = ({
   onClose,
   children,
   showCloseButton = true,
-  maxWidth = "max-w-3xl",
+  maxWidth = "max-w-5xl",
 }: ModalProps) => {
   if (!isOpen) return null;
 
@@ -25,7 +25,7 @@ export const Modal = ({
       onClick={onClose} // click outside closes modal
     >
       <div
-        className={`relative w-[95%] sm:w-[90%] ${maxWidth} bg-white rounded-xl overflow-hidden shadow-2xl`}
+        className={`relative w-[95%] sm:w-[90%] h-auto ${maxWidth} bg-white rounded-xl overflow-hidden shadow-2xl`}
         onClick={(e) => e.stopPropagation()} // prevent closing when clicking inside
       >
         {/* Close Button */}

@@ -94,8 +94,7 @@ export const MainSection = (): JSX.Element => {
   const row1Ref = useRef<HTMLDivElement>(null);
   const row2Ref = useRef<HTMLDivElement>(null);
   const wrapperRef = useRef<HTMLDivElement>(null);
-   const [showCalendly, setShowCalendly] = useState(false);
-  
+
   const videoTestimonials = [
     {
       video: "/videos/Bravo1.mp4",
@@ -379,63 +378,7 @@ export const MainSection = (): JSX.Element => {
         </div>
       </div>
 
-           <div className="flex flex-col sm:flex-row gap-3 mt-20">
-  <Button
-            onClick={() => {
-              // ✅ Google Analytics event (if gtag is available)
-              if (typeof window !== "undefined" && (window as any).gtag) {
-                (window as any).gtag("event", "contact_button_click", {
-                  event_category: "engagement",
-                  event_label: "Claim HK Company",
-                });
-              }
-
-              // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
-              if (typeof window !== "undefined" && (window as any).fbq) {
-                (window as any).fbq("track", "Contact");
-              }
-
-              // ✅ Open WhatsApp link in a new tab
-              window.open("https://wa.me/447848102776", "_blank");
-            }}
-            className="h-auto px-6 py-3 bg-[#6d05fe] hover:bg-[#6d05fe]/90 rounded-xl
-             shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
-             inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3]
-             backdrop-blur-[6px] backdrop-brightness-[100%]
-             [-webkit-backdrop-filter:blur(6px)_brightness(100%)]
-             relative overflow-hidden"
-          >
-            <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
-            <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
-              Contact Sales Team Now!
-            </span>
-          </Button>
-          <Button
-          onClick={() => setShowCalendly(true)}
-            className="h-auto px-6 py-3 bg-black  rounded-xl
-             shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
-             inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3]
-             backdrop-blur-[6px] backdrop-brightness-[100%]
-             [-webkit-backdrop-filter:blur(6px)_brightness(100%)]
-             relative overflow-hidden border border-white " 
-          >
-            <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
-            <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
-              Schedule a Meeting!
-            </span>
-          </Button>
-         </div>
-
-           <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
-                       <iframe
-                         src="https://calendly.com/numair-swiftnine/30min"
-                         width="100%"
-                         height="550"
-                         frameBorder="0"
-                         allowFullScreen
-                         className="rounded-b-xl"
-                       ></iframe>
-                     </Modal>
+        
     </section>
   );
 };
