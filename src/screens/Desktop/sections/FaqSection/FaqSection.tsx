@@ -47,7 +47,7 @@ export const FaqSection = (): JSX.Element => {
       </span>
     </Badge>
 
-    <h2 className="text-5xl leading-tight sm:text-[56px] sm:leading-[56px] font-semibold  font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+    <h2 className="text-5xl leading-tight  sm:leading-[56px] font-semibold  font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
       Your Burning <br className="hidden sm:block" />
       Questions, Answered:
     </h2>
