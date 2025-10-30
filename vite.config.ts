@@ -3,7 +3,7 @@ import tailwind from "tailwindcss";
 import { defineConfig } from "vite";
 
 // https://vite.dev/config/
- export default defineConfig({
+export default defineConfig({
   plugins: [react()],
   base: "./",
   css: {
@@ -12,3 +12,4 @@ import { defineConfig } from "vite";
     },
   },
 });
+ 
