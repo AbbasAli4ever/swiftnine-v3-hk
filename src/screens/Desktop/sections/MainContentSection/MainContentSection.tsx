@@ -125,7 +125,7 @@ const renderTextWithHighlight = (
 
 export const MainContentSection = (): JSX.Element => {
   return (
-    <section className="relative w-full py-[71px]">
+    <section className="relative w-full py-[10px] lg:py-[71px]">
       <div className="absolute top-0 right-0 w-[455px] h-[455px] bg-[#6d05fe33] rounded-full blur-[118px]" />
 
       <div className="  mx-auto px-4">

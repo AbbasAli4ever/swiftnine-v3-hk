@@ -54,7 +54,7 @@ export const ExperienceWrapperSection = (): JSX.Element => {
      const [showCalendly, setShowCalendly] = useState(false);
   
   return (
-    <section className="relative w-full py-20">
+    <section className="relative w-full py-10 lg:py-20">
       <img
         className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full object-cover"
         alt="Background"
@@ -232,7 +232,7 @@ export const ExperienceWrapperSection = (): JSX.Element => {
           >
             <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
             <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
-              Contact Sales Team Now!
+              Talk to us now ! 
             </span>
           </Button>
           <Button

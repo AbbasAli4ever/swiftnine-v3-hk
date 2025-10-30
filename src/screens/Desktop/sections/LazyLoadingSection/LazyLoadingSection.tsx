@@ -9,7 +9,7 @@ export const LazyLoadingSection = (): JSX.Element => {
   
   return (
     <section
-      className="relative container w-full overflow-hidden bg-cover bg-center bg-no-repeat mt-52 mb-52 rounded-[17px]"
+      className="relative container w-full overflow-hidden bg-cover bg-center bg-no-repeat mt-10 mb-2 lg:mt-52 lg:mb-52 rounded-[17px]"
       style={{ backgroundImage: "url(/div-lazy-background-image.png)" }}
     >
       <div className="absolute top-[-9.66%] left-[-5.32%] w-[110.64%] h-[31.46%] opacity-50 flex items-start pt-[221.34px]">
@@ -76,7 +76,7 @@ export const LazyLoadingSection = (): JSX.Element => {
           >
             <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
             <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
-              Contact Sales Team Now!
+              Talk to us now ! 
             </span>
           </Button>
           <Button

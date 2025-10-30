@@ -1,10 +1,10 @@
-import React from "react";
+
 import { Badge } from "../../../../components/ui/badge";
 
 const steps = [
   {
     number: "1",
-    description: "Click the button below and fill out our quick form",
+    description: "Contact us ",
   },
   {
     number: "2",
@@ -16,7 +16,7 @@ const steps = [
   },
   {
     number: "4",
-    description: "Join our WhatsApp group for instant updates",
+    description: "Join our WhatsApp group for onboarding ",
   },
   {
     number: "5",
@@ -30,7 +30,7 @@ const steps = [
 
 export const ContentSection = (): JSX.Element => {
   return (
-    <section className="flex container flex-col items-center gap-[73px] py-0 w-full my-52 px-4 sm:px-0">
+    <section className="flex container flex-col items-center gap-[73px] py-0 w-full my-5 lg:my-52 px-4 sm:px-0">
       <header className="flex flex-col items-start gap-[19.31px] w-full">
         <div className="flex flex-col items-center w-full">
           <h2 className="text-5xl font-medium sm:text-[56px] leading-tight sm:leading-[57.9px]  text-center  font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
@@ -47,7 +47,7 @@ export const ContentSection = (): JSX.Element => {
         </div>
       </header>
 
-      <div className="relative flex flex-col sm:flex-row items-start sm:items-center gap-10 sm:gap-[22px] w-full justify-center">
+      <div className="relative flex flex-col sm:flex-row items-start sm:items-center gap-0 sm:gap-[22px] w-full justify-between">
         {/* Horizontal line only on desktop */}
         <img
           className="hidden sm:block absolute top-6 left-1/2 -translate-x-1/2 w-[1552px] h-px object-cover"
@@ -58,25 +58,26 @@ export const ContentSection = (): JSX.Element => {
         {steps.map((step, index) => (
           <div
             key={index}
-            className="flex flex-col items-center gap-6 z-10 w-full sm:w-auto"
+            className="flex flex-col items-center gap-5 z-10 w-full mt-3 lg:mt-0"
           >
             <Badge
               variant="outline"
-              className="flex w-[70px] h-[70px] items-center justify-center rounded-full border-[6px] border-[#33234d] bg-[linear-gradient(180deg,#6D05FE_0%,#AD73FF_100%)] p-0"
+              className="flex w-[70px] h-[70px] justify-center rounded-full border-[6px] border-[#33234d] bg-[linear-gradient(180deg,#6D05FE_0%,#AD73FF_100%)] p-0"
             >
-              <span className="[font-family:'Inter',Helvetica] font-bold text-[#ffffff] text-base tracking-[-0.64px] leading-6">
+              <span className="[font-family:'Inter',Helvetica] font-bold text-[#ffffff] text-base ">
                 {step.number}
               </span>
             </Badge>
 
-            <div className="flex flex-col items-center gap-4 text-center">
-              <p className=" px-20 lg:px-0 text-[#dfdfdf] text-[16px] sm:text-lg tracking-[-0.72px] leading-[22px] ">
+            <div className="flex flex-col items-center  text-center">
+              <p className=" px-20 lg:px-0 text-[#dfdfdf] text-[16px] lg:text-[40px] ">
                 {step.description}
               </p>
             </div>
           </div>
         ))}
       </div>
+      
     </section>
   );
 };

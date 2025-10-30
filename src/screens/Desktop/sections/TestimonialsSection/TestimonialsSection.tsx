@@ -24,7 +24,7 @@ const impactData = [
 
 export const TestimonialsSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col lg:flex-row w-full items-start pt-16 md:pt-20 pb-12 md:pb-[50px] px-4 sm:px-6 md:px-12 lg:px-[100px] gap-12">
+    <section className="flex flex-col lg:flex-row w-full items-start pt-2 md:pt-20 pb-12 md:pb-[50px] px-4 sm:px-6 md:px-12 lg:px-[100px] gap-12">
       {/* LEFT: Heading */}
       <div className="w-full lg:w-1/3 flex items-start">
         <h2 className=" lg:text-left text-transparent bg-[radial-gradient(50%_50%_at_26%_21%,#9243FF_0%,#FFFFFF_100%)] bg-clip-text font-['Inter'] font-medium text-6xl sm:text-5xl lg:text-[56px] ">

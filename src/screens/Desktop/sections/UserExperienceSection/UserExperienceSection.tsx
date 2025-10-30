@@ -87,7 +87,7 @@ const barChartData = [
 
 export const UserExperienceSection = (): JSX.Element => {
   return (
-    <section className="relative w-full py-[150px]">
+    <section className="relative w-full py-[10px] lg:py-[150px] ">
       <img
         className="absolute top-[calc(50%_-_601px)] left-1/2 -translate-x-1/2 w-full h-[1377px]"
         alt="Background"

@@ -65,7 +65,7 @@ const pricingPlans = [
 
 export const PricingPlansSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col items-center gap-[63px] py-0 w-full">
+    <section className="flex flex-col items-center gap-[2px] lg:gap-[63px] py-3 lg:py-1 w-full">
       <header className="flex flex-col justify-center gap-[19.38px] items-center">
         <h2 className=" text-5xl sm:text-4xl lg:text-[56px] leading-[1.2] font-normal text-center tracking-tight font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] px-4">
           Choose Your Armor Level
@@ -76,7 +76,7 @@ export const PricingPlansSection = (): JSX.Element => {
           to offer maximum value and flexibility.
         </p>
 
-        <Alert className="inline-flex items-center gap-2 px-3 py-2 mx-4 sm:mx-0 bg-[#d0323230] rounded-[48px] border border-solid border-[#d03232]">
+        <Alert className="inline-flex items-center gap-2 px-3 py-2 mx-4 sm:mx-0 mb-3 bg-[#d0323230] rounded-[48px] border border-solid border-[#d03232]">
           <img
             className="w-7 h-7 sm:w-6 sm:h-6"
             alt="Frame"
@@ -98,9 +98,9 @@ export const PricingPlansSection = (): JSX.Element => {
             <Card
               className={`flex flex-col  ${
                 plan.highlighted
-                  ? "h-[862px] border border-solid border-[#6c04fd99]"
-                  : "h-[780px] border-none"
-              } gap-[23.25px] px-[23.25px] py-11 bg-[#1d1c20] rounded-[29.06px] overflow-visible relative`}
+                  ? "h-auto lg:h-[862px] border border-solid border-[#6c04fd99]"
+                  : "h-auto lg:h-[780px] border-none"
+              } gap-[23.25px] px-[23.25px] py-8 bg-[#1d1c20] rounded-[29.06px] overflow-visible relative`}
             >
               {/* Show Badge only if this is the Fortress Package */}
               {plan.highlighted && (
@@ -170,7 +170,7 @@ export const PricingPlansSection = (): JSX.Element => {
                 </div>
 
                 {/* Bottom - Investment & Button */}
-                <div className="flex flex-col w-full gap-4">
+                <div className="flex flex-col w-full gap-4 mt-5">
                   {/* <div className="flex flex-col gap-4 p-4 w-full bg-[#ffffff12] rounded-2xl overflow-hidden relative">
                   <div className="flex gap-[23.25px] w-full">
                     <span className="[font-family:'Figtree',Helvetica] font-normal text-white text-[17.4px]">

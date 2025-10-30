@@ -38,7 +38,7 @@ const faqItems = [
 
 export const FaqSection = (): JSX.Element => {
   return (
-  <section className="flex flex-col sm:flex-row w-full items-start justify-center gap-10 sm:gap-14 px-5 sm:px-[120px] py-14 sm:py-20">
+  <section className="flex flex-col sm:flex-row w-full items-start justify-center gap-10 sm:gap-14 px-5 sm:px-[120px] py-1 sm:py-20">
   {/* Left: Header content */}
   <div className="flex flex-col items-center lg:items-start text-center lg:text-start gap-4 sm:flex-1 w-full">
     <Badge className="inline-flex  pl-[15px] pr-[13.75px] pt-[5px] pb-[7px] bg-[#ffffff01] rounded-[32px] border border-solid border-[#4c2f8c] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] h-auto">

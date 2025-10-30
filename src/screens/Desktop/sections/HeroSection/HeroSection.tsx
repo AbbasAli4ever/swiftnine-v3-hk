@@ -148,7 +148,7 @@ export const HeroSection = (): JSX.Element => {
             >
               <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
               <span className="relative z-10 uppercase">
-                Contact Sales Team Now!
+                Talk to us now ! 
               </span>
             </Button>
              <Button

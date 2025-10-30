@@ -1,4 +1,4 @@
-import { MailIcon, PhoneIcon } from "lucide-react";
+import { MailIcon, MapPin, PhoneIcon } from "lucide-react";
 import React from "react";
 
 const achievements = [
@@ -69,6 +69,19 @@ export const FooterSection = (): JSX.Element => {
                   WhatsApp: +44 7848 102776
                 </span>
               </div>
+             <div className="flex items-center w-full gap-3">
+  <MapPin className="w-5 h-5 text-zinc-400" />
+  <span className="[font-family:'Figtree',Helvetica] text-zinc-400 text-sm lg:text-base leading-6 whitespace-nowrap">
+    16192 Coastal Hwy, Lewes, DE 19958, USA.
+  </span>
+</div>
+
+       <div className="flex items-center w-full gap-3">
+  <MapPin className="w-5 h-5 text-zinc-400" />
+  <span className="[font-family:'Figtree',Helvetica] text-zinc-400 text-sm lg:text-base leading-6 whitespace-nowrap">
+    Sharjah Media City, Al Messaned,Al <br></br>Mitsannid - Sharjah - United Arab Emirates.
+  </span>
+</div>
             </div>
           </div>
         </div>

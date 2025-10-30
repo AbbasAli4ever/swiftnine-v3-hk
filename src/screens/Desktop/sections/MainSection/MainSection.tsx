@@ -138,23 +138,32 @@ export const MainSection = (): JSX.Element => {
 
   // 👇 Type hint for the video element
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  useEffect(() => {
-    if (videoRef.current) {
-      videoRef.current.load();
-      videoRef.current.muted = isMuted; // ensure consistency
-      videoRef.current.play().catch(() => {});
-    }
-  }, [currentIndex, isMuted]);
+ useEffect(() => {
+  if (videoRef.current) {
+    videoRef.current.muted = isMuted;
+    videoRef.current.play().catch(() => {});
+  }
+}, [isMuted]); // only handle mute/unmute
 
-  useEffect(() => {
-    if (videoRef.current) {
-      // safely call .load() and .play()
-      videoRef.current.load();
-      videoRef.current.play().catch(() => {
-        // ignore autoplay blocking
-      });
-    }
-  }, [currentIndex]);
+
+
+
+useEffect(() => {
+  if (videoRef.current) {
+    videoRef.current.load();
+    videoRef.current.play().catch(() => {});
+  }
+}, [currentIndex]); // only handle new video load
+
+  // useEffect(() => {
+  //   if (videoRef.current) {
+  //     // safely call .load() and .play()
+  //     videoRef.current.load();
+  //     videoRef.current.play().catch(() => {
+  //       // ignore autoplay blocking
+  //     });
+  //   }
+  // }, [currentIndex]);
 
   const nextVideo = () => {
     setCurrentIndex((prev) => (prev + 1) % videos.length);
@@ -248,7 +257,7 @@ export const MainSection = (): JSX.Element => {
   }, []);
 
   return (
-    <section className="flex flex-col w-full items-center gap-[30px] pt-[3px] pb-[72px] px-4 sm:px-0 relative mt-20 mb-20">
+    <section className="flex flex-col w-full items-center gap-[30px] pt-[3px] pb-[72px] px-4 sm:px-0 relative mt-5 lg:mt-20 ">
       <div className="relative w-full max-w-[1440px]  h-[261px] z-[1]">
         <Badge className="bg-[#100e15] mb-4 mx-auto flex justify-center w-fit rounded-[32px] border border-solid border-[#4c2f8c] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] px-[15px] py-[5px] h-auto">
           <span className="[font-family:'Inter',Helvetica] font-medium text-[#ffffff66] text-sm tracking-[0] leading-5">
@@ -272,36 +281,37 @@ export const MainSection = (): JSX.Element => {
           <CardContent className="relative w-full h-full p-0">
             {/* Video */}
             <video
-              ref={videoRef}
-              className="absolute left-[15px] bottom-[15px] w-[calc(100%-30px)] sm:w-[359px] h-[549px] rounded-[21.9px] object-cover"
-              src={videos[currentIndex].video}
-              controls={false}
-              autoPlay
-              muted
-              loop
-            />
+  ref={videoRef}
+  className="absolute left-[15px] bottom-[15px] w-[calc(100%-30px)] sm:w-[359px] h-[549px] rounded-[21.9px] object-cover"
+  src={videos[currentIndex].video}
+  playsInline
+  autoPlay
+  muted
+  loop
+  controls={false}
+/>
 
             {/* Gradient Overlay */}
             <div className="absolute left-[15px] bottom-3.5 w-[calc(100%-30px)] sm:w-[359px] h-[549px] rounded-[17.9px] bg-[linear-gradient(180deg,rgba(102,102,102,0)_0%,rgba(0,0,0,1)_100%)]" />
 
             {/* Mute/Unmute Button */}
             <button
-  onClick={() => {
-    if (videoRef.current) {
-      const newMuted = !isMuted;
-      videoRef.current.muted = newMuted;
-      setIsMuted(newMuted);
-    }
-  }}
-  className="absolute top-5 right-5 z-10 bg-[#c4c4c4] text-white rounded-full w-[40px] h-[40px] flex items-center justify-center transition-all"
-  aria-label="Toggle sound"
->
-  <img
-    src={isMuted ? "/mute.png" : "/unmute.png"}
-    alt={isMuted ? "Muted" : "Unmuted"}
-    className="w-5 h-5 transition-opacity duration-200"
-  />
-</button>
+              onClick={() => {
+                if (videoRef.current) {
+                  const newMuted = !isMuted;
+                  videoRef.current.muted = newMuted;
+                  setIsMuted(newMuted);
+                }
+              }}
+              className="absolute top-5 right-5 z-10 bg-[#c4c4c4] text-white rounded-full w-[40px] h-[40px] flex items-center justify-center transition-all"
+              aria-label="Toggle sound"
+            >
+              <img
+                src={isMuted ? "/mute.png" : "/unmute.png"}
+                alt={isMuted ? "Muted" : "Unmuted"}
+                className="w-5 h-5 transition-opacity duration-200"
+              />
+            </button>
 
             {/* Bottom content: Avatar + Arrows */}
             <div className="absolute left-[29px] bottom-[31px] w-[calc(100%-58px)] flex items-center justify-between">
