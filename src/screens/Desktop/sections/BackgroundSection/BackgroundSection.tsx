@@ -14,7 +14,7 @@ export const BackgroundSection = (): JSX.Element => {
     <section className="relative container flex justify-center w-full h-full overflow-hidden rounded-3xl">
       {/* Background Image */}
       <img
-  className="absolute object-cover w-full h-full -translate-x-1/2 left-1/2 sm:h-auto"
+  className="absolute object-cover w-full h-full -translate-x-1/2 left-1/2 sm:h-full"
   alt="Rectangle"
   src="/redbg.png"
 />

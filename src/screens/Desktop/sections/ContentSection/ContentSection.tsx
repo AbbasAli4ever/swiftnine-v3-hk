@@ -10,6 +10,7 @@ const steps = [
     number: "2",
     description: "Choose your package and company name",
   },
+  
   {
     number: "3",
     description: "Make payment (card or bank transfer)",
@@ -47,7 +48,7 @@ export const ContentSection = (): JSX.Element => {
         </div>
       </header>
 
-      <div className="relative flex flex-col sm:flex-row items-start sm:items-center gap-0 sm:gap-[22px] w-full justify-between">
+      <div className="relative flex flex-col sm:flex-row items-start gap-0 sm:gap-[20px] w-full justify-between">
         {/* Horizontal line only on desktop */}
         <img
           className="hidden sm:block absolute top-6 left-1/2 -translate-x-1/2 w-[1552px] h-px object-cover"
@@ -70,7 +71,7 @@ export const ContentSection = (): JSX.Element => {
             </Badge>
 
             <div className="flex flex-col items-center  text-center">
-              <p className=" px-20 lg:px-0 text-[#dfdfdf] text-[16px] lg:text-[40px] ">
+              <p className=" px-20 lg:px-0 text-[#dfdfdf] text-[16px] lg:text-[20px] ">
                 {step.description}
               </p>
             </div>
