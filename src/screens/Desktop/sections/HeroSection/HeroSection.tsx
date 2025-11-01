@@ -138,7 +138,7 @@ export const HeroSection = (): JSX.Element => {
                 }
 
                 // ✅ Open WhatsApp chat
-                window.open("https://wa.me/447848102776", "_blank");
+                window.open("https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions", "_blank");
               }}
               className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#6d05fe]
              rounded-lg text-white text-sm sm:text-base font-semibold relative

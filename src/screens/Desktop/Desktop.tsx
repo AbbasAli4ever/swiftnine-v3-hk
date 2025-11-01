@@ -41,7 +41,7 @@ export const Desktop = (): JSX.Element => {
         <div className="flex items-center gap-2 sm:gap-4">
           {/* WhatsApp Button */}
           <button
-            onClick={() => window.open("https://wa.me/447848102776", "_blank")}
+            onClick={() => window.open("https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions", "_blank")}
             className="flex items-center justify-center gap-2 px-3 sm:px-6 py-2
                        bg-[#6c04fd] rounded-lg overflow-hidden cursor-pointer
                        transition hover:opacity-90 relative text-xs sm:text-sm md:text-base"

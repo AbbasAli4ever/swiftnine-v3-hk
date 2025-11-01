@@ -65,7 +65,7 @@ export const LazyLoadingSection = (): JSX.Element => {
               }
 
               // ✅ Open WhatsApp link in a new tab
-              window.open("https://wa.me/447848102776", "_blank");
+              window.open("https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions", "_blank");
             }}
             className="h-auto px-6 py-3 bg-[#6d05fe] hover:bg-[#6d05fe]/90 rounded-xl
              shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
