@@ -31,18 +31,36 @@
   </script> -->
 
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YSWT21278L"></script>
-  <script> window.dataLayer = window.dataLayer || []; function
-      gtag() { dataLayer.push(arguments); } gtag('js', new Date());
-    gtag('config', 'G-YSWT21278L'); </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPCP2CZ4K2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+
+    // Initialize GA
+    gtag('js', new Date());
+
+    // Configure your Google properties here
+    gtag('config', 'G-KPCP2CZ4K2'); // your main GA4 tag
+    gtag('config', 'G-YSWT21278L'); // secondary GA property (optional)
+    gtag('config', 'AW-11491128608'); // Google Ads conversion tag
+
+    // Optional: Example conversion event (trigger on actual user action instead of page load)
+
+    gtag("event", "conversion", {
+      send_to: "AW-11491128608/K9pqCOyrka0bEKDqsucq",
+      value: 1.0,
+      currency: "EUR",
+    });
+  </script>
+
   <!-- Meta Pixel Code -->
   <script>
     !(function (f, b, e, v, n, t, s) {
       if (f.fbq) return;
       n = f.fbq = function () {
-        n.callMethod
-          ? n.callMethod.apply(n, arguments)
-          : n.queue.push(arguments);
+        n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
       };
       if (!f._fbq) f._fbq = n;
       n.push = n;
@@ -54,38 +72,12 @@
       t.src = v;
       s = b.getElementsByTagName(e)[0];
       s.parentNode.insertBefore(t, s);
-    })(
-      window,
-      document,
-      "script",
-      "https://connect.facebook.net/en_US/fbevents.js"
-    );
+    })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+
     fbq("init", "2216128878898350");
     fbq("track", "PageView");
   </script>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KPCP2CZ4K2"></script>
-  <script>
-    fbq("track", "Contact");
-  </script>
-
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-    gtag("js", new Date());
-    gtag("config", "G-KPCP2CZ4K2");
-  </script>
-
-  <!-- Event snippet for Outbound click conversion page -->
-  <script>
-    gtag("event", "conversion", {
-      send_to: "AW-11491128608/K9pqCOyrka0bEKDqsucq",
-      value: 1.0,
-      currency: "EUR",
-    });
-  </script>
+  <!-- End Meta Pixel Code -->
 
   <style>
     video::-webkit-media-controls {
