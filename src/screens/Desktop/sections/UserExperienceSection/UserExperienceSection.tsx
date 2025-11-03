@@ -9,7 +9,7 @@ const riskCards = [
     title: "Shopify stores suspended\nwithout warning",
     amount: "$245,27",
     platform: "Shopify",
-    image: "/image-2.png",
+    image: "/image-2.webp",
     group: "/group-691314571.png",
     bgRectangles: ["/rectangle-14.svg", "/rectangle-26.svg"],
     bgPositions: ["top-[170px] left-[-450px]", "top-[170px] left-[210px]"],
@@ -20,7 +20,7 @@ const riskCards = [
     title: "Stripe accounts frozen with\nthousands inside",
     amount: "$547,39",
     platform: "Stripe",
-    image: "/image-2-1.png",
+    image: "/image-2-1.webp",
     group: "/group-691314571-1.png",
     bgRectangles: ["/rectangle-19.svg", "/rectangle-15.svg"],
     bgPositions: ["top-[179px] left-[-357px]", "top-[169px] left-[193px]"],
@@ -140,7 +140,7 @@ export const UserExperienceSection = (): JSX.Element => {
                       <img
                         className="w-[63.26px] h-[63.26px] rounded-[12.5px] object-cover"
                         alt="Shopify logo"
-                        src="/image-2.png"
+                        src="/image-2.webp"
                       />
                       <div className="flex flex-col gap-[9px]">
                         <div className="font-semibold text-[#d03232] text-[24.8px] text-center leading-[27.2px]">
@@ -231,11 +231,14 @@ export const UserExperienceSection = (): JSX.Element => {
                           </div>
                         </div>
 
-                        <img
-                          className="mt-[-9.22px] mb-[-31.71px] mr-[-29.00px]"
-                          alt="Value indicator"
-                          src="/value.svg"
-                        />
+                      <img
+  className="mt-[-9.22px] mb-[-31.71px] mr-[-29.00px]"
+  alt="Value indicator"
+  src="/value.svg"
+  width={100}   // set the actual width of your SVG
+  height={100}  // set the actual height of your SVG
+/>
+
                       </div>
 
                       {barChartData.map((bar, index) => (
@@ -317,7 +320,7 @@ export const UserExperienceSection = (): JSX.Element => {
                       <img
                         className="w-[63.26px] h-[63.26px] rounded-[12.5px] object-cover"
                         alt="Shopify logo"
-                        src="/image-2-1.png"
+                        src="/image-2-1.webp"
                       />
                       <div className="flex flex-col gap-[9px]">
                         <div className="font-semibold text-[#d03232] text-[24.8px] text-center leading-[27.2px]">

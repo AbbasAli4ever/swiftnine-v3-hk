@@ -15,6 +15,23 @@ export const HeroSection = (): JSX.Element => {
   const mobileIllustrationRef = useRef<HTMLImageElement>(null);
   const [showCalendly, setShowCalendly] = useState(false);
 
+useEffect(() => {
+  const imagesToPreload = ["/bgse.png", "/illustration.svg", "/Millustration.svg"];
+  const loadedImages: HTMLImageElement[] = [];
+
+  imagesToPreload.forEach((src) => {
+    const img = new Image();
+    img.src = src;
+    loadedImages.push(img);
+  });
+
+  return () => {
+    // Cleanup references to allow GC
+    loadedImages.length = 0;
+  };
+}, []);
+
+
   useEffect(() => {
     const animate = (el: HTMLImageElement | null) => {
       if (!el) return;
@@ -48,11 +65,14 @@ export const HeroSection = (): JSX.Element => {
   return (
     <section className="relative flex flex-col items-center justify-center w-full gap-8 px-4 py-12 md:px-8 lg:px-0 md:py-16">
       {/* Background Light */}
-      <img
-        className="absolute mt-[-15%] left-0 w-full object-cover opacity-70 blur-[66px] backdrop-blur-[100px]"
-        alt="Light"
-        src="/bgse.png"
-      />
+     <img
+  className="absolute top-0 left-0 w-full h-full object-cover opacity-70 blur-[40px] md:blur-[66px]"
+  alt="Light"
+  src="/bgse.png"
+    width={100}   // set the actual width of your SVG
+  height={100} 
+/>
+
 
       {/* Floating Illustration */}
       <img
@@ -61,12 +81,15 @@ export const HeroSection = (): JSX.Element => {
         alt="Illustration"
         src="/illustration.svg"
       />
-      <img
-        ref={mobileIllustrationRef}
-        className="block lg:hidden relative w-[100%] max-w-none sm:w-full sm:max-w-[1000px] md:max-w-[100%] h-auto object-contain mx-auto"
-        alt="MIllustration"
-        src="/Millustration.svg"
-      />
+     <img
+  ref={mobileIllustrationRef}
+  className="block lg:hidden relative w-[100%] max-w-none sm:w-full sm:max-w-[1000px] md:max-w-[100%] h-auto object-contain mx-auto"
+  alt="MIllustration"
+  src="/Millustration.svg"
+  width={1200}
+  height={800}
+/>
+
 
       <div className="relative flex flex-col items-center w-full gap-14 max-w-7xl">
         {/* Top Badge */}

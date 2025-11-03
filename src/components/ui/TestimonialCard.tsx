@@ -6,7 +6,7 @@ interface TestimonialCardProps {
   text: string;
   name: string;
   handle: string;
-  mask: string;
+  // mask: string;
 }
 
 const TestimonialCard: React.FC<TestimonialCardProps> = ({
@@ -14,7 +14,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
   text,
   name,
   handle,
-  mask,
+
 }) => {
   return (
     <div className="relative w-[90vw]  sm:w-[480px] md:w-[420px] lg:w-[460px] xl:w-[420px] sm:h-[280px] md:h-[300px] lg:h-[320px] xl:h-[285px] rounded-2xl border border-[#2a2a3a] bg-[#18181c] overflow-hidden shadow-lg">

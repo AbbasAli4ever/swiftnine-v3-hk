@@ -6,35 +6,35 @@ import { Modal } from "../../../../components/ui/Modal";
 
 const features = [
   {
-    icon: "/image-4.png",
+    icon: "/image-4.webp",
     ellipse: "/ellipse-207-3.svg",
     title: "Hong Kong Company",
     description: "Registration in 3-4 days",
     rectangle: "/rectangle-22.svg",
   },
   {
-    icon: "/image-3.png",
+    icon: "/image-3.webp",
     ellipse: "/ellipse-207-2.svg",
     title: "PayPal Business",
     description: "6% dispute tolerance (vs 1% elsewhere)",
     rectangle: "/rectangle-18.svg",
   },
   {
-    icon: "/image-5.png",
+    icon: "/image-5.webp",
     ellipse: "/ellipse-207-1.svg",
     title: "Airwallex Account",
     description: "Multi-currency payment\nprocessing",
     rectangle: "/rectangle-3.svg",
   },
   {
-    icon: "/image-6.png",
+    icon: "/image-6.webp",
     ellipse: "/ellipse-207.svg",
     title: "Payoneer VIP",
     description: "Instant global transfers",
     rectangle: "/rectangle-1.svg",
   },
   {
-    icon: "/group-691314572.png",
+    icon: "/group-691314572.webp",
     ellipse: null,
     title: "9+ PayPal Reps",
     description: "Dedicated support on standby",

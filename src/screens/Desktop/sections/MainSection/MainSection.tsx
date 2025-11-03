@@ -12,15 +12,15 @@ const testimonials = [
     avatar: "/profile.png",
     name: "João Sapinho",
     handle: "@JoaoSapinho",
-    mask: "/pseudo-mask-group-1.svg",
+    // mask: "/pseudo-mask-group-1.svg",
   },
   {
     stars: "/container.svg",
     text: "Had a really great experience with SwiftNine! Great service and would recommend to my friends and family.",
-    avatar: "/image-2.png",
+    avatar: "/image-2.webp",
     name: "Alika Gestopa",
     handle: "@AlikaGestopa",
-    mask: "/pseudo-mask-group-2.svg",
+   
   },
   {
     stars: "/container.svg",
@@ -28,23 +28,23 @@ const testimonials = [
     avatar: "/image-10.png",
     name: "Selavine",
     handle: "@Selavine",
-    mask: "/pseudo-mask-group-10.svg",
+  
   },
   {
     stars: "/container.svg",
     text: "SWIFTNINE is absolutely outstanding! 🌟🌟🌟 Their assistance was incredibly helpful, and I couldn’t be more satisfied.  🤝🙂",
-    avatar: "/image-3.png",
+    avatar: "/image-3.webp",
     name: "Monette Huan",
     handle: "@MonetteHuan",
-    mask: "/pseudo-mask-group-3.svg",
+  
   },
   {
     stars: "/container.svg",
     text: "Topnotch service! Fast response with fast delivery. The support is amazing as well, I had no issues or anything during the process! I highly recommend it!",
-    avatar: "/image-4.png",
+    avatar: "/image-4.webp",
     name: "Selim Onbekend",
     handle: "@SelimOnbekend",
-    mask: "/pseudo-mask-group-4.svg",
+ 
   },
   {
     stars: "/container.svg",
@@ -52,15 +52,15 @@ const testimonials = [
     avatar: "/image-1.png",
     name: "Davidsantoos YT",
     handle: "@Davidsantoos",
-    mask: "/pseudo-mask-group-5.svg",
+   
   },
   {
     stars: "/container.svg",
     text: "I had an amazing experience with SwiftNine Limited – their service is absolutely outstanding. They helped me set up a Hong Kong company (HKA), open a bank account, and navigate the whole process with impressive speed and efficiency. Compared to other providers, their pricing is unbeatable – it's honestly a no-brainer. ",
-    avatar: "/image-5.png",
+    avatar: "/image-5.webp",
     name: "gli mea",
     handle: "@GliMea",
-    mask: "/pseudo-mask-group-6.svg",
+   
   },
   {
     stars: "/container.svg",
@@ -68,7 +68,7 @@ const testimonials = [
     avatar: "/image-7.png",
     name: "Hugo Buil",
     handle: "@Hugo",
-    mask: "/pseudo-mask-group-8.svg",
+ 
   },
   {
     stars: "/container.svg",
@@ -76,7 +76,7 @@ const testimonials = [
     avatar: "/image-9.png",
     name: "David Sousa",
     handle: "@DavidSousa",
-    mask: "/pseudo-mask-group-9.svg",
+  
   },
   {
     stars: "/container.svg",
@@ -84,7 +84,7 @@ const testimonials = [
     avatar: "/profile.png",
     name: "Gonçalo Ferreira",
     handle: "@Goncalo",
-    mask: "/pseudo-mask-group-7.svg",
+   
   },
 ];
 
@@ -265,7 +265,7 @@ useEffect(() => {
           </span>
         </Badge>
 
-        <h2 className="flex flex-col items-center justify-center text-5xl sm:text-[56px] sm:leading-[64px] font-medium text-center  font-['Roboto'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+        <h2 className="flex flex-col items-center justify-center text-5xl sm:text-[56px] sm:leading-[64px] font-medium text-center   text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
           Our Clients Come
           <br />
           First, Always
@@ -306,22 +306,26 @@ useEffect(() => {
               className="absolute top-5 right-5 z-10 bg-[#c4c4c4] text-white rounded-full w-[40px] h-[40px] flex items-center justify-center transition-all"
               aria-label="Toggle sound"
             >
-              <img
-                src={isMuted ? "/mute.png" : "/unmute.png"}
-                alt={isMuted ? "Muted" : "Unmuted"}
-                className="w-5 h-5 transition-opacity duration-200"
-              />
+            <img
+  src={isMuted ? "/mute.png" : "/unmute.png"}
+  alt={isMuted ? "Muted" : "Unmuted"}
+  width={20} // w-5 = 1.25rem = 20px
+  height={20}
+  className="w-5 h-5 transition-opacity duration-200"
+/>
             </button>
 
             {/* Bottom content: Avatar + Arrows */}
             <div className="absolute left-[29px] bottom-[31px] w-[calc(100%-58px)] flex items-center justify-between">
               {/* Left side: user info */}
               <div className="flex items-center gap-[14.6px]">
-                <img
-                  className="w-[40.14px] h-[40.14px] rounded-full"
-                  alt={videos[currentIndex].name}
-                  src={videos[currentIndex].avatar}
-                />
+               <img
+  className="w-[40.14px] h-[40.14px] rounded-full"
+  alt={videos[currentIndex].name}
+  src={videos[currentIndex].avatar}
+  width={40}
+  height={40}
+/>
                 <div className="flex flex-col">
                   <div className="font-medium text-[#f4f0ff] text-[14.6px] leading-[21.9px] font-inter">
                     {videos[currentIndex].name}
@@ -379,7 +383,7 @@ useEffect(() => {
                     text={testimonial.text}
                     name={testimonial.name}
                     handle={testimonial.handle}
-                    mask={testimonial.mask}
+                                 
                   />
                 </div>
               ))}
@@ -397,7 +401,7 @@ useEffect(() => {
                     text={testimonial.text}
                     name={testimonial.name}
                     handle={testimonial.handle}
-                    mask={testimonial.mask}
+                
                   />
                 </div>
               ))}
