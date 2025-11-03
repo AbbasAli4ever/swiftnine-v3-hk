@@ -1,5 +1,7 @@
 "use client";
-import React, { useState } from "react";
+
+import React, { useState, lazy, Suspense } from "react";
+
 import { BackgroundSection } from "./sections/BackgroundSection";
 import { ContentSection } from "./sections/ContentSection";
 import { ExperienceWrapperSection } from "./sections/ExperienceWrapperSection";
@@ -15,6 +17,8 @@ import { PricingPlansSection } from "./sections/PricingPlansSection";
 import { TestimonialsSection } from "./sections/TestimonialsSection";
 import { UserExperienceSection } from "./sections/UserExperienceSection";
 import { Modal } from "../../components/ui/Modal";
+
+
 
 export const Desktop = (): JSX.Element => {
   const [showCalendly, setShowCalendly] = useState(false);
@@ -41,7 +45,12 @@ export const Desktop = (): JSX.Element => {
         <div className="flex items-center gap-2 sm:gap-4">
           {/* WhatsApp Button */}
           <button
-            onClick={() => window.open("https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions", "_blank")}
+            onClick={() =>
+              window.open(
+                "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                "_blank"
+              )
+            }
             className="flex items-center justify-center gap-2 px-3 sm:px-6 py-2
                        bg-[#6c04fd] rounded-lg overflow-hidden cursor-pointer
                        transition hover:opacity-90 relative text-xs sm:text-sm md:text-base"
@@ -56,13 +65,15 @@ export const Desktop = (): JSX.Element => {
             </span>
 
             {/* Glow effect */}
-            <div className="absolute top-2 left-[-3.5rem] w-[80px] h-[60px] sm:w-[98px] sm:h-[70px]
-                            rounded-[49px/35px] bg-[#d9d9d9] blur-[24px] sm:blur-[27px]" />
+            <div
+              className="absolute top-2 left-[-3.5rem] w-[80px] h-[60px] sm:w-[98px] sm:h-[70px]
+                            rounded-[49px/35px] bg-[#d9d9d9] blur-[24px] sm:blur-[27px]"
+            />
           </button>
 
           {/* Schedule Meeting Button */}
           <button
-         onClick={() => setShowCalendly(true)}
+            onClick={() => setShowCalendly(true)}
             className="flex items-center justify-center px-3 sm:px-6 py-2
                        border border-white/20 hover:bg-white/10 rounded-lg
                        text-white font-bold text-[9px] sm:text-sm md:text-base whitespace-nowrap transition"
@@ -75,33 +86,42 @@ export const Desktop = (): JSX.Element => {
       {/* Main Page Content */}
       <div className="max-w-[1440px] mx-auto pt-[90px] px-4 sm:px-6 md:px-10 lg:px-0">
         <HeroSection />
-        <TestimonialsSection />
-        <UserExperienceSection />
-        <FeatureHighlightSection />
-        <FeatureWrapperSection />
-        <ExperienceWrapperSection />
-        <MainContentSection />
-        <PricingPlansSection />
-        <MainSection />
-        <FaqSection />
-        <BackgroundSection />
-        <ContentSection />
-        <LazyLoadingSection />
+        <Suspense
+          fallback={
+            <div className="text-white text-center py-10">Loading...</div>
+          }
+        >
+          <TestimonialsSection />
+          <UserExperienceSection />
+          <FeatureHighlightSection />
+          <FeatureWrapperSection />
+          <ExperienceWrapperSection />
+          <MainContentSection />
+          <PricingPlansSection />
+          <MainSection />
+          <FaqSection />
+          <BackgroundSection />
+          <ContentSection />
+          <LazyLoadingSection />
+        </Suspense>
       </div>
 
       <FooterSection />
 
-  <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
-        <iframe
-          src="https://calendly.com/numair-swiftnine/30min"
-          width="100%"
-          height="850"
-          frameBorder="0"
-          allowFullScreen
-          className="rounded-b-xl"
-        ></iframe>
-      </Modal>
-
+      <Suspense fallback={null}>
+        {showCalendly && (
+          <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
+            <iframe
+              src="https://calendly.com/numair-swiftnine/30min"
+              width="100%"
+              height="850"
+              frameBorder="0"
+              allowFullScreen
+              className="rounded-b-xl"
+            ></iframe>
+          </Modal>
+        )}
+      </Suspense>
     </div>
   );
 };

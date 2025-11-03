@@ -15,22 +15,25 @@ export const HeroSection = (): JSX.Element => {
   const mobileIllustrationRef = useRef<HTMLImageElement>(null);
   const [showCalendly, setShowCalendly] = useState(false);
 
-useEffect(() => {
-  const imagesToPreload = ["/bgse.webp", "/illustration.svg", "/Millustration.svg"];
-  const loadedImages: HTMLImageElement[] = [];
+  useEffect(() => {
+    const imagesToPreload = [
+      "/bgse.webp",
+      "/illustration.svg",
+      "/Millustration.svg",
+    ];
+    const loadedImages: HTMLImageElement[] = [];
 
-  imagesToPreload.forEach((src) => {
-    const img = new Image();
-    img.src = src;
-    loadedImages.push(img);
-  });
+    imagesToPreload.forEach((src) => {
+      const img = new Image();
+      img.src = src;
+      loadedImages.push(img);
+    });
 
-  return () => {
-    // Cleanup references to allow GC
-    loadedImages.length = 0;
-  };
-}, []);
-
+    return () => {
+      // Cleanup references to allow GC
+      loadedImages.length = 0;
+    };
+  }, []);
 
   useEffect(() => {
     const animate = (el: HTMLImageElement | null) => {
@@ -65,14 +68,14 @@ useEffect(() => {
   return (
     <section className="relative flex flex-col items-center justify-center w-full gap-8 px-4 py-12 md:px-8 lg:px-0 md:py-16">
       {/* Background Light */}
-     <img
-  className="absolute top-0 left-0 w-full h-full object-cover opacity-70 blur-[40px] md:blur-[66px]"
-  alt="Light"
-  src="/bgse.webp"
-    width={100}   // set the actual width of your SVG
-  height={100} 
-/>
-
+      <img
+        className="absolute top-0 left-0 w-full h-full object-cover opacity-70 blur-[40px] md:blur-[66px]"
+        alt="Light"
+        src="/bgse.webp"
+        width={100} // set the actual width of your SVG
+        height={100}
+        loading="lazy"
+      />
 
       {/* Floating Illustration */}
       <img
@@ -81,15 +84,14 @@ useEffect(() => {
         alt="Illustration"
         src="/illustration.svg"
       />
-     <img
-  ref={mobileIllustrationRef}
-  className="block lg:hidden relative w-[100%] max-w-none sm:w-full sm:max-w-[1000px] md:max-w-[100%] h-auto object-contain mx-auto"
-  alt="MIllustration"
-  src="/Millustration.svg"
-  width={1200}
-  height={800}
-/>
-
+      <img
+        ref={mobileIllustrationRef}
+        className="block lg:hidden relative w-[100%] max-w-none sm:w-full sm:max-w-[1000px] md:max-w-[100%] h-auto object-contain mx-auto"
+        alt="MIllustration"
+        src="/Millustration.svg"
+        width={1200}
+        height={800}
+      />
 
       <div className="relative flex flex-col items-center w-full gap-14 max-w-7xl">
         {/* Top Badge */}
@@ -161,7 +163,10 @@ useEffect(() => {
                 }
 
                 // ✅ Open WhatsApp chat
-                window.open("https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions", "_blank");
+                window.open(
+                  "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                  "_blank"
+                );
               }}
               className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#6d05fe]
              rounded-lg text-white text-sm sm:text-base font-semibold relative
@@ -170,13 +175,10 @@ useEffect(() => {
              hover:bg-[#6d05fe] backdrop-blur-[6px]"
             >
               <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
-              <span className="relative z-10 uppercase">
-                Talk to us now ! 
-              </span>
+              <span className="relative z-10 uppercase">Talk to us now !</span>
             </Button>
-             <Button
-           
-           onClick={() => setShowCalendly(true)}
+            <Button
+              onClick={() => setShowCalendly(true)}
               className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-black
              rounded-lg text-white text-sm sm:text-base font-semibold relative
              overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
@@ -185,10 +187,9 @@ useEffect(() => {
             >
               <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
               <span className="relative z-10 uppercase">
-                  Schedule a Meeting!
+                Schedule a Meeting!
               </span>
             </Button>
-          
           </div>
 
           <p className="px-2 text-sm leading-5 text-center text-zinc-400">
