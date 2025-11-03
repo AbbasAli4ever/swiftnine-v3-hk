@@ -45,7 +45,7 @@ export const NavBar = (): JSX.Element => {
           <a href="/" className="flex items-center gap-3" aria-label="Home">
             <div className="relative h-10 w-[180px]">
               <Image
-                src="/frame-427322003.png"
+                src="/frame-427322003.webp"
                 alt="Logo"
                 fill
                 className="object-contain"

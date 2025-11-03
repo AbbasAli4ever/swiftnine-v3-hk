@@ -29,7 +29,7 @@ export const Desktop = (): JSX.Element => {
         {/* Logo */}
         <div className="flex items-center gap-3">
           <img
-            src="/frame-427322003.png"
+            src="/frame-427322003.webp"
             alt="Frame"
             className="w-[120px] sm:w-[160px] md:w-[180px] h-auto object-contain"
             width={180}

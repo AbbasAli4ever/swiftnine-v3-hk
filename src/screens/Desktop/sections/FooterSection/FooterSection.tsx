@@ -31,7 +31,7 @@ export const FooterSection = (): JSX.Element => {
         <img
           className="w-[160px] lg:w-[214px] h-auto"
           alt="Rectangle"
-          src="/frame-427322003.png"
+          src="/frame-427322003.webp"
         />
         <p className="[font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-base lg:text-lg tracking-[0] leading-6 lg:leading-7">
           Your Gateway to Global eCommerce

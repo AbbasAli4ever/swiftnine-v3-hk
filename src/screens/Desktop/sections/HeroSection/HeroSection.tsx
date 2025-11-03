@@ -16,7 +16,7 @@ export const HeroSection = (): JSX.Element => {
   const [showCalendly, setShowCalendly] = useState(false);
 
 useEffect(() => {
-  const imagesToPreload = ["/bgse.png", "/illustration.svg", "/Millustration.svg"];
+  const imagesToPreload = ["/bgse.webp", "/illustration.svg", "/Millustration.svg"];
   const loadedImages: HTMLImageElement[] = [];
 
   imagesToPreload.forEach((src) => {
@@ -68,7 +68,7 @@ useEffect(() => {
      <img
   className="absolute top-0 left-0 w-full h-full object-cover opacity-70 blur-[40px] md:blur-[66px]"
   alt="Light"
-  src="/bgse.png"
+  src="/bgse.webp"
     width={100}   // set the actual width of your SVG
   height={100} 
 />
