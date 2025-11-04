@@ -1,1 +1,1 @@
-export { PricingPlansSection } from "./PricingPlansSection";
+export { default } from "./PricingPlansSection";

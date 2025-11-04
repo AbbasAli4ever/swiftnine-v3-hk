@@ -4,7 +4,7 @@ import React, { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { Menu, X } from 'lucide-react';
 
-export const NavBar = (): JSX.Element => {
+const NavBar = (): JSX.Element => {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -113,3 +113,4 @@ export const NavBar = (): JSX.Element => {
     </header>
   );
 };
+export default NavBar

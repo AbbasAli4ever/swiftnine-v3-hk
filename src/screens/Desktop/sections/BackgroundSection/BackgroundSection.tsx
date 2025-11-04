@@ -9,7 +9,7 @@ const issues = [
   { text: "20-40% in unnecessary taxes" },
 ];
 
-export const BackgroundSection = (): JSX.Element => {
+const BackgroundSection = (): JSX.Element => {
   return (
     <section className="relative container flex justify-center w-full h-full overflow-hidden rounded-3xl">
       {/* Background Image */}
@@ -66,3 +66,4 @@ export const BackgroundSection = (): JSX.Element => {
     </section>
   );
 };
+export default BackgroundSection

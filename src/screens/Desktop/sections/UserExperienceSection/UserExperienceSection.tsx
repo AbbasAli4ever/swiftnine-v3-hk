@@ -2,30 +2,30 @@ import React from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
 
-const riskCards = [
-  {
-    id: 1,
-    type: "shopify",
-    title: "Shopify stores suspended\nwithout warning",
-    amount: "$245,27",
-    platform: "Shopify",
-    image: "/image-2.webp",
-    group: "/group-691314571.png",
-    bgRectangles: ["/rectangle-14.svg", "/rectangle-26.svg"],
-    bgPositions: ["top-[170px] left-[-450px]", "top-[170px] left-[210px]"],
-  },
-  {
-    id: 2,
-    type: "stripe",
-    title: "Stripe accounts frozen with\nthousands inside",
-    amount: "$547,39",
-    platform: "Stripe",
-    image: "/image-2-1.webp",
-    group: "/group-691314571-1.png",
-    bgRectangles: ["/rectangle-19.svg", "/rectangle-15.svg"],
-    bgPositions: ["top-[179px] left-[-357px]", "top-[169px] left-[193px]"],
-  },
-];
+// const riskCards = [
+//   {
+//     id: 1,
+//     type: "shopify",
+//     title: "Shopify stores suspended\nwithout warning",
+//     amount: "$245,27",
+//     platform: "Shopify",
+//     image: "/image-2.webp",
+//     group: "/group-691314571.png",
+//     bgRectangles: ["/rectangle-14.svg", "/rectangle-26.svg"],
+//     bgPositions: ["top-[170px] left-[-450px]", "top-[170px] left-[210px]"],
+//   },
+//   {
+//     id: 2,
+//     type: "stripe",
+//     title: "Stripe accounts frozen with\nthousands inside",
+//     amount: "$547,39",
+//     platform: "Stripe",
+//     image: "/image-2-1.webp",
+//     group: "/group-691314571-1.png",
+//     bgRectangles: ["/rectangle-19.svg", "/rectangle-15.svg"],
+//     bgPositions: ["top-[179px] left-[-357px]", "top-[169px] left-[193px]"],
+//   },
+// ];
 
 const barChartData = [
   {
@@ -430,3 +430,4 @@ export const UserExperienceSection = (): JSX.Element => {
     </section>
   );
 };
+export default UserExperienceSection

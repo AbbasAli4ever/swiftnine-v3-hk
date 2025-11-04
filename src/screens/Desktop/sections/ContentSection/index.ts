@@ -1,1 +1,1 @@
-export { ContentSection } from "./ContentSection";
+export { default } from "./ContentSection";

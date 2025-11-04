@@ -63,7 +63,7 @@ const pricingPlans = [
   },
 ];
 
-export const PricingPlansSection = (): JSX.Element => {
+const PricingPlansSection = (): JSX.Element => {
   return (
     <section className="flex flex-col items-center gap-[2px] lg:gap-[63px] py-3 lg:py-1 w-full">
       <header className="flex flex-col justify-center gap-[19.38px] items-center">
@@ -239,3 +239,4 @@ export const PricingPlansSection = (): JSX.Element => {
     </section>
   );
 };
+export default PricingPlansSection

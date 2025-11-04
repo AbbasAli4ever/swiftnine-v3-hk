@@ -1,1 +1,1 @@
-export { UserExperienceSection } from "./UserExperienceSection";
+export { default } from "./UserExperienceSection";

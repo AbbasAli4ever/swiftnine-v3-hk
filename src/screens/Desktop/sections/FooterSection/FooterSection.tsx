@@ -10,7 +10,7 @@ const achievements = [
   "24/7 Support Guarantee",
 ];
 
-export const FooterSection = (): JSX.Element => {
+const FooterSection = (): JSX.Element => {
   return (
    <footer className="relative flex flex-col w-full pt-[49px] pb-12 px-4 lg:px-36 border-t border-[#9767e433]">
   {/* Background Image */}
@@ -92,3 +92,4 @@ export const FooterSection = (): JSX.Element => {
 </footer>
   );
 };
+export default FooterSection

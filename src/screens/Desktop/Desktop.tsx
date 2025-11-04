@@ -1,22 +1,22 @@
 "use client";
 
 import React, { useState, lazy, Suspense } from "react";
+const TestimonialsSection = lazy(() => import("./sections/TestimonialsSection"));
+const UserExperienceSection = lazy(() => import("./sections/UserExperienceSection"));
+const FeatureHighlightSection = lazy(() => import("./sections/FeatureHighlightSection"));
+const FeatureWrapperSection = lazy(() => import("./sections/FeatureWrapperSection"));
+const ExperienceWrapperSection = lazy(() => import("./sections/ExperienceWrapperSection"));
+const MainContentSection = lazy(() => import("./sections/MainContentSection"));
+const PricingPlansSection = lazy(() => import("./sections/PricingPlansSection"));
+const MainSection = lazy(() => import("./sections/MainSection"));
+const FaqSection = lazy(() => import("./sections/FaqSection"));
+const BackgroundSection = lazy(() => import("./sections/BackgroundSection"));
+const ContentSection = lazy(() => import("./sections/ContentSection"));
+const LazyLoadingSection = lazy(() => import("./sections/LazyLoadingSection"));
 
-import { BackgroundSection } from "./sections/BackgroundSection";
-import { ContentSection } from "./sections/ContentSection";
-import { ExperienceWrapperSection } from "./sections/ExperienceWrapperSection";
-import { FaqSection } from "./sections/FaqSection";
-import { FeatureHighlightSection } from "./sections/FeatureHighlightSection";
-import { FeatureWrapperSection } from "./sections/FeatureWrapperSection";
-import { FooterSection } from "./sections/FooterSection";
-import { HeroSection } from "./sections/HeroSection";
-import { LazyLoadingSection } from "./sections/LazyLoadingSection";
-import { MainContentSection } from "./sections/MainContentSection";
-import { MainSection } from "./sections/MainSection";
-import { PricingPlansSection } from "./sections/PricingPlansSection";
-import { TestimonialsSection } from "./sections/TestimonialsSection";
-import { UserExperienceSection } from "./sections/UserExperienceSection";
 import { Modal } from "../../components/ui/Modal";
+import HeroSection from "./sections/HeroSection";
+import FooterSection from "./sections/FooterSection";
 
 
 

@@ -1,1 +1,1 @@
-export { FeatureWrapperSection } from "./FeatureWrapperSection";
+export { default } from "./FeatureWrapperSection";

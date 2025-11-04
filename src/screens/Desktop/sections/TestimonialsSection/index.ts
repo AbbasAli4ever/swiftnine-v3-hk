@@ -1,1 +1,2 @@
-export { TestimonialsSection } from "./TestimonialsSection";
+
+export { default } from "./TestimonialsSection";

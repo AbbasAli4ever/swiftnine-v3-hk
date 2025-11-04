@@ -1,1 +1,1 @@
-export { FooterSection } from "./FooterSection";
+export { default } from  "./FooterSection";

@@ -36,7 +36,7 @@ const faqItems = [
   },
 ];
 
-export const FaqSection = (): JSX.Element => {
+const FaqSection = (): JSX.Element => {
   return (
   <section className="flex flex-col sm:flex-row w-full items-start justify-center gap-10 sm:gap-14 px-5 sm:px-[120px] py-1 sm:py-20">
   {/* Left: Header content */}
@@ -90,3 +90,4 @@ export const FaqSection = (): JSX.Element => {
 
   );
 };
+export default FaqSection

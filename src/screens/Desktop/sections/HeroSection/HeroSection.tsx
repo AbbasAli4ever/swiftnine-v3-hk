@@ -10,7 +10,7 @@ const featureBadges = [
   { icon: "✓", text: "VIP Account Managers" },
 ];
 
-export const HeroSection = (): JSX.Element => {
+ const HeroSection = (): JSX.Element => {
   const illustrationRef = useRef<HTMLImageElement>(null);
   const mobileIllustrationRef = useRef<HTMLImageElement>(null);
   const [showCalendly, setShowCalendly] = useState(false);
@@ -210,3 +210,4 @@ export const HeroSection = (): JSX.Element => {
     </section>
   );
 };
+export default  HeroSection

@@ -3,7 +3,7 @@ import React from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
 
-export const FeatureWrapperSection = (): JSX.Element => {
+const FeatureWrapperSection = (): JSX.Element => {
   return (
     <section className="relative w-full rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)]">
        <div className="flex flex-col-reverse items-center gap-8 p-8 lg:flex-row lg:gap-12 lg:p-14">
@@ -61,3 +61,4 @@ export const FeatureWrapperSection = (): JSX.Element => {
     </section>
   );
 };
+export default FeatureWrapperSection

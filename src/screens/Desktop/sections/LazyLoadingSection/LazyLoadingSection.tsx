@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Button } from "../../../../components/ui/button";
 import { Modal } from "../../../../components/ui/Modal";
 
-export const LazyLoadingSection = (): JSX.Element => {
+ const LazyLoadingSection = (): JSX.Element => {
 
    const [showCalendly, setShowCalendly] = useState(false);
   
@@ -114,3 +114,4 @@ export const LazyLoadingSection = (): JSX.Element => {
     </section>
   );
 };
+export default LazyLoadingSection

@@ -1,1 +1,1 @@
-export { FeatureHighlightSection } from "./FeatureHighlightSection";
+export { default } from "./FeatureHighlightSection";

@@ -88,7 +88,7 @@ const testimonials = [
   },
 ];
 
-export const MainSection = (): JSX.Element => {
+const MainSection = (): JSX.Element => {
   const row1Ref = useRef<HTMLDivElement>(null);
   const row2Ref = useRef<HTMLDivElement>(null);
   const wrapperRef = useRef<HTMLDivElement>(null);
@@ -413,3 +413,4 @@ useEffect(() => {
     </section>
   );
 };
+export default MainSection

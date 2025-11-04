@@ -29,7 +29,7 @@ const steps = [
   },
 ];
 
-export const ContentSection = (): JSX.Element => {
+const ContentSection = (): JSX.Element => {
   return (
     <section className="flex container flex-col items-center gap-[73px] py-0 w-full my-5 lg:my-52 px-4 sm:px-0">
       <header className="flex flex-col items-start gap-[19.31px] w-full">
@@ -82,3 +82,4 @@ export const ContentSection = (): JSX.Element => {
     </section>
   );
 };
+export default ContentSection

@@ -1,1 +1,1 @@
-export { MainSection } from "./MainSection";
+export { default } from  "./MainSection";

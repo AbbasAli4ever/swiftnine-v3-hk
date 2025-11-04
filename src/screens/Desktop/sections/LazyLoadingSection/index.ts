@@ -1,1 +1,1 @@
-export { LazyLoadingSection } from "./LazyLoadingSection";
+export { default } from  "./LazyLoadingSection";

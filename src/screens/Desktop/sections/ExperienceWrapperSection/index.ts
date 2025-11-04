@@ -1,1 +1,1 @@
-export { ExperienceWrapperSection } from "./ExperienceWrapperSection";
+export { default } from "./ExperienceWrapperSection";

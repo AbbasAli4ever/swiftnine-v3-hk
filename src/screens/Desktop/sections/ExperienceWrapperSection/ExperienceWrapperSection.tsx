@@ -49,7 +49,7 @@ const features = [
   },
 ];
 
-export const ExperienceWrapperSection = (): JSX.Element => {
+const ExperienceWrapperSection = (): JSX.Element => {
 
      const [showCalendly, setShowCalendly] = useState(false);
   
@@ -264,3 +264,4 @@ export const ExperienceWrapperSection = (): JSX.Element => {
     </section>
   );
 };
+export default ExperienceWrapperSection

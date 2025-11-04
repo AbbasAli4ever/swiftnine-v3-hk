@@ -1,7 +1,7 @@
 
 import { Card, CardContent } from "../../../../components/ui/card";
 
-export const FeatureHighlightSection = (): JSX.Element => {
+const FeatureHighlightSection = (): JSX.Element => {
   return (
     <section className="relative w-full rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)]">
       <div className="flex flex-col gap-8 p-6 lg:flex-row sm:p-8 lg:p-12">
@@ -114,3 +114,4 @@ export const FeatureHighlightSection = (): JSX.Element => {
     </section>
   );
 };
+export default FeatureHighlightSection

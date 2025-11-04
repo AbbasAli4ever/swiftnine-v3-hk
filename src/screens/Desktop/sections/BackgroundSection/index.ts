@@ -1,1 +1,1 @@
-export { BackgroundSection } from "./BackgroundSection";
+export { default } from "./BackgroundSection";
