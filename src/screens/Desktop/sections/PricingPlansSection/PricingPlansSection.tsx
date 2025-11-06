@@ -92,7 +92,7 @@ const PricingPlansSection = (): JSX.Element => {
       <div className="relative flex flex-col md:flex-row sm:flex-col items-center justify-center gap-[24px] sm:gap-[38.75px] mx-2">
         {pricingPlans.map((plan, index) => (
           <div
-            className="w-full sm:w-[calc(50%_-_19.375px)] lg:w-[388px] flex justify-center mb-10 "
+            className="w-full sm:w-[calc(50%_-_19.375px)] lg:w-[388px] flex justify-center mb-10 px-2ß sm:px-0 "
             key={index}
           >
             <Card
@@ -128,8 +128,8 @@ const PricingPlansSection = (): JSX.Element => {
                       </p>
                     </div>
 
-                    <div className="flex flex-col gap-[23px] w-full">
-                      <div className="flex items-start gap-[23.25px] w-full">
+                    <div className="flex flex-col gap-[23px] w-full ">
+                      <div className="flex  gap-[10.25px] w-full items-center">
                         <span className="mt-[-0.97px] [font-family:'Figtree',Helvetica] font-normal text-[#cfcfcf] text-[17.4px] text-center tracking-[0] leading-[24.4px] whitespace-nowrap">
                           What&apos;s Included
                         </span>

@@ -66,7 +66,7 @@ const featureBadges = [
   }, []);
 
   return (
-    <section className="relative flex flex-col items-center justify-center w-full gap-8 px-4 py-12 md:px-8 lg:px-0 md:py-16">
+    <section className="relative flex flex-col items-center justify-center w-full gap-8 px-4 py-2 md:px-8 lg:px-0 md:py-7">
       {/* Background Light */}
       <img
         className="absolute top-0 left-0 w-full h-full object-cover opacity-70 blur-[40px] md:blur-[66px]"
@@ -93,16 +93,20 @@ const featureBadges = [
         height={800}
       />
 
-      <div className="relative flex flex-col items-center w-full gap-14 max-w-7xl">
+      <div className="relative flex flex-col items-center w-full lg:gap-12 gap-5 max-w-7xl">
         {/* Top Badge */}
-        <div className="flex flex-col items-center w-full gap-6">
-          <Badge className="inline-flex items-center justify-center gap-2.5 px-2 py-1.5 bg-[#382c4a] rounded-full h-auto text-center text-sm md:text-base hover:bg-[#ffffff0f]">
-            <div className="relative w-[50px] h-[30px] md:w-[26px] md:h-[26px] bg-[#6c04fd4c] rounded-full overflow-hidden">
+        <div className="flex flex-col items-center w-full gap-6 ">
+          <Badge className="inline-flex items-center justify-center gap-2.5 px-2 sm:px-3 py-1.5 bg-[#382c4a] rounded-full h-auto text-center text-sm md:text-base hover:bg-[#ffffff0f]">
+            {/* <div className="relative w-[54px] h-[30px] sm:w-[30px] sm:h-[30px]  bg-[#6c04fd4c] rounded-full overflow-hidden">
               <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 md:w-3 md:h-3 bg-[#6c04fd] rounded-md" />
-            </div>
-
+            </div> */}
+  <img
+        className=" w-7 h-7 object-cover"
+        alt="Background"
+        src="/image-4.webp"
+      />
             <span className="font-normal text-left lg:text-center text-white">
-              1,000+ Stores Processing Millions Monthly Through Our HK Setups
+              2,000+ online stores processing millions monthly through our HK Setups
             </span>
           </Badge>
 
@@ -128,19 +132,21 @@ const featureBadges = [
               and scale your business without limits or bans ever.
             </p>
 
-            {/* Feature Badges */}
-            <div className="flex flex-wrap justify-center w-full gap-3 sm:gap-4">
-              {featureBadges.map((badge, index) => (
-                <Badge
-                  key={index}
-                  variant="secondary"
-                  className="inline-flex font-normal items-center gap-2 py-1 px-2 md:px-3 md:py-2 bg-[#1d1c20b2] rounded-xl text-sm sm:text-base backdrop-blur-[2px] text-white"
-                >
-                  <span className="text-green-400">{badge.icon}</span>
-                  <span className="whitespace-nowrap">{badge.text}</span>
-                </Badge>
-              ))}
-            </div>
+         {/* Feature Badges */}
+<div className="flex flex-wrap justify-center   w-full gap-2 sm:gap-4">
+  {featureBadges.map((badge, index) => (
+    <Badge
+      key={index}
+      variant="secondary"
+      className={`inline-flex font-normal items-center gap-2 py-1 px-2 md:px-3 md:py-2 bg-[#1d1c20b2] text-sm sm:text-base backdrop-blur-[2px] text-white
+        ${index === 2 ? " justify-center sm:w-auto " : ""}
+      `}
+    >
+      <span className="text-green-400">{badge.icon}</span>
+      <span className="whitespace-nowrap text-[11px] sm:text-[16px]">{badge.text}</span>
+    </Badge>
+  ))}
+</div>
           </div>
         </div>
 

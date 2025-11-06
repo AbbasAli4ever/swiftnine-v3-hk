@@ -20,7 +20,6 @@ const testimonials = [
     avatar: "/image-2.webp",
     name: "Alika Gestopa",
     handle: "@AlikaGestopa",
-   
   },
   {
     stars: "/container.svg",
@@ -28,7 +27,6 @@ const testimonials = [
     avatar: "/image-10.png",
     name: "Selavine",
     handle: "@Selavine",
-  
   },
   {
     stars: "/container.svg",
@@ -36,7 +34,6 @@ const testimonials = [
     avatar: "/image-3.webp",
     name: "Monette Huan",
     handle: "@MonetteHuan",
-  
   },
   {
     stars: "/container.svg",
@@ -44,7 +41,6 @@ const testimonials = [
     avatar: "/image-4.webp",
     name: "Selim Onbekend",
     handle: "@SelimOnbekend",
- 
   },
   {
     stars: "/container.svg",
@@ -52,7 +48,6 @@ const testimonials = [
     avatar: "/image-1.png",
     name: "Davidsantoos YT",
     handle: "@Davidsantoos",
-   
   },
   {
     stars: "/container.svg",
@@ -60,7 +55,6 @@ const testimonials = [
     avatar: "/image-5.webp",
     name: "gli mea",
     handle: "@GliMea",
-   
   },
   {
     stars: "/container.svg",
@@ -68,7 +62,6 @@ const testimonials = [
     avatar: "/image-7.png",
     name: "Hugo Buil",
     handle: "@Hugo",
- 
   },
   {
     stars: "/container.svg",
@@ -76,7 +69,6 @@ const testimonials = [
     avatar: "/image-9.png",
     name: "David Sousa",
     handle: "@DavidSousa",
-  
   },
   {
     stars: "/container.svg",
@@ -84,7 +76,6 @@ const testimonials = [
     avatar: "/profile.png",
     name: "Gonçalo Ferreira",
     handle: "@Goncalo",
-   
   },
 ];
 
@@ -138,32 +129,21 @@ const MainSection = (): JSX.Element => {
 
   // 👇 Type hint for the video element
   const videoRef = useRef<HTMLVideoElement | null>(null);
- useEffect(() => {
-  if (videoRef.current) {
-    videoRef.current.muted = isMuted;
-    videoRef.current.play().catch(() => {});
-  }
-}, [isMuted]); // only handle mute/unmute
+  useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.muted = isMuted;
+      videoRef.current.play().catch(() => {});
+    }
+  }, [isMuted]); // only handle mute/unmute
 
+  useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.load();
+      videoRef.current.play().catch(() => {});
+    }
+  }, [currentIndex]); // only handle new video load
 
-
-
-useEffect(() => {
-  if (videoRef.current) {
-    videoRef.current.load();
-    videoRef.current.play().catch(() => {});
-  }
-}, [currentIndex]); // only handle new video load
-
-  // useEffect(() => {
-  //   if (videoRef.current) {
-  //     // safely call .load() and .play()
-  //     videoRef.current.load();
-  //     videoRef.current.play().catch(() => {
-  //       // ignore autoplay blocking
-  //     });
-  //   }
-  // }, [currentIndex]);
+ 
 
   const nextVideo = () => {
     setCurrentIndex((prev) => (prev + 1) % videos.length);
@@ -281,15 +261,15 @@ useEffect(() => {
           <CardContent className="relative w-full h-full p-0">
             {/* Video */}
             <video
-  ref={videoRef}
-  className="absolute left-[15px] bottom-[15px] w-[calc(100%-30px)] sm:w-[359px] h-[549px] rounded-[21.9px] object-cover"
-  src={videos[currentIndex].video}
-  playsInline
-  autoPlay
-  muted
-  loop
-  controls={false}
-/>
+              ref={videoRef}
+              className="absolute left-[15px] bottom-[15px] w-[calc(100%-30px)] sm:w-[359px] h-[549px] rounded-[21.9px] object-cover"
+              src={videos[currentIndex].video}
+              playsInline
+              autoPlay
+              muted
+              loop
+              controls={false}
+            />
 
             {/* Gradient Overlay */}
             <div className="absolute left-[15px] bottom-3.5 w-[calc(100%-30px)] sm:w-[359px] h-[549px] rounded-[17.9px] bg-[linear-gradient(180deg,rgba(102,102,102,0)_0%,rgba(0,0,0,1)_100%)]" />
@@ -306,26 +286,26 @@ useEffect(() => {
               className="absolute top-5 right-5 z-10 bg-[#c4c4c4] text-white rounded-full w-[40px] h-[40px] flex items-center justify-center transition-all"
               aria-label="Toggle sound"
             >
-            <img
-  src={isMuted ? "/mute.png" : "/unmute.png"}
-  alt={isMuted ? "Muted" : "Unmuted"}
-  width={20} // w-5 = 1.25rem = 20px
-  height={20}
-  className="w-5 h-5 transition-opacity duration-200"
-/>
+              <img
+                src={isMuted ? "/mute.png" : "/unmute.png"}
+                alt={isMuted ? "Muted" : "Unmuted"}
+                width={20} // w-5 = 1.25rem = 20px
+                height={20}
+                className="w-5 h-5 transition-opacity duration-200"
+              />
             </button>
 
             {/* Bottom content: Avatar + Arrows */}
             <div className="absolute left-[29px] bottom-[31px] w-[calc(100%-58px)] flex items-center justify-between">
               {/* Left side: user info */}
               <div className="flex items-center gap-[14.6px]">
-               <img
-  className="w-[40.14px] h-[40.14px] rounded-full"
-  alt={videos[currentIndex].name}
-  src={videos[currentIndex].avatar}
-  width={40}
-  height={40}
-/>
+                <img
+                  className="w-[40.14px] h-[40.14px] rounded-full"
+                  alt={videos[currentIndex].name}
+                  src={videos[currentIndex].avatar}
+                  width={40}
+                  height={40}
+                />
                 <div className="flex flex-col">
                   <div className="font-medium text-[#f4f0ff] text-[14.6px] leading-[21.9px] font-inter">
                     {videos[currentIndex].name}
@@ -383,7 +363,6 @@ useEffect(() => {
                     text={testimonial.text}
                     name={testimonial.name}
                     handle={testimonial.handle}
-                                 
                   />
                 </div>
               ))}
@@ -401,7 +380,6 @@ useEffect(() => {
                     text={testimonial.text}
                     name={testimonial.name}
                     handle={testimonial.handle}
-                
                   />
                 </div>
               ))}
@@ -413,4 +391,4 @@ useEffect(() => {
     </section>
   );
 };
-export default MainSection
+export default MainSection;

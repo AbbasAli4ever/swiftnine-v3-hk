@@ -30,9 +30,9 @@ const FeatureHighlightSection = (): JSX.Element => {
 
           {/* CARD 1 */}
           <Card className="absolute top-[5%] left-[5%] w-[80%] sm:w-[70%] h-[150px] sm:h-[170px] bg-[#2a292d] border-0 rounded-[15px] overflow-hidden shadow-[-8px_8px_11px_#0b0b0b2b]">
-            <CardContent className="flex flex-col h-full gap-4 p-4">
+            <CardContent className="flex flex-col h-full gap-4">
               <div className="flex items-center gap-4">
-                <h3 className="opacity-80 text-white text-base sm:text-[17px] leading-[26px] font-medium">
+                <h3 className="opacity-80 text-white text-base sm:text-[17px] leading-[26px] font-medium p-4">
                   Today&apos;s Sales
                 </h3>
               </div>
@@ -68,16 +68,16 @@ const FeatureHighlightSection = (): JSX.Element => {
 
           {/* CARD 2 */}
           <Card className="absolute bottom-2 right-[5%] w-[70%] sm:w-[227px] h-[180px] sm:h-[200px] bg-[#2a292d] border-[2px] border-solid border-[#ffffff0d] rounded-[18px] overflow-hidden shadow-[-9px_9px_12px_#0000002b]">
-            <CardContent className="flex flex-col h-full gap-4 p-4">
+            <CardContent className="flex flex-col h-full gap-1 sm:gap-4">
               <div className="flex items-start justify-between">
-                <h3 className="opacity-80 text-white text-base sm:text-[17px] font-medium">
+                <h3 className="opacity-80 text-white text-base sm:text-[17px] font-medium p-4">
                   Total Sales
                 </h3>
               </div>
 
-              <div className="relative flex-1">
-                <div className="absolute top-[10%]  left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5">
-                  <p className="opacity-80 text-white text-[12px] sm:text-[15px] text-center font-medium">
+              <div className="relative flex-1 flex justify-end">
+                <div className="absolute top-[10%]  flex flex-col items-center gap-1.5">
+                  <p className="opacity-80 text-white text-[12px] sm:text-[14px] text-center font-medium p-4">
                     Since previous
                     <br />
                     30 days

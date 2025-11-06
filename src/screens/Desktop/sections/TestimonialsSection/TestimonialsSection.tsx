@@ -24,7 +24,7 @@ const impactData = [
 
 const TestimonialsSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col lg:flex-row w-full items-start pt-2 md:pt-20 pb-12 md:pb-[50px] px-4 sm:px-6 md:px-12 lg:px-[100px] gap-12">
+    <section className="flex flex-col lg:flex-row w-full items-start pt-12 md:pt-20 pb-12 md:pb-[50px] px-4 sm:px-6 md:px-12 lg:px-[100px] gap-7 sm:gap-0 ">
       {/* LEFT: Heading */}
       <div className="w-full lg:w-1/3 flex items-start">
         <h2 className=" lg:text-left text-transparent bg-[radial-gradient(50%_50%_at_26%_21%,#9243FF_0%,#FFFFFF_100%)] bg-clip-text font-['Inter'] font-medium text-6xl sm:text-5xl lg:text-[56px] ">
@@ -35,21 +35,21 @@ const TestimonialsSection = (): JSX.Element => {
       </div>
 
       {/* RIGHT: Cards */}
-      <div className="w-full lg:w-2/3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="w-full lg:w-2/3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 ">
         {impactData.map((item, index) => (
           <Card
             key={index}
             className="bg-[#1d1c20] rounded-3xl overflow-hidden border-0 relative"
           >
-            <CardContent className="flex flex-col items-start gap-10 p-6 sm:p-8 relative z-10">
+            <CardContent className="flex flex-col items-start gap-5 sm:gap-8 p-6 sm:p-8 relative z-10">
               {/* Value */}
               <div className="text-white font-medium text-4xl sm:text-[42px] lg:text-[52px] tracking-tight leading-[1.1]">
                 {item.value}
               </div>
 
               {/* Title + Description */}
-              <div className="flex flex-col items-start gap-3 w-full">
-                <div className="text-white font-medium text-xl sm:text-2xl tracking-tight leading-snug">
+              <div className="flex flex-col items-start gap-1 w-full">
+                <div className="text-white font-medium text-[16px] sm:text-[22px] tracking-tight leading-snug">
                   {item.title}
                 </div>
 

@@ -2,30 +2,6 @@ import React from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
 
-// const riskCards = [
-//   {
-//     id: 1,
-//     type: "shopify",
-//     title: "Shopify stores suspended\nwithout warning",
-//     amount: "$245,27",
-//     platform: "Shopify",
-//     image: "/image-2.webp",
-//     group: "/group-691314571.png",
-//     bgRectangles: ["/rectangle-14.svg", "/rectangle-26.svg"],
-//     bgPositions: ["top-[170px] left-[-450px]", "top-[170px] left-[210px]"],
-//   },
-//   {
-//     id: 2,
-//     type: "stripe",
-//     title: "Stripe accounts frozen with\nthousands inside",
-//     amount: "$547,39",
-//     platform: "Stripe",
-//     image: "/image-2-1.webp",
-//     group: "/group-691314571-1.png",
-//     bgRectangles: ["/rectangle-19.svg", "/rectangle-15.svg"],
-//     bgPositions: ["top-[179px] left-[-357px]", "top-[169px] left-[193px]"],
-//   },
-// ];
 
 const barChartData = [
   {
@@ -87,7 +63,7 @@ const barChartData = [
 
 export const UserExperienceSection = (): JSX.Element => {
   return (
-    <section className="relative w-full py-[10px] lg:py-[150px] ">
+    <section className="relative w-full py-[10px] lg:py-[110px] ">
       <img
         className="absolute top-[calc(50%_-_601px)] left-1/2 -translate-x-1/2 w-full h-[1377px]"
         alt="Background"
@@ -115,10 +91,8 @@ export const UserExperienceSection = (): JSX.Element => {
 
         <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
           <div className="flex flex-col gap-5">
-
-
             <Card className="bg-[#1d1c20] border-0 rounded-3xl overflow-hidden backdrop-blur-[58px] h-[310px]">
-              <CardContent className="relative h-full">
+              <CardContent className="relative h-full sm:p-4 p-0">
                 {/* Background Decorations (no change) */}
                 <img
                   className="absolute top-[170px] left-[-450px] w-[838px] h-[322px]"
@@ -153,14 +127,14 @@ export const UserExperienceSection = (): JSX.Element => {
                     </div>
 
                     <img
-                      className="absolute top-[106px] left-[124px] w-[153px] h-[135px]"
+                      className="absolute top-[106px] left-[124px] w-[140px] h-[135px]"
                       alt="Warning icon"
                       src="/group-691314571.png"
                     />
                   </div>
 
                   {/* Text Content */}
-                  <div className="text-left sm:text-left">
+                  <div className="text-left sm:text-left=">
                     <h3 className="font-medium text-white text-[22px] sm:text-[22px] leading-7">
                       Shopify stores suspended
                       <br />
@@ -170,9 +144,6 @@ export const UserExperienceSection = (): JSX.Element => {
                 </div>
               </CardContent>
             </Card>
-
-
-
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-1 md:grid-cols-1 lg:grid-cols-2">
               <Card className="bg-[#1d1c20] border-0 rounded-3xl overflow-hidden backdrop-blur-[58px] h-[290px]">
                 <CardContent className="relative flex items-center justify-center h-full p-0">
@@ -180,8 +151,8 @@ export const UserExperienceSection = (): JSX.Element => {
                     <div className="relative w-[278px] h-[178px]">
                       <div className="w-[278px] h-[178px] flex rounded-[16.28px] overflow-hidden">
                         <div className="mt-[11.5px] w-[250px] h-[164px] flex flex-col gap-[23.6px] rounded-lg shadow-[0px_0px_19.67px_#0000000f]">
-                          <div className="flex ml-[3.7px] w-[98px] h-[50px] mt-[-6.6px] flex-col gap-3">
-                            <div className="[font-family:'Inter',Helvetica] text-[#d03232] text-[28px] tracking-[-1.82px] leading-[26.7px] font-normal">
+                          <div className="flex ml-[3.7px] w-[98px] h-[50px] mt-[-6.6px] flex-col gap-3 text-left ">
+                            <div className="[font-family:'Inter',Helvetica] text-[#d03232] text-[28px] tracking-[-1.82px]  leading-[26.7px] font-normal">
                               1%
                             </div>
 
@@ -213,7 +184,7 @@ export const UserExperienceSection = (): JSX.Element => {
               </Card>
 
               <Card className="bg-[#1d1c20] border-0 rounded-3xl overflow-hidden backdrop-blur-[58px] h-[286px]">
-                <CardContent className="relative h-full">
+                <CardContent className="relative h-full ">
                   <div className="absolute top-[439px] left-[calc(50%_+_50px)] [font-family:'Open_Sans',Helvetica] font-semibold text-white text-[32px] text-center leading-[35.2px] whitespace-nowrap">
                     Intelligent Task Management
                   </div>
@@ -261,12 +232,12 @@ export const UserExperienceSection = (): JSX.Element => {
                         src="/vector-1.svg"
                       />
 
-                      <div className="flex w-[69px] h-[19px] items-center gap-[4.65px] absolute top-[66px] left-[120px]">
+                      <div className="flex w-[99px] h-[19px] items-center gap-[4.65px] absolute top-[66px] left-[120px]">
                         <div className="inline-flex items-center gap-[7.46px] p-[3.73px] bg-[#ffffff33] rounded-[92.31px] border-[0.7px] border-solid border-[#ffffff1a] shadow-[16.87px_16.87px_28.11px_#232f1a0f,5.62px_5.62px_28.11px_#232f1a0f,16.87px_16.87px_28.11px_#232f1a0f] backdrop-blur-[7.03px]">
                           <div className="w-[11.19px] h-[11.19px] bg-[#ffffff] rounded-[5.59px] border-[0.35px] border-solid border-[#e0e2df]" />
                         </div>
 
-                        <Badge className="bg-[#d03232] border-[#ffffff1f] text-white text-[11px] px-[4.11px] py-[2.05px] h-auto rounded-[101.72px] shadow-[0px_0.7px_0px_#ffffff05,0px_0px_0px_0.7px_#ffffff03,0px_-7.03px_11.24px_-2.81px_#ffffff0a,0px_7.03px_13.35px_2.81px_#00000029]">
+                        <Badge className="bg-[#d03232] border-[#ffffff1f] text-white text-[9px] px-[4.11px] py-[2.05px] h-auto rounded-[101.72px] shadow-[0px_0.7px_0px_#ffffff05,0px_0px_0px_0.7px_#ffffff03,0px_-7.03px_11.24px_-2.81px_#ffffff0a,0px_7.03px_13.35px_2.81px_#00000029]">
                           Under Review
                         </Badge>
                       </div>
@@ -291,14 +262,10 @@ export const UserExperienceSection = (): JSX.Element => {
                 </CardContent>
               </Card>
             </div>
-
           </div>
-
           <div className="flex flex-col gap-5">
-
-
             <Card className="bg-[#1d1c20] border-0 rounded-3xl overflow-hidden backdrop-blur-[58px] h-[310px]">
-              <CardContent className="relative h-full">
+              <CardContent className="relative h-full sm:p-4 p-0">
                 {/* Background Decorations (no change) */}
                 <img
                   className="absolute top-[170px] left-[-450px] w-[838px] h-[322px]"
@@ -333,7 +300,7 @@ export const UserExperienceSection = (): JSX.Element => {
                     </div>
 
                     <img
-                      className="absolute top-[106px] left-[124px] w-[153px] h-[135px]"
+                      className="absolute top-[106px] left-[124px] w-[140px] h-[135px]"
                       alt="Warning icon"
                       src="/group-691314571.png"
                     />
@@ -351,27 +318,8 @@ export const UserExperienceSection = (): JSX.Element => {
                 </div>
               </CardContent>
             </Card>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
             <Card className="bg-[#1d1c20] border-0 rounded-3xl overflow-hidden backdrop-blur-[58px] h-[310px] md:h-[290px]">
-              <CardContent className="relative h-full">
+              <CardContent className="relative h-full sm:p-4 p-0">
                 {/* Background Decorations (no change) */}
                 <img
                   className="absolute top-[170px] left-[-450px] w-[838px] h-[322px]"
@@ -406,7 +354,7 @@ export const UserExperienceSection = (): JSX.Element => {
                     </div>
 
                     <img
-                      className="absolute top-[106px] left-[124px] w-[153px] h-[135px]"
+                      className="absolute top-[106px] left-[124px] w-[140px] h-[135px]"
                       alt="Warning icon"
                       src="/group-691314571.png"
                     />

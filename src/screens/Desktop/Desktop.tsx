@@ -1,13 +1,26 @@
 "use client";
 
-import React, { useState, lazy, Suspense } from "react";
-const TestimonialsSection = lazy(() => import("./sections/TestimonialsSection"));
-const UserExperienceSection = lazy(() => import("./sections/UserExperienceSection"));
-const FeatureHighlightSection = lazy(() => import("./sections/FeatureHighlightSection"));
-const FeatureWrapperSection = lazy(() => import("./sections/FeatureWrapperSection"));
-const ExperienceWrapperSection = lazy(() => import("./sections/ExperienceWrapperSection"));
+import React, { useState, lazy, Suspense, useEffect } from "react";
+const TestimonialsSection = lazy(
+  () => import("./sections/TestimonialsSection")
+);
+import gsap from "gsap";
+const UserExperienceSection = lazy(
+  () => import("./sections/UserExperienceSection")
+);
+const FeatureHighlightSection = lazy(
+  () => import("./sections/FeatureHighlightSection")
+);
+const FeatureWrapperSection = lazy(
+  () => import("./sections/FeatureWrapperSection")
+);
+const ExperienceWrapperSection = lazy(
+  () => import("./sections/ExperienceWrapperSection")
+);
 const MainContentSection = lazy(() => import("./sections/MainContentSection"));
-const PricingPlansSection = lazy(() => import("./sections/PricingPlansSection"));
+const PricingPlansSection = lazy(
+  () => import("./sections/PricingPlansSection")
+);
 const MainSection = lazy(() => import("./sections/MainSection"));
 const FaqSection = lazy(() => import("./sections/FaqSection"));
 const BackgroundSection = lazy(() => import("./sections/BackgroundSection"));
@@ -17,11 +30,33 @@ const LazyLoadingSection = lazy(() => import("./sections/LazyLoadingSection"));
 import { Modal } from "../../components/ui/Modal";
 import HeroSection from "./sections/HeroSection";
 import FooterSection from "./sections/FooterSection";
-
-
+import PartnerSlider from "./sections/PartnerSlider/PartnerSlider";
 
 export const Desktop = (): JSX.Element => {
   const [showCalendly, setShowCalendly] = useState(false);
+  useEffect(() => {
+    const bounce = () => {
+      gsap.fromTo(
+        ".whatsapp-float",
+        { y: 0 },
+        {
+          y: -60,
+          duration: 0.1,
+          ease: "power1.out",
+          yoyo: true,
+          repeat: 3,
+        }
+      );
+    };
+
+    const timeout = setTimeout(bounce, 3000);
+    const interval = setInterval(bounce, 8000);
+
+    return () => {
+      clearTimeout(timeout);
+      clearInterval(interval);
+    };
+  }, []);
 
   return (
     <div className="bg-black overflow-hidden w-full relative">
@@ -91,10 +126,12 @@ export const Desktop = (): JSX.Element => {
             <div className="text-white text-center py-10">Loading...</div>
           }
         >
+          <PartnerSlider />
           <TestimonialsSection />
+
           <UserExperienceSection />
-          <FeatureHighlightSection />
-          <FeatureWrapperSection />
+          {/* <FeatureHighlightSection /> */}
+          {/* <FeatureWrapperSection /> */}
           <ExperienceWrapperSection />
           <MainContentSection />
           <PricingPlansSection />
@@ -122,6 +159,25 @@ export const Desktop = (): JSX.Element => {
           </Modal>
         )}
       </Suspense>
+      {/* Floating WhatsApp Button */}
+      <a
+        href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={() =>
+          window.open(
+            "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+            "_blank"
+          )
+        }
+        className="whatsapp-float fixed bottom-5 right-5 sm:bottom-8 sm:right-8 text-white rounded-full shadow-lg transition-all duration-300 z-[1000] flex items-center justify-center"
+      >
+        <img
+          src="/icons/whatsapp.png"
+          alt="WhatsApp"
+          className="w-12 h-12 sm:w-20 sm:h-20"
+        />
+      </a>
     </div>
   );
 };
