@@ -155,7 +155,7 @@ const renderTextWithHighlight = (
             {cardsData.map((card, index) => (
               <Card
                 key={index}
-                className="bg-[#1d1c20] rounded-[31.19px] overflow-hidden  border-0 relative h-[460px]"
+                className="bg-[#1d1c20] rounded-[31.19px] overflow-hidden  border-0 relative sm:h-[460px] h-auto"
               >
                 <CardContent className="p-[22px] flex flex-col gap-8 relative z-10">
                   <h3 className="[font-family:'Inter',Helvetica] font-medium text-white text-[28.6px] tracking-[0] leading-[35.1px]">

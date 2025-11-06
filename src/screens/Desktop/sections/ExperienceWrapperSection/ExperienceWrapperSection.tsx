@@ -55,7 +55,7 @@ const ExperienceWrapperSection = (): JSX.Element => {
   return (
     <section className="relative w-full py-10 lg:py-20">
       <img
-        className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full object-cover"
+        className="absolute top-0 left-1/2 -translate-x-1/2 w-[20px] h-[30px] sm:w-full sm:h-full object-cover"
         alt="Background"
         src="/rectangle-24.svg"
       />
@@ -93,7 +93,7 @@ const ExperienceWrapperSection = (): JSX.Element => {
                   key={index}
                   className="bg-[#1d1c20] border-0 rounded-3xl overflow-hidden backdrop-blur-[75.37px] h-[290px]"
                 >
-                  <CardContent className="relative flex flex-col items-center gap-5 sm:gap-10 p-[11px] h-full text-center lg:items-start lg:text-left lg:justify-center">
+                  <CardContent className="relative flex flex-col items-center gap-5 sm:gap-10 p-[7px] h-full text-center lg:items-start lg:text-left lg:justify-center">
                     <div className="relative w-[103.86px] h-[103.86px] flex justify-center items-center lg:items-start">
                       {feature.ellipse ? (
                         <>
