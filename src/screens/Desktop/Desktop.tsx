@@ -1,6 +1,5 @@
-"use client";
 
-import React, { useState, lazy, Suspense, useEffect } from "react";
+import { useState, lazy, Suspense, useEffect } from "react";
 const TestimonialsSection = lazy(
   () => import("./sections/TestimonialsSection")
 );
@@ -8,12 +7,7 @@ import gsap from "gsap";
 const UserExperienceSection = lazy(
   () => import("./sections/UserExperienceSection")
 );
-const FeatureHighlightSection = lazy(
-  () => import("./sections/FeatureHighlightSection")
-);
-const FeatureWrapperSection = lazy(
-  () => import("./sections/FeatureWrapperSection")
-);
+
 const ExperienceWrapperSection = lazy(
   () => import("./sections/ExperienceWrapperSection")
 );
@@ -32,7 +26,7 @@ import HeroSection from "./sections/HeroSection";
 import FooterSection from "./sections/FooterSection";
 import PartnerSlider from "./sections/PartnerSlider/PartnerSlider";
 
-export const Desktop = (): JSX.Element => {
+const Desktop = (): JSX.Element => {
   const [showCalendly, setShowCalendly] = useState(false);
   useEffect(() => {
     const bounce = () => {
@@ -176,8 +170,11 @@ export const Desktop = (): JSX.Element => {
           src="/icons/whatsapp.png"
           alt="WhatsApp"
           className="w-12 h-12 sm:w-20 sm:h-20"
+          width={100}
+          height={100}
         />
       </a>
     </div>
   );
 };
+export default Desktop

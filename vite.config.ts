@@ -1,14 +1,23 @@
+// vite.config.js
+import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwind from "tailwindcss";
-import { defineConfig } from "vite";
+import autoprefixer from "autoprefixer";
 
-// https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
   base: "./",
+  build: {
+    cssCodeSplit: true,  // Split CSS per chunk/page
+    minify: "esbuild",   // Fast and small output
+    target: "esnext",    // Modern JS output
+  },
   css: {
     postcss: {
-      plugins: [tailwind()],
+      plugins: [
+        tailwind(),
+        autoprefixer(),   // Adds browser compatibility prefixes
+      ],
     },
   },
 });

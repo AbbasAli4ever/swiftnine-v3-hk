@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import gsap from "gsap";
@@ -104,6 +104,8 @@ const featureBadges = [
         className=" w-7 h-7 object-cover"
         alt="Background"
         src="/image-4.webp"
+        width={100}
+        height={100}
       />
             <span className="font-normal text-left lg:text-center text-white">
               2,000+ online stores processing millions monthly through our HK Setups

@@ -1,8 +1,10 @@
+/** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
+    "./index.html",
     "./src/**/*.{html,js,ts,jsx,tsx}",
-    "app/**/*.{ts,tsx}",
-    "components/**/*.{ts,tsx}",
+    "./app/**/*.{ts,tsx}",
+    "./components/**/*.{ts,tsx}",
   ],
   theme: {
     extend: {
@@ -45,10 +47,8 @@ module.exports = {
         },
       },
       fontFamily: {
-        "body-text-medium-regular":
-          "var(--body-text-medium-regular-font-family)",
-        "body-text-medium-semi-bold":
-          "var(--body-text-medium-semi-bold-font-family)",
+        "body-text-medium-regular": "var(--body-text-medium-regular-font-family)",
+        "body-text-medium-semi-bold": "var(--body-text-medium-semi-bold-font-family)",
         "body-text-xsmall-medium": "var(--body-text-xsmall-medium-font-family)",
         sans: [
           "ui-sans-serif",

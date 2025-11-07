@@ -1,6 +1,5 @@
 import { MailIcon, MapPin, PhoneIcon } from "lucide-react";
-import React from "react";
-<link rel="preload" as="image" href="/footerbgse.png" />
+<link rel="preload" as="image" href="/footerbgse.webp" />
 
 
 const achievements = [
@@ -16,7 +15,7 @@ const FooterSection = (): JSX.Element => {
   {/* Background Image */}
   <div className="absolute inset-0 z-0">
     <img
-      src="/footerbgse.png"
+      src="/footerbgse.webp"
       alt="Footer Background"
       className="w-full h-full object-cover opacity-70"
     />
