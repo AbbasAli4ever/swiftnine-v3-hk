@@ -194,6 +194,26 @@ const PricingPlansSection = (): JSX.Element => {
 
                   <Button
                     variant={plan.buttonVariant}
+                      onClick={() => {
+            // ✅ Google Analytics event (if gtag is available)
+            if (typeof window !== "undefined" && (window as any).gtag) {
+              (window as any).gtag("event", "contact_button_click", {
+                event_category: "engagement",
+                event_label: "Claim HK Company",
+              });
+            }
+
+            // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
+            if (typeof window !== "undefined" && (window as any).fbq) {
+              (window as any).fbq("track", "Contact");
+            }
+
+            // ✅ Open WhatsApp link in a new tab
+            window.open(
+              "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+              "_blank"
+            );
+          }}
                     className={`w-full h-auto px-[23.25px] py-[7.75px] rounded-[96.88px] ${
                       plan.highlighted
                         ? "overflow-hidden shadow-[0px_0.97px_1.94px_#0d0d120f] bg-[linear-gradient(0deg,rgba(109,5,254,1)_0%,rgba(109,5,254,1)_100%)] relative"
