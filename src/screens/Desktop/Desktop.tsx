@@ -143,7 +143,7 @@ const Desktop = (): JSX.Element => {
 
       <FooterSection />
 
-      <Suspense fallback={null}>
+      <>
         {showCalendly && (
           <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
             <iframe
@@ -156,7 +156,7 @@ const Desktop = (): JSX.Element => {
             ></iframe>
           </Modal>
         )}
-      </Suspense>
+      </>
       {/* Floating WhatsApp Button */}
       <a
         href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
