@@ -227,7 +227,7 @@ const MainSection = (): JSX.Element => {
       {/* ====================== BOTTOM SCROLLER ====================== */}
       <div
         ref={wrapperRef}
-        className="relative w-full max-w-[1216px] h-[300px] lg:h-[260px] overflow-hidden"
+        className="relative w-full max-w-[1216px] h-[330px] lg:h-[260px] overflow-hidden"
       >
         <div
           ref={row1Ref}
