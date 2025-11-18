@@ -25,6 +25,7 @@ import { Modal } from "../../components/ui/Modal";
 import HeroSection from "./sections/HeroSection";
 import FooterSection from "./sections/FooterSection";
 import PartnerSlider from "./sections/PartnerSlider/PartnerSlider";
+import AlertBar from "../../components/AlertBar";
 
 const Desktop = (): JSX.Element => {
   const [showCalendly, setShowCalendly] = useState(false);
@@ -53,13 +54,16 @@ const Desktop = (): JSX.Element => {
   }, []);
 
   return (
-    <div className="bg-black overflow-hidden w-full relative">
-      {/* Navbar */}
-      <nav
-        className="flex items-center justify-between px-4 sm:px-8 md:px-12 lg:px-[100px] py-3
-                   fixed top-0 left-0 w-full z-50 bg-[#ffffff0d] backdrop-blur-md "
-      >
-        {/* Logo */}
+   
+   <div className="bg-black overflow-hidden w-full relative">
+
+  {/* ALERT BAR SHOULD BE ABOVE NAV */}
+  <AlertBar />
+
+ <nav
+  className="flex items-center justify-between px-2 sm:px-8 md:px-12 lg:px-[100px] py-3
+             sticky top-[63px] sm:top-[40px] left-0 w-full z-50 bg-[#ffffff0d] backdrop-blur-md"
+>
         <div className="flex items-center gap-3">
           <img
             src="/frame-427322003.webp"
@@ -92,7 +96,7 @@ const Desktop = (): JSX.Element => {
             <span className="font-bold text-[9px] sm:text-sm md:text-base  transition text-[#eeeeee] whitespace-nowrap">
               Let’s Chat
             </span>
-
+ 
             {/* Glow effect */}
             <div
               className="absolute top-2 left-[-3.5rem] w-[80px] h-[60px] sm:w-[98px] sm:h-[70px]
@@ -107,7 +111,7 @@ const Desktop = (): JSX.Element => {
                        border border-white/20 hover:bg-white/10 rounded-lg
                        text-white font-bold text-[9px] sm:text-sm md:text-base whitespace-nowrap transition"
           >
-            Schedule a Meeting!
+            Book a Free Consultation!
           </button>
         </div>
       </nav>
@@ -175,6 +179,7 @@ const Desktop = (): JSX.Element => {
         />
       </a>
     </div>
+  
   );
 };
 export default Desktop

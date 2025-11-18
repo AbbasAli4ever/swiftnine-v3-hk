@@ -1,4 +1,3 @@
-
 import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
 
@@ -91,7 +90,7 @@ const cardsData = [
 const renderTextWithHighlight = (
   text: string,
   highlight: string,
-  position: string,
+  position: string
 ) => {
   if (position === "start") {
     return (
@@ -111,7 +110,7 @@ const renderTextWithHighlight = (
   } else {
     const beforeHighlight = text.substring(0, text.indexOf(highlight));
     const afterHighlight = text.substring(
-      text.indexOf(highlight) + highlight.length,
+      text.indexOf(highlight) + highlight.length
     );
     return (
       <>
@@ -123,7 +122,7 @@ const renderTextWithHighlight = (
   }
 };
 
- const MainContentSection = (): JSX.Element => {
+const MainContentSection = (): JSX.Element => {
   return (
     <section className="relative w-full py-[10px] lg:py-[71px]">
       <div className="absolute top-0 right-0 w-[455px] h-[455px] bg-[#6d05fe33] rounded-full blur-[118px]" />
@@ -131,7 +130,7 @@ const renderTextWithHighlight = (
       <div className="  mx-auto px-4">
         <div className="flex flex-col items-center gap-14">
           <header className="flex flex-col items-center gap-5">
-            <Badge
+            {/* <Badge
               variant="outline"
               className="h-auto px-[15px] py-[5px] bg-[#ffffff01] border-[#4c2f8c] rounded-[32px] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] relative overflow-hidden"
             >
@@ -143,12 +142,11 @@ const renderTextWithHighlight = (
                 alt="Pseudo mask group"
                 src="/pseudo-mask-group.svg"
               />
-            </Badge>
+            </Badge> */}
 
-           <h2 className="text-5xl font-medium sm:text-[40px] sm:leading-[48px] lg:text-[56px] lg:leading-[61.6px]  text-center tracking-[0] font-['Inter'] text-transparent bg-clip-text whitespace-normal sm:whitespace-nowrap bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
-  Why Hong Kong? Why Now?
-</h2>
-
+            <h2 className="text-5xl font-medium sm:text-[40px] sm:leading-[48px] lg:text-[56px] lg:leading-[61.6px]  text-center tracking-[0] font-['Inter'] text-transparent bg-clip-text whitespace-normal sm:whitespace-nowrap bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+              Why Hong Kong? Why Now?
+            </h2>
           </header>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-[25px] w-full">
@@ -174,15 +172,13 @@ const renderTextWithHighlight = (
                           {renderTextWithHighlight(
                             item.text,
                             item.highlight,
-                            item.highlightPosition,
+                            item.highlightPosition
                           )}
                         </p>
                       </li>
                     ))}
                   </ul>
                 </CardContent>
-
-
               </Card>
             ))}
           </div>
@@ -191,4 +187,4 @@ const renderTextWithHighlight = (
     </section>
   );
 };
-export default MainContentSection
+export default MainContentSection;

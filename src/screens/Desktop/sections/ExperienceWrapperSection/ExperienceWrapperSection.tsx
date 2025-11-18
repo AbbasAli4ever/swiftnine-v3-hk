@@ -65,7 +65,7 @@ const ExperienceWrapperSection = (): JSX.Element => {
 
         <div className="relative flex flex-col items-center gap-14 mx-auto px-4">
           <header className="inline-flex flex-col items-center gap-5">
-            <Badge
+            {/* <Badge
               variant="outline"
               className="h-auto px-[15px] py-1.5 bg-[#ffffff01] border-[#4c2f8c] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] rounded-[32px] relative overflow-hidden"
             >
@@ -77,7 +77,7 @@ const ExperienceWrapperSection = (): JSX.Element => {
                 alt="Badge decoration"
                 src="/pseudo-mask-group-9.svg"
               />
-            </Badge>
+            </Badge> */}
 
             <h2 className="text-5xl lg:text-[56px]  font-medium text-center  font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
               The SwiftNine
@@ -171,7 +171,7 @@ const ExperienceWrapperSection = (): JSX.Element => {
         >
           <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
           <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
-            Talk to us now !
+            talk to a specialist now !
           </span>
         </Button>
         <Button
@@ -185,7 +185,7 @@ const ExperienceWrapperSection = (): JSX.Element => {
         >
           <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
           <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
-            Schedule a Meeting!
+            book a free consultation!
           </span>
         </Button>
       </div>

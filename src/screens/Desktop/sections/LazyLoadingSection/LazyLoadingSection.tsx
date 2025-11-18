@@ -76,7 +76,7 @@ import { Modal } from "../../../../components/ui/Modal";
           >
             <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
             <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
-              Talk to us now ! 
+              talk to a specialist now ! 
             </span>
           </Button>
           <Button
@@ -90,7 +90,7 @@ import { Modal } from "../../../../components/ui/Modal";
           >
             <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
             <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
-              Schedule a Meeting!
+              book a free consultation!
             </span>
           </Button>
          </div>

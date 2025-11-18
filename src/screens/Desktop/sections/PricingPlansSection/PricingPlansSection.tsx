@@ -83,8 +83,8 @@ const PricingPlansSection = (): JSX.Element => {
             src="/frame-13.svg"
           />
           <AlertDescription className="font-['Open_Sans'] ml-3 text-[#d03232] text-[16px] sm:text-base text-left lg:text-center ">
-            Prices Increase November 1st • Lock in current pricing before
-            October 31st
+            Prices Increase November 28 • Lock in current pricing before
+            November 28
           </AlertDescription>
         </Alert>
       </header>

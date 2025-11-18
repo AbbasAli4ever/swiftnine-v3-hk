@@ -123,6 +123,7 @@ const featureBadges = [
                 WebkitTextFillColor: "transparent",
               }}
             >
+              IS YOUR ECOM STORE <br />
               BANNED BY PAYPAL?
               <br />
               HELD BY STRIPE?
@@ -183,7 +184,7 @@ const featureBadges = [
              hover:bg-[#6d05fe] backdrop-blur-[6px]"
             >
               <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
-              <span className="relative z-10 uppercase">Talk to us now !</span>
+              <span className="relative z-10 uppercase">talk to a specialist now !</span>
             </Button>
             <Button
               onClick={() => setShowCalendly(true)}
@@ -195,7 +196,7 @@ const featureBadges = [
             >
               <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
               <span className="relative z-10 uppercase">
-                Schedule a Meeting!
+                book a free consultation!
               </span>
             </Button>
           </div>
