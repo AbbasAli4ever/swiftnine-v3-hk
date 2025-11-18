@@ -3,7 +3,7 @@ import { useState, lazy, Suspense, useEffect } from "react";
 const TestimonialsSection = lazy(
   () => import("./sections/TestimonialsSection")
 );
-import gsap from "gsap";
+import gsap from "gsap"; 
 const UserExperienceSection = lazy(
   () => import("./sections/UserExperienceSection")
 );
