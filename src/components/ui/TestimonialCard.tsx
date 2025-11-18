@@ -15,14 +15,14 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
   handle,
 }) => {
   return (
-    <div className="relative w-[83vw] h-auto  sm:w-[420px]  sm:h-auto rounded-2xl border border-[#2a2a3a] bg-[#18181c] overflow-hidden shadow-lg flex flex-col justify-between">
+    <div className="relative w-[83vw] h-[-webkit-fill-available] rounded-lg sm:w-[420px]   border border-[#2a2a3a] bg-[#18181c] shadow-lg flex flex-col justify-between">
       {/* Inner content */}
-      <div className="relative z-10 flex flex-col flex-grow p-4 sm:p-5">
+      <div className="relative z-10 h-[-webkit-fill-available] flex flex-col flex-grow p-4 sm:p-2">
         {/* Stars */}
       <img className="w-full mt-3 sm:mt-2 " alt="Stars" src={stars} width={120} height={24} />
 
         {/* Text */}
-        <p className="text-sm sm:text-base leading-6 text-neutral-40 font-inter flex-grow mt-2">
+        <p className="text-sm  text-neutral-40 font-inter flex-grow mt-2">
           {text}
         </p>
       </div>
