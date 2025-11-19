@@ -1,4 +1,4 @@
-import { StrictMode, lazy, Suspense } from "react";
+ import { StrictMode, lazy, Suspense } from "react";
 import { createRoot } from "react-dom/client";
 
 // Lazy-load the Desktop component
