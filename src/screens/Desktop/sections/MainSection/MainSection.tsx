@@ -4,50 +4,103 @@ import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
 import gsap from "gsap";
 import TestimonialCard from "../../../../components/ui/TestimonialCard";
-import { testimonials } from "../../../../data/testimonials";
-import { videoTestimonials } from "../../../../data/testimonials";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+
+import { testimonials, videoTestimonials } from "../../../../data/testimonials";
+
+// Swiper imports
+import { Swiper, SwiperSlide } from "swiper/react";
+import { Navigation } from "swiper/modules";
+
+
 const MainSection = (): JSX.Element => {
+
   const row1Ref = useRef<HTMLDivElement>(null);
   const wrapperRef = useRef<HTMLDivElement>(null);
+  const swiperSectionRef = useRef<HTMLDivElement>(null);
+
+  // Videos
   const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
-  const videos = videoTestimonials;
-  const [currentIndex, setCurrentIndex] = useState(0);
-  // 👇 Type hint for the video element
-  const videoRef = useRef<HTMLVideoElement | null>(null);
+  const [mutedStates, setMutedStates] = useState(
+    videoTestimonials.map((vid) => vid.muted)
+  );
+
+  // Swipe hint GIF visibility (mobile only)
+  const [showSwipeHint, setShowSwipeHint] = useState(false);
+
   const toggleMute = (index: number) => {
-    videoTestimonials[index].muted = !videoTestimonials[index].muted;
-    const vid = videoRefs.current[index];
-    if (vid) vid.muted = videoTestimonials[index].muted;
-    // trigger re-render
-    setCurrentIndex((prev) => prev);
+    const currentlyMuted = mutedStates[index];
+
+    // Create new states: unmute clicked video, mute all others
+    const newMutedStates = mutedStates.map((_, i) => {
+      if (i === index) {
+        return !currentlyMuted; // Toggle the clicked video
+      } else {
+        return true; // Mute all other videos
+      }
+    });
+
+    setMutedStates(newMutedStates);
+
+    // Update all video elements
+    videoRefs.current.forEach((vid, i) => {
+      if (vid) vid.muted = newMutedStates[i];
+    });
   };
+
+  // Show swipe hint 3 seconds after entering swiper section, hide after 5 more seconds
   useEffect(() => {
-    if (videoRef.current) {
-      videoRef.current.load();
-      videoRef.current.play().catch(() => {});
-    }
-  }, [currentIndex]); // only handle new video load
+    const swiperSection = swiperSectionRef.current;
+    if (!swiperSection) return;
 
-  const nextVideo = () => {
-    setCurrentIndex((prev) => (prev + 1) % videos.length);
-  };
+    let showTimer: number;
+    let hideTimer: number;
 
-  const prevVideo = () => {
-    setCurrentIndex((prev) => (prev === 0 ? videos.length - 1 : prev - 1));
-  };
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            // Wait 3 seconds before showing the hint
+            showTimer = setTimeout(() => {
+              setShowSwipeHint(true);
 
-  // Horizontal GSAP scroller for testimonials
+              // Hide after 5 more seconds
+              hideTimer = setTimeout(() => {
+                setShowSwipeHint(false);
+              }, 5000);
+            }, 3000);
+
+            // Stop observing after first trigger
+            observer.unobserve(swiperSection);
+          }
+        });
+      },
+      {
+        threshold: 0.3, // Trigger when 30% of the section is visible
+      }
+    );
+
+    observer.observe(swiperSection);
+
+    return () => {
+      observer.disconnect();
+      if (showTimer) clearTimeout(showTimer);
+      if (hideTimer) clearTimeout(hideTimer);
+    };
+  }, []);
+
+  // ========== GSAP SCROLLER ==========
   useEffect(() => {
     const row = row1Ref.current;
     if (!row) return;
 
-    let totalWidth = row.scrollWidth / 2; // because we duplicated items
+    let totalWidth = row.scrollWidth / 2;
 
     gsap.set(row, { x: 0 });
 
     const tl = gsap.to(row, {
       x: -totalWidth,
-      duration: 40, // speed (lower = faster)
+      duration: 40,
       ease: "none",
       repeat: -1,
       modifiers: {
@@ -58,7 +111,6 @@ const MainSection = (): JSX.Element => {
       },
     });
 
-    // Pause on hover
     const wrapper = wrapperRef.current;
     const slowDown = () => tl.timeScale(0.2);
     const speedUp = () => tl.timeScale(1);
@@ -75,7 +127,8 @@ const MainSection = (): JSX.Element => {
 
   return (
     <section className="flex flex-col w-full items-center gap-[50px] py-10 px-4 sm:px-0 relative mt-5 lg:mt-20">
-      {/* Heading */}
+
+      {/* ====================== HEADING ====================== */}
       <div className="relative w-full max-w-[1440px] text-center">
         <Badge className="bg-[#100e15] mb-4 mx-auto flex justify-center w-fit rounded-[32px] border border-solid border-[#4c2f8c] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] px-[15px] py-[5px]">
           <span className="font-medium text-[#ffffff66] text-sm">
@@ -94,118 +147,107 @@ const MainSection = (): JSX.Element => {
         </p>
       </div>
 
-      {/* ====================== TOP 3 VIDEO CARDS ====================== */}
-      <div className="relative w-full max-w-[1216px]">
-        {/* Arrows - Desktop */}
-        <button
-          onClick={prevVideo}
-          className="hidden sm:flex absolute left-[-50px] top-1/2 -translate-y-1/2 z-20
-      bg-white/15 hover:bg-white/25 backdrop-blur-md text-white
-      w-12 h-12 rounded-full justify-center items-center"
+      {/* ====================== VIDEO SWIPER ====================== */}
+      <div ref={swiperSectionRef} className="relative w-full max-w-[1216px] px-0 lg:px-2">
+
+        {/* Swipe Hint GIF - Mobile Only */}
+        {showSwipeHint && (
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-[70] sm:hidden pointer-events-none">
+            <img
+              src="/videos/swipeleftgif.gif"
+              alt="Swipe left hint"
+              className="w-24 h-24 drop-shadow-2xl"
+            />
+          </div>
+        )}
+
+        {/* Swiper Component */}
+        <Swiper
+          modules={[Navigation]}
+          navigation={{
+            nextEl: ".nextBtn",
+            prevEl: ".prevBtn",
+          }}
+          spaceBetween={20}
+          slidesPerView={1}
+          loop={true}
+          breakpoints={{
+            640: { slidesPerView: 2 },
+            1024: { slidesPerView: 3 },
+          }}
+          className="w-full"
         >
-          ◀
-        </button>
+          {videoTestimonials.map((vid, index) => (
+            <SwiperSlide key={index}>
+              <Card className="relative w-full h-[480px] bg-[#171717] rounded-[20px] border-[15px] border-[#171717] overflow-hidden">
+                <CardContent className="relative w-full h-full p-0 rounded-[20px]">
 
-        <button
-          onClick={nextVideo}
-          className="hidden sm:flex absolute right-[-50px] top-1/2 -translate-y-1/2 z-20
-      bg-white/15 hover:bg-white/25 backdrop-blur-md text-white
-      w-12 h-12 rounded-full justify-center items-center"
-        >
-          ▶
-        </button>
-
-        {/* Arrows - Mobile (inside the grid) */}
-        <div className="flex sm:hidden w-full justify-between px-4 mb-3">
-          <button
-            onClick={prevVideo}
-            className="bg-white/15 hover:bg-white/25 backdrop-blur-md text-white
-        w-10 h-10 rounded-full flex justify-center items-center"
-          >
-            ◀
-          </button>
-
-          <button
-            onClick={nextVideo}
-            className="bg-white/15 hover:bg-white/25 backdrop-blur-md text-white
-        w-10 h-10 rounded-full flex justify-center items-center"
-          >
-            ▶
-          </button>
-        </div>
-
-        {/* VIDEO GRID */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          {videoTestimonials
-            .slice(currentIndex, currentIndex + 3)
-            .map((vid, i) => (
-              <Card
-                key={i}
-                className="relative w-full h-[480px] bg-[#15151a] rounded-[20px] overflow-hidden"
-              >
-                <CardContent className="relative w-full h-full p-0">
+                  {/* VIDEO */}
                   <video
-                    ref={(el) => (videoRefs.current[i] = el)}
-                    className="absolute inset-0 w-full h-full object-cover rounded-[20px]"
+                    ref={(el) => (videoRefs.current[index] = el)}
+                    className="absolute inset-0 object-cover w-full h-full rounded-[20px]"
                     src={vid.video}
                     autoPlay
                     loop
-                    muted={vid.muted}
+                    muted={mutedStates[index]}
                     playsInline
                   />
 
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
+                  {/* Gradient */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 rounded-[20px] to-transparent" />
 
+                  {/* Mute Button */}
                   <button
-                    onClick={() => toggleMute(currentIndex + i)}
-                    className="absolute top-4 right-4 z-20 bg-white/20 backdrop-blur-md text-white rounded-full w-10 h-10 flex items-center justify-center"
+                    onClick={() => toggleMute(index)}
+                    className="absolute z-20 flex items-center justify-center w-10 h-10 text-white rounded-full top-4 right-4 bg-white/20 backdrop-blur-md"
                   >
                     <img
-                      src={vid.muted ? "/mute.png" : "/unmute.png"}
+                      src={mutedStates[index] ? "/mute.png" : "/unmute.png"}
                       className="w-5 h-5"
                     />
                   </button>
+
                 </CardContent>
               </Card>
-            ))}
-        </div>
+            </SwiperSlide>
+          ))}
+        </Swiper>
+
+        {/* Navigation Buttons */}
+        <button className="prevBtn hidden sm:flex absolute left-[-50px] top-1/2 -translate-y-1/2 z-[60] bg-white/15 hover:bg-white/25 backdrop-blur-md text-white w-12 h-12 rounded-full items-center justify-center">
+          <ChevronLeft size={44} />
+        </button>
+
+        <button className="nextBtn hidden sm:flex absolute right-[-50px] top-1/2 -translate-y-1/2 z-[60] bg-white/15 hover:bg-white/25 backdrop-blur-md text-white w-12 h-12 rounded-full items-center justify-center">
+          <ChevronRight size={44} />
+        </button>
+
       </div>
 
-      {/* ====================== BOTTOM HORIZONTAL TESTIMONIAL LOOP ====================== */}
+      {/* ====================== BOTTOM SCROLLER ====================== */}
       <div
         ref={wrapperRef}
-        className="relative w-full max-w-[1216px] h-[260px] overflow-hidden "
+        className="relative w-full max-w-[1216px] h-[300px] lg:h-[260px] overflow-hidden"
       >
         <div
           ref={row1Ref}
-          className="flex flex-row items-center gap-6 w-max absolute left-0 top-0"
+          className="absolute top-0 left-0 flex flex-row items-center gap-6 w-max"
         >
-          {testimonials.map((testimonial, index) => (
-            <TestimonialCard
-              key={`t1-${index}`}
-              stars={testimonial.stars}
-              text={testimonial.text}
-              name={testimonial.name}
-              handle={testimonial.handle}
-            />
+          {testimonials.map((t, i) => (
+            <TestimonialCard key={`t1-${i}`} {...t} />
           ))}
 
-          {/* Duplicate for infinite loop */}
-          {testimonials.map((testimonial, index) => (
-            <TestimonialCard
-              key={`t2-${index}`}
-              stars={testimonial.stars}
-              text={testimonial.text}
-              name={testimonial.name}
-              handle={testimonial.handle}
-            />
+          {testimonials.map((t, i) => (
+            <TestimonialCard key={`t2-${i}`} {...t} />
           ))}
         </div>
 
-        {/* LEFT & RIGHT GRADIENT MASKS */}
+        {/* Gradient Masks */}
         <div className="absolute inset-0 pointer-events-none bg-gradient-to-r from-black via-transparent to-black" />
       </div>
+
     </section>
   );
 };
+
 export default MainSection;
