@@ -6,7 +6,7 @@ interface TestimonialCardProps {
   stars: string;
   text: string;
   name: string;
-  handle: string;
+  handle: string; 
 }
 
 const TestimonialCard: React.FC<TestimonialCardProps> = ({
