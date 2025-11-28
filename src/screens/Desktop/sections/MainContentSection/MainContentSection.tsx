@@ -1,190 +1,409 @@
-import { Badge } from "../../../../components/ui/badge";
+import React, { useState } from "react";
+import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
+import { Modal } from "../../../../components/ui/Modal";
 
-const cardsData = [
+const leftColumnContent = {
+  title: "What Is a Hong Kong Payment Service Provider?",
+  paragraphs: [
+    "A Hong Kong Payment Service Provider (PSP) is a regulated financial platform that enables businesses to process payments without many of the restrictions found in traditional processors such as Stripe, PayPal, or 2Checkout. While typical payment platforms often freeze funds, limit usage, or unexpectedly shut down accounts, Hong Kong PSPs operate under a strong regulatory system built to support high-volume international transactions.",
+    "These PSPs are designed for companies that need unlimited processing capabilities, multi-currency functionality, and protection from the account of disruptions commonly experienced with mainstream processors. Hong Kong's regulatory environment offers the stability, reliability, and freedom businesses need to scale without interruptions.",
+  ],
+  featuresTitle: "Key PSP Features:",
+  features: [
+    "No limits on daily or monthly processing volumes",
+    "No unexpected account freezes or random reviews",
+    "Supports multiple currencies (USD, EUR, GBP, HKD, and more)",
+    "Handles international and cross-border payments",
+    "Strong regulatory oversight and protection",
+    "24/7 technical support and system monitoring",
+  ],
+};
+
+const rightColumnContent = {
+  title: "Why Choose a Hong Kong PSP Over Traditional Processors?",
+  paragraphs: [
+    'Mainstream processors like Stripe, PayPal, and 2Checkout have become increasingly restrictive, often placing sudden holds, freezing accounts, or banning high-volume businesses without clear justification. These companies focus on serving major corporations such as Amazon and Uber, while smaller or growing businesses are labeled "high risk" and subjected to constant scrutiny and limitations.',
+    "Hong Kong PSPs solve these issues by offering enterprise-level payment infrastructure without arbitrary limitations. Hong Kong's regulatory system prioritizes business growth, making these PSPs a dependable and scalable option for entrepreneurs who need stable, high-capacity payment processing.",
+  ],
+  problemsTitle: "Problems With Traditional Processors:",
+  problems: [
+    "Unexpected account freezes",
+    'Funds withheld for 120–180+ days during "reviews"',
+    "Volume limits that lead to automatic suspensions",
+    "Dispute processes that typically favor buyers",
+    "Sudden policy changes that disrupt business operations",
+  ],
+  advantagesTitle: "Advantages of Hong Kong PSPs:",
+  advantages: [
+    "Stable, regulation-driven operations",
+    "No caps on processing volumes",
+    "Faster settlement times (1–3 business days)",
+    "Fair and professional dispute handling",
+    "Clear pricing with no hidden fees",
+  ],
+};
+
+const cards = [
   {
-    title: "THE ULTIMATE SAFE HAVEN",
+    title: "Setup Process",
+    description:
+      "A complete Hong Kong PSP setup covers regulatory approval, technical integration, compliance documentation, and continuous support. The full implementation typically requires 2–4 weeks.",
+    listTitle: "Included Services:",
     items: [
-      {
-        highlight: "ecosystem",
-        text: "Separate ecosystem from US/EU payment processors",
-        highlightPosition: "middle",
-      },
-      {
-        highlight: "7X higher",
-        text: "7X higher dispute tolerance than standard accounts",
-        highlightPosition: "start",
-      },
-      {
-        highlight: "eCommerce business",
-        text: "Banks that understand eCommerce business models",
-        highlightPosition: "middle",
-      },
-      {
-        highlight: "protects business owners",
-        text: "Legal system that protects business owners",
-        highlightPosition: "end",
-      },
+      "Compliance and regulatory assessment",
+      "Technical system configuration",
+      "Integration of the payment gateway",
+      "Testing and quality assurance",
+      "Go-live deployment with active monitoring",
+      "Ongoing technical assistance",
     ],
-    rectangleImage: "/rectangle-9.svg",
   },
   {
-    title: "TAX PARADISE (LEGALLY)",
+    title: "Investment Analysis",
+    description:
+      "At a one-time cost of $4,200, a Hong Kong PSP setup delivers strong long-term value, especially when compared to the financial losses caused by the restrictions of traditional payment processors",
+    listTitle: "Cost Comparison:",
     items: [
-      {
-        highlight: "0%",
-        text: "0% Corporate Tax on offshore profits",
-        highlightPosition: "start",
-      },
-      {
-        highlight: "0%",
-        text: "0% Sales Tax",
-        highlightPosition: "start",
-      },
-      {
-        highlight: "0%",
-        text: "0% VAT",
-        highlightPosition: "start",
-      },
-      {
-        highlight: "0%",
-        text: "0% GST",
-        highlightPosition: "start",
-      },
-      {
-        highlight: "Only pay tax",
-        text: "Only pay tax when you bring money home",
-        highlightPosition: "start",
-      },
+      "Frozen Stripe funds: Losses ranging from $10K to $100K+",
+      "PayPal holds: Up to six months of disrupted revenue",
+      "Rebuilding accounts after bans: $5K–$15K in expenses",
+      "Hong Kong PSP setup: One-time $4,200 fee",
+      "Unlimited processing capabilities",
+      "No unexpected limits or account terminations",
     ],
-    rectangleImage: "/rectangle-5.svg",
   },
   {
-    title: "SPEED + STABILITY",
+    title: "Ideal Businesses",
+    description:
+      "A Hong Kong PSP is an excellent fit for fast-growing companies that require stable, unrestricted payment processing without the risk of sudden shutdowns or arbitrary reviews.",
+    listTitle: "Perfect For:",
     items: [
-      {
-        highlight: "3-4 days",
-        text: "Company ready in 3-4 days",
-        highlightPosition: "end",
-      },
-      {
-        highlight: "7-10 days total",
-        text: "Banking in 7-10 days total",
-        highlightPosition: "end",
-      },
-      {
-        highlight: "Process millions",
-        text: "Process millions without holds",
-        highlightPosition: "start",
-      },
-      {
-        highlight: "Unlimited",
-        text: "Unlimited account reactivations through our network",
-        highlightPosition: "start",
-      },
+      "E-commerce brands generating $50K+ monthly",
+      "SaaS and subscription-based companies",
+      "Digital marketing firms",
+      "International trade businesses",
+      "Fintech and crypto-related operations",
+      "High-volume service providers",
     ],
-    rectangleImage: "/rectangle-7.svg",
   },
 ];
 
-const renderTextWithHighlight = (
-  text: string,
-  highlight: string,
-  position: string
-) => {
-  if (position === "start") {
-    return (
-      <>
-        <span className="text-[#ffffff]">{highlight}</span>
-        <span className="text-zinc-400">{text.replace(highlight, "")}</span>
-      </>
-    );
-  } else if (position === "end") {
-    const parts = text.split(highlight);
-    return (
-      <>
-        <span className="text-zinc-400">{parts[0]}</span>
-        <span className="text-[#ffffff]">{highlight}</span>
-      </>
-    );
-  } else {
-    const beforeHighlight = text.substring(0, text.indexOf(highlight));
-    const afterHighlight = text.substring(
-      text.indexOf(highlight) + highlight.length
-    );
-    return (
-      <>
-        <span className="text-zinc-400">{beforeHighlight}</span>
-        <span className="text-[#ffffff]">{highlight}</span>
-        <span className="text-zinc-400">{afterHighlight}</span>
-      </>
-    );
-  }
+const technicalSpecs = {
+  left: {
+    title: "Processing Capabilities",
+    items: [
+      "Processing Volume: No daily or monthly transaction limits",
+      "Transaction Speed: Instant, real-time authorization",
+      "Settlement Time: Funds settled within 1–3 business days",
+      "System Uptime: 99.9% service availability guaranteed",
+      "Fraud Prevention: Enhanced machine-learning fraud monitoring",
+      "API Support: RESTful API integration with available SDKs",
+    ],
+  },
+  right: {
+    title: "Regulatory Compliance",
+    items: [
+      "Licensed by the Hong Kong Monetary Authority",
+      "Fully PCI DSS Level 1 compliant",
+      "Meets GDPR and CCPA data protection standards",
+      "Includes anti-money laundering (AML) safeguards",
+      "Incorporates Know Your Customer (KYC) verification procedures",
+      "Compliant with international regulatory standards.",
+    ],
+  },
 };
 
-const MainContentSection = (): JSX.Element => {
+export const MainContentSection = (): JSX.Element => {
+  const [showCalendly, setShowCalendly] = useState(false);
+  
   return (
-    <section className="relative w-full py-[10px] lg:py-[71px]">
-      <div className="absolute top-0 right-0 w-[455px] h-[455px] bg-[#6d05fe33] rounded-full blur-[118px]" />
-
-      <div className="  mx-auto px-4">
-        <div className="flex flex-col items-center gap-14">
-          <header className="flex flex-col items-center gap-5">
-            {/* <Badge
-              variant="outline"
-              className="h-auto px-[15px] py-[5px] bg-[#ffffff01] border-[#4c2f8c] rounded-[32px] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] relative overflow-hidden"
-            >
-              <span className="relative z-10 font-['Inter'] font-medium text-[#ffffff66] text-sm tracking-[0] leading-5">
-                Why Hong Kong?
+    <section className="flex flex-col w-full items-center gap-[90px] py-12">
+      <div className="flex flex-col items-start w-full max-w-[1440px] px-4">
+        <div className="flex flex-col items-start gap-[69px] pt-[45.06px] pb-0 px-[149.26px] w-full">
+          <header className="flex flex-col items-center gap-[5px] w-full">
+            <h1 className="w-[990px] mt-[-1.00px] [background:radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Inter',Helvetica] text-transparent text-[56px] text-center leading-[67.5px] font-normal tracking-[0]">
+              <span className="text-[#ffffff]">Complete </span>
+              <span className="[font-family:'Jomolhari',Helvetica] text-[#ffffff]">
+                Hong Kong Payment{" "}
               </span>
-              <img
-                className="absolute top-0 left-0 w-36 h-8"
-                alt="Pseudo mask group"
-                src="/pseudo-mask-group.svg"
-              />
-            </Badge> */}
-
-            <h2 className="text-5xl font-medium sm:text-[40px] sm:leading-[48px] lg:text-[56px] lg:leading-[61.6px]  text-center tracking-[0] font-['Inter'] text-transparent bg-clip-text whitespace-normal sm:whitespace-nowrap bg-[radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
-              Why Hong Kong? Why Now?
-            </h2>
+              <span className="text-[#ffffff]">
+                Service Provider Guide 2025
+              </span>
+            </h1>
+            <p className="w-full h-[26.28px]">
+              <span className="block w-[835px] mx-auto [font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[16.9px] text-center tracking-[0] leading-[26.3px]">
+                Professional insight into Hong Kong PSPs, payment regulations,
+                regulatory compliance, and unlimited payment processing
+                solutions
+              </span>
+            </p>
           </header>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-[25px] w-full">
-            {cardsData.map((card, index) => (
+          <div className="grid grid-cols-2 gap-[30.04px] w-full">
+            <article className="flex flex-col gap-4">
+              <h2 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[18.8px] tracking-[0] leading-[26.3px]">
+                {leftColumnContent.title}
+              </h2>
+              <div className="flex flex-col gap-3">
+                {leftColumnContent.paragraphs.map((paragraph, index) => (
+                  <p
+                    key={index}
+                    className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+              <div className="flex flex-col gap-3 mt-4">
+                <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[15px] leading-[22.5px] tracking-[0]">
+                  {leftColumnContent.featuresTitle}
+                </h3>
+                <ul className="flex flex-col gap-[5.63px]">
+                  {leftColumnContent.features.map((feature, index) => (
+                    <li
+                      key={index}
+                      className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                    >
+                      • {feature}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </article>
+
+            <article className="flex flex-col gap-4">
+              <h2 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[18.8px] tracking-[0] leading-[26.3px]">
+                {rightColumnContent.title}
+              </h2>
+              <div className="flex flex-col gap-[22.26px]">
+                {rightColumnContent.paragraphs.map((paragraph, index) => (
+                  <p
+                    key={index}
+                    className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+              <div className="flex flex-col gap-3 mt-2">
+                <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[15px] tracking-[0] leading-[22.5px]">
+                  {rightColumnContent.problemsTitle}
+                </h3>
+                <ul className="flex flex-col gap-[5.63px]">
+                  {rightColumnContent.problems.map((problem, index) => (
+                    <li
+                      key={index}
+                      className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                    >
+                      • {problem}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="flex flex-col gap-3 mt-4">
+                <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[15px] tracking-[0] leading-[22.5px]">
+                  {rightColumnContent.advantagesTitle}
+                </h3>
+                <ul className="flex flex-col gap-[5.63px]">
+                  {rightColumnContent.advantages.map((advantage, index) => (
+                    <li
+                      key={index}
+                      className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                    >
+                      • {advantage}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div className="grid grid-cols-3 gap-[23px] w-full">
+            {cards.map((card, index) => (
               <Card
                 key={index}
-                className="bg-[#1d1c20] rounded-[31.19px] overflow-hidden  border-0 relative sm:h-[460px] h-auto"
+                className="bg-[#17161a] rounded-2xl overflow-hidden border-0"
               >
-                <CardContent className="p-[22px] flex flex-col gap-8 relative z-10">
-                  <h3 className="[font-family:'Inter',Helvetica] font-medium text-white text-[28.6px] tracking-[0] leading-[35.1px]">
-                    {card.title}
-                  </h3>
-
-                  <ul className="flex flex-col gap-5">
-                    {card.items.map((item, itemIndex) => (
-                      <li key={itemIndex} className="flex items-start gap-3">
-                        <img
-                          className="  w-7 h-7"
-                          alt="bluetick"
-                          src="/blueVector.png"
-                        />
-                        <p className="[font-family:'Inter',Helvetica] font-medium text-lg tracking-[0] leading-6">
-                          {renderTextWithHighlight(
-                            item.text,
-                            item.highlight,
-                            item.highlightPosition
-                          )}
-                        </p>
-                      </li>
-                    ))}
-                  </ul>
+                <CardContent className="p-[23px] relative">
+                  <div className="top-[-69px] w-[238px] rounded-[119px] absolute left-[-17px] h-[238px] blur-[82px] bg-[linear-gradient(270deg,rgba(109,5,254,0.3)_0%,rgba(151,103,228,0.3)_100%)]" />
+                  <div className="relative z-10 flex flex-col gap-4">
+                    <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[18.8px] tracking-[0] leading-[26.3px]">
+                      {card.title}
+                    </h3>
+                    <p className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]">
+                      {card.description}
+                    </p>
+                    <div className="flex flex-col gap-3 mt-4">
+                      <h4 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[13.1px] tracking-[0] leading-[18.8px]">
+                        {card.listTitle}
+                      </h4>
+                      <ul className="flex flex-col gap-[5.63px]">
+                        {card.items.map((item, itemIndex) => (
+                          <li
+                            key={itemIndex}
+                            className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                          >
+                            • {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
                 </CardContent>
               </Card>
             ))}
           </div>
+
+          <Card className="bg-[#17161a] rounded-2xl overflow-hidden border-0 w-full">
+            <CardContent className="p-[30.98px] relative">
+              <div className="top-[-120px] w-[1100px] rounded-[550px/119px] absolute left-[-17px] h-[238px] blur-[82px] bg-[linear-gradient(270deg,rgba(109,5,254,0.3)_0%,rgba(151,103,228,0.3)_100%)]" />
+              <div className="relative z-10 flex flex-col gap-[30.04px]">
+                <h2 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[28.2px] text-center tracking-[0] leading-[33.8px]">
+                  Hong Kong PSP Technical Specifications
+                </h2>
+                <div className="grid grid-cols-2 gap-[45.06px]">
+                  <div className="flex flex-col gap-[15.02px]">
+                    <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[16.9px] tracking-[0] leading-[26.3px]">
+                      {technicalSpecs.left.title}
+                    </h3>
+                    <ul className="flex flex-col gap-[7.51px]">
+                      {technicalSpecs.left.items.map((item, index) => (
+                        <li
+                          key={index}
+                          className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                        >
+                          • {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="flex flex-col gap-[15.02px]">
+                    <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[16.9px] tracking-[0] leading-[26.3px]">
+                      {technicalSpecs.right.title}
+                    </h3>
+                    <ul className="flex flex-col gap-[7.51px]">
+                      {technicalSpecs.right.items.map((item, index) => (
+                        <li
+                          key={index}
+                          className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                        >
+                          • {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
         </div>
       </div>
+
+        <section
+      className="relative container w-full overflow-hidden bg-cover bg-center bg-no-repeat mt-10 mb-2 lg:mt-52 lg:mb-52 rounded-[17px]"
+      style={{ backgroundImage: "url(/div-lazy-background-image.png)" }}
+    >
+      <div className="absolute top-[-9.66%] left-[-5.32%] w-[110.64%] h-[31.46%] opacity-50 flex items-start pt-[221.34px]">
+        <img
+          className="absolute w-full h-full top-[-4682.08%] left-[-2.65%]"
+          alt="Div lazy background"
+          src="/div-lazy-background-image-mask.png"
+        />
+        <img
+          className="relative flex-1 h-px mb-[-1.00px]"
+          alt="Div"
+          src="/div.svg"
+        />
+      </div>
+
+      <img
+        className="absolute w-full h-full top-0 left-0 rounded-lg "
+        alt="Image"
+        src="/bluebg.png"
+      />
+
+      <div className="relative flex flex-col items-center gap-4 mx-auto px-4 py-[143px]">
+        <h1 className="max-w-[755px] text-center font-bold text-[56px] leading-[70.1px] tracking-[0] [font-family:'Roboto',Helvetica] bg-[linear-gradient(180deg,rgba(255,255,255,1)_22%,rgba(255,255,255,0.7)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent]">
+          Don&#39;t Let Payment Processors
+          <br />
+          Destroy Your Business
+        </h1>
+
+        <p className="max-w-[591px] text-center text-[18px] lg:text-[26px] leading-8  [font-family:'Roboto',Helvetica]">
+          <span className="text-[#9b96b0]">
+            One setup with us prevents all the nightmares.{" "}
+          </span>
+          <span className=" text-[#ffffff]">
+            Join 1,000+ successful eCommerce entrepreneurs who chose protection.
+          </span>
+        </p>
+
+        <div className="flex flex-col items-center gap-3 mt-8">
+          <div className="flex flex-col sm:flex-row gap-3">
+  <Button
+            onClick={() => {
+              // ✅ Google Analytics event (if gtag is available)
+              if (typeof window !== "undefined" && (window as any).gtag) {
+                (window as any).gtag("event", "contact_button_click", {
+                  event_category: "engagement",
+                  event_label: "Claim HK Company",
+                });
+              }
+
+              // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
+              if (typeof window !== "undefined" && (window as any).fbq) {
+                (window as any).fbq("track", "Contact");
+              }
+
+              // ✅ Open WhatsApp link in a new tab
+              window.open("https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions", "_blank");
+            }}
+            className="h-auto px-6 py-3 bg-[#6d05fe] hover:bg-[#6d05fe]/90 rounded-xl
+             shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
+             inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3]
+             backdrop-blur-[6px] backdrop-brightness-[100%]
+             [-webkit-backdrop-filter:blur(6px)_brightness(100%)]
+             relative overflow-hidden"
+          >
+            <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
+            <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
+              talk to a specialist now ! 
+            </span>
+          </Button>
+          <Button
+          onClick={() => setShowCalendly(true)}
+            className="h-auto px-6 py-3 bg-black  rounded-xl
+             shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
+             inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3]
+             backdrop-blur-[6px] backdrop-brightness-[100%]
+             [-webkit-backdrop-filter:blur(6px)_brightness(100%)]
+             relative overflow-hidden border border-white " 
+          >
+            <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
+            <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
+              book a free consultation!
+            </span>
+          </Button>
+         </div>
+         
+        
+          <p className="font-normal text-sm leading-5 tracking-[0] text-zinc-400 text-center [font-family:'Figtree',Helvetica]">
+            ⚡ 100% Money-Back Guarantee
+          </p>
+        </div>
+      </div>
+       <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
+              <iframe
+                src="https://calendly.com/numair-swiftnine/30min"
+                width="100%"
+                height="850"
+                frameBorder="0"
+                allowFullScreen
+                className="rounded-b-xl"
+              ></iframe>
+            </Modal>
+    </section>
     </section>
   );
 };
-export default MainContentSection;

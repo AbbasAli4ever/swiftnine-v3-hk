@@ -1,5 +1,6 @@
 import React from "react";
-import { Avatar, AvatarImage, AvatarFallback } from "./avatar";
+import { Avatar, AvatarFallback, AvatarImage } from "./avatar";
+
 
 interface TestimonialCardProps {
   stars: string;

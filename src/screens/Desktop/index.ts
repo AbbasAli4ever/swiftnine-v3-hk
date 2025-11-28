@@ -1,2 +1,1 @@
-
-export { default } from "./Desktop";
+export { Desktop } from "./Desktop";

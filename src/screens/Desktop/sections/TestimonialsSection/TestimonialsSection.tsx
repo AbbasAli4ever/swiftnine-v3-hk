@@ -1,4 +1,4 @@
-
+import React from "react";
 import { Card, CardContent } from "../../../../components/ui/card";
 
 const impactData = [
@@ -6,69 +6,63 @@ const impactData = [
     value: "100+",
     title: "Countries Served",
     description: "Boosting productivity and automating workflows worldwide.",
-    backgroundImage: "/rectangle-23.svg",
+    backgroundImage: "/rectangle-7.svg",
   },
   {
     value: "1000+",
     title: "Stores Processing",
     description: "Empowering stores to grow with seamless automation.",
-    backgroundImage: "/rectangle-27.svg",
+    backgroundImage: "/rectangle-12.svg",
   },
   {
     value: "100M€",
     title: "Revenue Impact",
     description: "Driving $100M+ in optimized business growth.",
-    backgroundImage: "/rectangle-17.svg",
+    backgroundImage: "/rectangle-11.svg",
   },
 ];
 
-const TestimonialsSection = (): JSX.Element => {
+export const TestimonialsSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col lg:flex-row w-full items-start pt-12 md:pt-20 pb-12 md:pb-[50px] px-4 sm:px-6 md:px-12 lg:px-[100px] gap-7 sm:gap-0 ">
-      {/* LEFT: Heading */}
-      <div className="w-full lg:w-1/3 flex items-start">
-        <h2 className=" lg:text-left text-transparent bg-[radial-gradient(50%_50%_at_26%_21%,#9243FF_0%,#FFFFFF_100%)] bg-clip-text font-['Inter'] font-medium text-6xl sm:text-5xl lg:text-[56px] ">
+    <section className="flex items-start justify-between pt-20 pb-[50px] px-[100px] rounded-[40px] overflow-hidden">
+      <div className="inline-flex items-center gap-2.5 px-0 py-3 relative flex-[0_0_auto] rounded-[99px]">
+        <h2 className="relative w-fit mt-[-1.00px] bg-[radial-gradient(27.97%_37.54%_at_48.78%_12.9%,#B171FF_0%,#FFF_100%)] bg-clip-text [font-family:'Inter',Helvetica] font-normal text-transparent text-[56px] tracking-[-1.68px] leading-[61.6px]">
           OUR
-          <br className=" " />
+          <br />
           IMPACT
         </h2>
       </div>
 
-      {/* RIGHT: Cards */}
-      <div className="w-full lg:w-2/3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 ">
+      <div className="flex items-center gap-5 relative flex-1 max-w-[880px]">
         {impactData.map((item, index) => (
           <Card
             key={index}
-            className="bg-[#1d1c20] rounded-3xl overflow-hidden border-0 relative"
+            className="flex-1 bg-[#1d1c20] rounded-3xl overflow-hidden border-0"
           >
-            <CardContent className="flex flex-col items-start gap-5 sm:gap-8 p-6 sm:p-8 relative z-10">
-              {/* Value */}
-              <div className="text-white font-medium text-4xl sm:text-[42px] lg:text-[52px] tracking-tight leading-[1.1]">
+            <CardContent className="flex flex-col items-start gap-[60px] p-8 relative">
+              <div className="relative self-stretch mt-[-1.00px] [font-family:'Inter',Helvetica] font-medium text-[#ffffff] text-[52px] tracking-[-1.56px] leading-[57.2px]">
                 {item.value}
               </div>
 
-              {/* Title + Description */}
-              <div className="flex flex-col items-start gap-1 w-full">
-                <div className="text-white font-medium text-[16px] sm:text-[22px] tracking-tight leading-snug">
+              <div className="flex flex-col items-start gap-3 relative self-stretch w-full flex-[0_0_auto]">
+                <div className="relative self-stretch mt-[-1.00px] [font-family:'Inter',Helvetica] font-medium text-[#ffffff] text-2xl tracking-[-0.72px] leading-[26.4px]">
                   {item.title}
                 </div>
 
-                <p className="text-white opacity-80 text-sm tracking-tight leading-5">
+                <p className="relative self-stretch opacity-80 [font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-sm tracking-[-0.42px] leading-5">
                   {item.description}
                 </p>
               </div>
-            </CardContent>
 
-            {/* Background Decoration */}
-            <img
-              className="absolute top-[-200px] left-[-100px] sm:top-[-260px] sm:left-[-140px] w-[200px] sm:w-[250px] md:w-[297px] h-auto pointer-events-none select-none"
-              alt="Decoration"
-              src={item.backgroundImage}
-            />
+              <img
+                className="absolute top-[-299px] left-[-168px] w-[297px] h-[633px]"
+                alt="Rectangle"
+                src={item.backgroundImage}
+              />
+            </CardContent>
           </Card>
         ))}
       </div>
     </section>
   );
 };
-export default TestimonialsSection
