@@ -24,7 +24,7 @@ const impactData = [
 
 export const TestimonialsSection = (): JSX.Element => {
   return (
-    <section className="flex items-start justify-between pt-20 pb-[50px] px-[100px] rounded-[40px] overflow-hidden">
+    <section className="flex items-start w-full max-w-[1400px] mx-auto justify-between pt-20 pb-[50px] px-[100px] rounded-[40px] overflow-hidden">
       <div className="inline-flex items-center gap-2.5 px-0 py-3 relative flex-[0_0_auto] rounded-[99px]">
         <h2 className="relative w-fit mt-[-1.00px] bg-[radial-gradient(27.97%_37.54%_at_48.78%_12.9%,#B171FF_0%,#FFF_100%)] bg-clip-text [font-family:'Inter',Helvetica] font-normal text-transparent text-[56px] tracking-[-1.68px] leading-[61.6px]">
           OUR

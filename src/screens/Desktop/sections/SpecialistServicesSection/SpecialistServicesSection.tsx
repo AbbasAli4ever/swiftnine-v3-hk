@@ -66,13 +66,13 @@ export const SpecialistServicesSection = (): JSX.Element => {
 
         <div className="flex flex-col w-[664px] items-start gap-[50px] relative">
           {features.map((feature, index) => (
-            <div key={index} className="flex items-start gap-4 relative w-full">
+            <div key={index} className="relative flex items-start w-full gap-4">
               <img
-                className="relative w-12 h-12 flex-shrink-0"
+                className="relative flex-shrink-0 w-12 h-12"
                 alt={feature.title}
                 src={feature.icon}
               />
-              <div className="flex flex-col items-start gap-2 relative flex-1">
+              <div className="relative flex flex-col items-start flex-1 gap-2">
                 <h3 className="relative w-full [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-lg tracking-[0] leading-6">
                   {feature.title}
                 </h3>
@@ -85,8 +85,8 @@ export const SpecialistServicesSection = (): JSX.Element => {
         </div>
       </div>
 
-      <Card className="flex flex-col w-[448px] items-start gap-6 pt-[33px] pb-px px-[33px] relative bg-[#17161a] rounded-3xl shadow-[0px_25px_50px_-12px_#00000040] border-0">
-        <CardContent className="p-0 w-full">
+      <Card className="flex flex-col w-[448px] items-start gap-6 py-[33px] px-[33px] relative bg-[#17161a] rounded-3xl shadow-[0px_25px_50px_-12px_#00000040] border-0">
+        <CardContent className="w-full p-0">
           <div className="relative w-full h-[164px]">
             <div className="flex w-[158px] h-7 items-start absolute top-28 left-28">
               <div className="relative flex-1 mt-[-1.00px] [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-xl text-center tracking-[0] leading-7">
@@ -106,12 +106,12 @@ export const SpecialistServicesSection = (): JSX.Element => {
                 key={index}
                 className="flex flex-col items-start gap-1 px-0 py-[3px] bg-[#212124] rounded-[10px]"
               >
-                <div className="flex h-8 items-start w-full">
+                <div className="flex items-start w-full h-8">
                   <div className="relative flex-1 mt-[-1.00px] [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-2xl text-center tracking-[0] leading-8">
                     {stat.value}
                   </div>
                 </div>
-                <div className="flex h-4 items-start w-full">
+                <div className="flex items-start w-full h-4">
                   <div className="relative flex-1 mt-[-1.00px] [font-family:'Arial-Regular',Helvetica] font-normal text-[#70707b] text-xs text-center tracking-[0] leading-4">
                     {stat.label}
                   </div>
@@ -154,10 +154,10 @@ export const SpecialistServicesSection = (): JSX.Element => {
                 {benefits.map((benefit, index) => (
                   <div
                     key={index}
-                    className="flex h-5 items-center gap-2 w-full"
+                    className="flex items-center w-full h-5 gap-2"
                   >
                     <img
-                      className="relative w-4 h-4 flex-shrink-0"
+                      className="relative flex-shrink-0 w-4 h-4"
                       alt="Check"
                       src="/icon.svg"
                     />
@@ -204,7 +204,7 @@ export const SpecialistServicesSection = (): JSX.Element => {
             </CardContent>
           </Card>
 
-          <div className="flex flex-col items-start gap-4 w-full mt-6">
+          <div className="flex flex-col items-start w-full gap-4 mt-6">
             <div className="flex items-start w-full">
               <span className="relative flex-1 mt-[-1.00px] [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-sm text-center tracking-[0] leading-5">
                 Discover our mutual connections:

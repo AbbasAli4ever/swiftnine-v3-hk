@@ -87,7 +87,7 @@ export const FrameContainerSection = (): JSX.Element => {
 
           <div className="absolute top-0 right-0 w-[238px] h-[298px]">
             <Card className="w-full h-full bg-[#1d1c20] rounded-[10px] border-0">
-              <CardContent className="flex flex-col items-center gap-4 p-4">
+              <CardContent className="flex flex-col items-center gap-4 p-2">
                 <img
                   className="w-[70px] h-[70px]"
                   alt="Mission accomplished shield"
@@ -135,7 +135,7 @@ export const FrameContainerSection = (): JSX.Element => {
             </Card>
           </div>
 
-          <div className="absolute top-[335px] right-[141px] w-[60px] h-[60px] rounded-full border-[6px] border-solid border-[#33234d] bg-[linear-gradient(180deg,rgba(109,5,254,1)_0%,rgba(173,115,255,1)_100%)] flex items-center justify-center">
+          <div className="absolute top-[335px] right-[40px] w-[60px] h-[60px] rounded-full border-[6px] border-solid border-[#33234d] bg-[linear-gradient(180deg,rgba(109,5,254,1)_0%,rgba(173,115,255,1)_100%)] flex items-center justify-center">
             <span className="[font-family:'Inter',Helvetica] font-bold text-white text-base tracking-[-0.64px] leading-6">
               6
             </span>
@@ -145,8 +145,8 @@ export const FrameContainerSection = (): JSX.Element => {
             const leftPositions = ["0px", "229px", "674px", "924px", "443px"];
             const topPositions =
               step.position === "bottom"
-                ? ["295px", "", "", "341px", "297px"]
-                : ["", "141px", "109px", "", ""];
+                ? ["295px", "", "", "291px", "297px"]
+                : ["", "131px", "131px", "", ""];
 
             return (
               <div
@@ -168,7 +168,7 @@ export const FrameContainerSection = (): JSX.Element => {
                         <img
                           className="absolute top-0 left-0 w-[78px] h-[35px]"
                           alt="Duration badge"
-                          src="/union.svg"
+                          src="/chatdown.svg"
                         />
                         <span className="absolute top-[5px] left-[11px] h-5 flex items-center justify-center [font-family:'Figtree',Helvetica] font-semibold text-white text-[15px] text-center tracking-[-0.60px] leading-5 whitespace-nowrap">
                           {step.duration}
@@ -182,7 +182,7 @@ export const FrameContainerSection = (): JSX.Element => {
                       </div>
                     </div>
 
-                    <div className="flex flex-col items-center gap-4 w-full">
+                    <div className="flex flex-col items-center w-full gap-4">
                       <h3 className="flex items-center justify-center w-[178px] [font-family:'Figtree',Helvetica] font-bold text-[#dfdfdf] text-lg text-center tracking-[-0.72px] leading-6">
                         {step.title}
                       </h3>
@@ -196,7 +196,7 @@ export const FrameContainerSection = (): JSX.Element => {
 
                 {step.position === "top" && (
                   <>
-                    <div className="flex flex-col items-center gap-4 w-full">
+                    <div className="flex flex-col items-center w-full gap-4">
                       <h3 className="flex items-center justify-center w-[178px] [font-family:'Figtree',Helvetica] font-bold text-[#dfdfdf] text-lg text-center tracking-[-0.72px] leading-6">
                         {step.title}
                       </h3>
@@ -206,7 +206,7 @@ export const FrameContainerSection = (): JSX.Element => {
                       </p>
                     </div>
 
-                    <div className="flex flex-col items-center gap-[13px]">
+                    <div className="flex flex-col items-center gap-[13px] ">
                       <div className="w-[60px] h-[60px] rounded-full border-[6px] border-solid border-[#33234d] bg-[linear-gradient(180deg,rgba(109,5,254,1)_0%,rgba(173,115,255,1)_100%)] flex items-center justify-center">
                         <span className="[font-family:'Inter',Helvetica] font-bold text-white text-base tracking-[-0.64px] leading-6">
                           {step.number}
@@ -233,7 +233,7 @@ export const FrameContainerSection = (): JSX.Element => {
       </div>
 
       <div className="flex flex-col items-center gap-4 w-full max-w-[1343px] px-4">
-        <div className="flex w-full items-center justify-center gap-3">
+        <div className="flex items-center justify-center w-full gap-3">
           <Button className="relative inline-flex items-center justify-center gap-2 px-[54px] py-3 bg-[#6d05fe] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe]/90">
             <div className="absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px]" />
             <span className="relative [font-family:'Figtree',Helvetica] font-semibold text-white text-lg tracking-[-0.36px] leading-7 whitespace-nowrap">

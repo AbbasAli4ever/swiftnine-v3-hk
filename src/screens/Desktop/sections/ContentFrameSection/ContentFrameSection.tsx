@@ -48,7 +48,7 @@ const cryptoData = [
 
 export const ContentFrameSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col items-center gap-16 px-[101px] py-0 w-full">
+    <section className="flex flex-col items-center gap-16 px-[101px] py-0 w-full mx-auto max-w-[1450px]">
       <h2 className="relative self-stretch bg-[radial-gradient(27.97%_37.54%_at_48.78%_12.9%,#B171FF_0%,#FFF_100%)] bg-clip-text text-transparent[-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Jomolhari',Helvetica] font-normal text-transparent text-[56px] text-center tracking-[0.56px] leading-[67.2px]">
         <span className="tracking-[0.31px]">Service</span>
         <span className="[font-family:'Inter',Helvetica] tracking-[0.31px]">
@@ -60,20 +60,20 @@ export const ContentFrameSection = (): JSX.Element => {
         <div className="flex items-center gap-[33px] pb-4">
           <Card className="inline-flex flex-col items-start gap-[23.25px] px-[23.25px] py-9 flex-shrink-0 rounded-[29.06px] overflow-hidden bg-[linear-gradient(0deg,rgba(0,0,0,0.2)_0%,rgba(0,0,0,0.2)_100%),linear-gradient(0deg,rgba(29,28,32,1)_0%,rgba(29,28,32,1)_100%)] border-none relative">
             <div className="absolute top-[-70px] left-[-17px] w-[238px] h-[238px] rounded-[119px] blur-[82px] bg-[linear-gradient(270deg,rgba(109,5,254,0.3)_0%,rgba(151,103,228,0.3)_100%)]" />
-            <CardContent className="inline-flex flex-col items-start gap-5 p-0 relative z-10">
+            <CardContent className="relative z-10 inline-flex flex-col items-start gap-5 p-0">
               <Card className="flex flex-col w-[341.5px] h-[263px] items-start gap-8 bg-zinc-950 rounded-[21px] border-[none] before:content-[''] before:absolute before:inset-0 before:p-1.5 before:rounded-[21px] before:[background:linear-gradient(95deg,rgba(255,255,255,1)_0%,rgba(102,102,102,1)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none">
                 <CardContent className="flex flex-col h-[263px] items-start gap-6 pt-[21px] pb-px px-[21px] w-full bg-[#202023] rounded-[21px] border-[none] shadow-[0px_25px_50px_-12px_#0000001a] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[21px] before:[background:linear-gradient(144deg,rgba(255,255,255,1)_0%,rgba(153,153,153,0)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none">
-                  <div className="flex h-14 items-start gap-4 w-full">
+                  <div className="flex items-start w-full gap-4 h-14">
                     <div className="flex flex-col w-14 h-14 items-start bg-zinc-800 rounded-[14px] overflow-hidden">
                       <div className="w-full h-14 [background:url(..//imagewithfallback.png)_50%_50%_/_cover]" />
                     </div>
-                    <div className="flex flex-col h-12 items-start flex-1">
+                    <div className="flex flex-col items-start flex-1 h-12">
                       <div className="w-full h-7">
                         <p className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-lg tracking-[0] leading-7 whitespace-nowrap">
                           Order #1293
                         </p>
                       </div>
-                      <div className="flex h-5 items-start w-full">
+                      <div className="flex items-start w-full h-5">
                         <p className="flex-1 [font-family:'Inter',Helvetica] font-normal text-[#70707b] text-sm tracking-[0] leading-5">
                           New order received!
                         </p>
@@ -82,7 +82,7 @@ export const ContentFrameSection = (): JSX.Element => {
                     <img className="w-5 h-5" alt="Button" src="/button.svg" />
                   </div>
                   <div className="flex flex-col h-[141px] items-start gap-3 pt-[17px] pb-0 px-0 w-full border-t [border-top-style:solid] border-[#26262a]">
-                    <div className="flex h-6 items-center justify-between w-full">
+                    <div className="flex items-center justify-between w-full h-6">
                       <div className="flex w-[38.89px] h-5 items-start">
                         <span className="w-fit [font-family:'Inter',Helvetica] font-normal text-[#70707b] text-sm tracking-[0] leading-5 whitespace-nowrap">
                           Order:
@@ -94,7 +94,7 @@ export const ContentFrameSection = (): JSX.Element => {
                         </span>
                       </div>
                     </div>
-                    <div className="flex h-5 items-center justify-between w-full">
+                    <div className="flex items-center justify-between w-full h-5">
                       <div className="flex w-[57.81px] h-5 items-start">
                         <span className="w-fit [font-family:'Inter',Helvetica] font-normal text-[#70707b] text-sm tracking-[0] leading-5 whitespace-nowrap">
                           Shipping:
@@ -106,7 +106,7 @@ export const ContentFrameSection = (): JSX.Element => {
                         </span>
                       </div>
                     </div>
-                    <div className="flex h-5 items-center justify-between w-full">
+                    <div className="flex items-center justify-between w-full h-5">
                       <div className="flex w-[52.62px] h-5 items-start">
                         <span className="w-fit [font-family:'Inter',Helvetica] text-[#70707b] text-sm leading-5 whitespace-nowrap font-normal tracking-[0]">
                           Address:
@@ -118,7 +118,7 @@ export const ContentFrameSection = (): JSX.Element => {
                         </span>
                       </div>
                     </div>
-                    <div className="flex h-6 items-center justify-between w-full">
+                    <div className="flex items-center justify-between w-full h-6">
                       <div className="flex w-[50.78px] h-5 items-start">
                         <span className="w-fit [font-family:'Inter',Helvetica] font-normal text-[#70707b] text-sm tracking-[0] leading-5 whitespace-nowrap">
                           Shipped
@@ -140,9 +140,9 @@ export const ContentFrameSection = (): JSX.Element => {
           </Card>
           <Card className="inline-flex flex-col items-start gap-[23.25px] px-[23.25px] py-9 flex-shrink-0 rounded-[29.06px] overflow-hidden bg-[linear-gradient(0deg,rgba(0,0,0,0.2)_0%,rgba(0,0,0,0.2)_100%),linear-gradient(0deg,rgba(29,28,32,1)_0%,rgba(29,28,32,1)_100%)] border-none relative">
             <div className="absolute top-[-70px] left-[-17px] w-[238px] h-[238px] rounded-[119px] blur-[82px] bg-[linear-gradient(270deg,rgba(109,5,254,0.3)_0%,rgba(151,103,228,0.3)_100%)]" />
-            <CardContent className="inline-flex flex-col items-start gap-5 p-0 relative z-10">
+            <CardContent className="relative z-10 inline-flex flex-col items-start gap-5 p-0">
               <Card className="flex flex-col w-[341.75px] items-start gap-4 pt-[22.25px] pb-[12.89px] px-[22.25px] bg-[#212124] rounded-[21px] border-[none] shadow-[0px_22.25px_44.5px_-10.68px_#0000001a] before:content-[''] before:absolute before:inset-0 before:p-[0.89px] before:rounded-[21px] before:[background:linear-gradient(144deg,rgba(255,255,255,1)_0%,rgba(153,153,153,0)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none">
-                <CardContent className="flex flex-col gap-4 p-0 w-full">
+                <CardContent className="flex flex-col w-full gap-4 p-0">
                   <div className="flex h-[17.8px] items-center justify-between w-full">
                     <div className="flex w-[104.6px] h-[17.8px] items-start">
                       <span className="w-fit [font-family:'Inter',Helvetica] text-[#d3d3d8] text-[12.5px] leading-[17.8px] whitespace-nowrap font-normal tracking-[0]">
@@ -214,7 +214,7 @@ export const ContentFrameSection = (): JSX.Element => {
           </Card>
           <Card className="inline-flex pt-9 pb-[45px] px-[23.25px] flex-shrink-0 bg-[linear-gradient(0deg,rgba(0,0,0,0.2)_0%,rgba(0,0,0,0.2)_100%),linear-gradient(0deg,rgba(29,28,32,1)_0%,rgba(29,28,32,1)_100%)] flex-col items-start gap-[23.25px] rounded-[29.06px] overflow-hidden border-none relative">
             <div className="absolute top-[-70px] left-[-17px] w-[238px] h-[238px] rounded-[119px] blur-[82px] bg-[linear-gradient(270deg,rgba(109,5,254,0.3)_0%,rgba(151,103,228,0.3)_100%)]" />
-            <CardContent className="inline-flex flex-col items-start gap-5 p-0 relative z-10">
+            <CardContent className="relative z-10 inline-flex flex-col items-start gap-5 p-0">
               <div className="w-[341.75px] h-[254px] rounded-[21px] border-[none] [background:url(..//container.png)_50%_50%_/_cover] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[21px] before:[background:linear-gradient(144deg,rgba(255,255,255,1)_0%,rgba(153,153,153,0)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none" />
               <h3 className="w-fit [font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-2xl tracking-[0] leading-10 whitespace-nowrap">
                 Luxury &amp; high-ticket Brands
@@ -223,16 +223,16 @@ export const ContentFrameSection = (): JSX.Element => {
           </Card>
           <Card className="inline-flex pt-9 pb-[45px] px-[23.25px] flex-shrink-0 bg-[linear-gradient(0deg,rgba(0,0,0,0.2)_0%,rgba(0,0,0,0.2)_100%),linear-gradient(0deg,rgba(29,28,32,1)_0%,rgba(29,28,32,1)_100%)] flex-col items-start gap-[23.25px] rounded-[29.06px] overflow-hidden border-none relative">
             <div className="absolute top-[-70px] left-[-17px] w-[238px] h-[238px] rounded-[119px] blur-[82px] bg-[linear-gradient(270deg,rgba(109,5,254,0.3)_0%,rgba(151,103,228,0.3)_100%)]" />
-            <CardContent className="inline-flex flex-col items-start gap-5 p-0 relative z-10">
+            <CardContent className="relative z-10 inline-flex flex-col items-start gap-5 p-0">
               <Card className="w-[341.75px] h-[254px] bg-[#212124] rounded-[21px] border-[none] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[21px] before:[background:linear-gradient(144deg,rgba(255,255,255,1)_0%,rgba(153,153,153,0)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none relative">
                 <CardContent className="p-0">
                   <div className="flex flex-col w-[270px] h-[52px] items-start gap-1 absolute top-[25px] left-[25px]">
-                    <div className="flex h-7 items-start w-full">
+                    <div className="flex items-start w-full h-7">
                       <h4 className="flex-1 [font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-xl tracking-[0] leading-7">
                         Affiliate Payouts
                       </h4>
                     </div>
-                    <div className="flex h-5 items-start w-full">
+                    <div className="flex items-start w-full h-5">
                       <p className="flex-1 [font-family:'Inter',Helvetica] font-normal text-[#70707b] text-sm tracking-[0] leading-5">
                         Overview of recent earnings and activity
                       </p>
@@ -245,12 +245,12 @@ export const ContentFrameSection = (): JSX.Element => {
                       src="/container-10.svg"
                     />
                     <div className="flex flex-col w-[94.92px] h-[46px] items-start gap-0.5">
-                      <div className="flex h-4 items-start w-full">
+                      <div className="flex items-start w-full h-4">
                         <span className="flex-1 [font-family:'Inter',Helvetica] font-normal text-[#70707b] text-xs tracking-[0] leading-4">
                           Total earnings
                         </span>
                       </div>
-                      <div className="flex h-7 items-start w-full">
+                      <div className="flex items-start w-full h-7">
                         <span className="w-fit [font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-xl tracking-[0] leading-7 whitespace-nowrap">
                           $60,340.00
                         </span>
@@ -264,7 +264,7 @@ export const ContentFrameSection = (): JSX.Element => {
                       src="/container-8.svg"
                     />
                     <div className="flex flex-col w-[63.84px] h-[42px] items-start gap-0.5">
-                      <div className="flex h-4 items-start w-full">
+                      <div className="flex items-start w-full h-4">
                         <span className="flex-1 [font-family:'Inter',Helvetica] font-normal text-[#70707b] text-xs tracking-[0] leading-4">
                           Pending
                         </span>
@@ -287,7 +287,7 @@ export const ContentFrameSection = (): JSX.Element => {
             </CardContent>
           </Card>
           <Card className="w-96 h-[395px] flex-shrink-0 bg-[#17161a] rounded-3xl overflow-hidden border border-solid border-[#3141574c] shadow-[0px_25px_50px_-12px_#00000040] relative">
-            <CardContent className="p-0 relative h-full">
+            <CardContent className="relative h-full p-0">
               <img
                 className="absolute top-[-6624px] left-[-1786px] w-[136px] h-[136px]"
                 alt="Container"
@@ -317,15 +317,15 @@ export const ContentFrameSection = (): JSX.Element => {
           </Card>
           <Card className="flex w-[388.25px] pt-9 pb-[45px] px-[23.25px] flex-shrink-0 bg-[linear-gradient(0deg,rgba(0,0,0,0.2)_0%,rgba(0,0,0,0.2)_100%),linear-gradient(0deg,rgba(29,28,32,1)_0%,rgba(29,28,32,1)_100%)] flex-col items-start gap-[23.25px] rounded-[29.06px] overflow-hidden border-none relative">
             <div className="absolute top-[-70px] left-[-17px] w-[238px] h-[238px] rounded-[119px] blur-[82px] bg-[linear-gradient(270deg,rgba(109,5,254,0.3)_0%,rgba(151,103,228,0.3)_100%)]" />
-            <CardContent className="flex flex-col items-start gap-5 w-full p-0 relative z-10">
+            <CardContent className="relative z-10 flex flex-col items-start w-full gap-5 p-0">
               <div className="flex flex-col h-[268px] items-start gap-4 w-full">
                 {cryptoData.map((crypto, index) => (
                   <Card
                     key={index}
                     className="flex flex-col h-[126px] items-start gap-4 pt-[21px] pb-px px-[21px] w-full bg-[#212124] rounded-2xl border-[none] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-2xl before:[background:linear-gradient(144deg,rgba(255,255,255,1)_0%,rgba(153,153,153,0)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none"
                   >
-                    <CardContent className="p-0 flex flex-col gap-4 w-full">
-                      <div className="flex h-10 items-start gap-3 w-full">
+                    <CardContent className="flex flex-col w-full gap-4 p-0">
+                      <div className="flex items-start w-full h-10 gap-3">
                         {crypto.icon ? (
                           <img
                             className="w-10 h-10"
@@ -340,8 +340,8 @@ export const ContentFrameSection = (): JSX.Element => {
                           </div>
                         )}
 
-                        <div className="flex flex-col h-10 items-start flex-1">
-                          <div className="w-full h-6 flex items-center">|</div>
+                        <div className="flex flex-col items-start flex-1 h-10">
+                          <div className="flex items-center w-full h-6">|</div>
                         </div>
                       </div>
                     </CardContent>

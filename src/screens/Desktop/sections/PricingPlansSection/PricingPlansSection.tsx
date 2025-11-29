@@ -64,7 +64,7 @@ const pricingPlans = [
 
 export const PricingPlansSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col items-center gap-16 px-4 py-0 w-full">
+    <section className="flex flex-col items-center w-full gap-16 px-4 py-0">
       <header className="flex flex-col items-center justify-center gap-[19.38px]">
         <h2 className="w-full max-w-[788px]  bg-gradient-to-r from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text [font-family:'Inter',Helvetica] font-normal text-transparent text-[56px] text-center tracking-[0.56px] leading-[67.2px]">
           <span className=" tracking-[0.31px]">Choose Your </span>
@@ -216,8 +216,8 @@ export const PricingPlansSection = (): JSX.Element => {
         </Badge>
       </div>
 
-      <Card className="flex flex-col items-start gap-2 p-[25px] w-full bg-[#9767e41a] rounded-2xl border border-solid border-[#9767e433]">
-        <CardContent className="flex flex-col items-center w-full p-0 gap-2">
+      <Card className="flex flex-col items-start gap-2 p-[25px] w-full max-w-[1400px] bg-[#9767e41a] rounded-2xl border border-solid border-[#9767e433]">
+        <CardContent className="flex flex-col items-center w-full gap-2 p-0">
           <p className="flex items-center justify-center w-full mt-[-1.00px] [font-family:'Inter',Helvetica] font-normal text-zinc-50 text-xl text-center tracking-[0] leading-7">
             🎁 BONUS: Order Today, Save €200
           </p>

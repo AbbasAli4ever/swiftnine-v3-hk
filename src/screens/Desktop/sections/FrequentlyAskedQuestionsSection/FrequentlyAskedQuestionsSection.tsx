@@ -67,8 +67,8 @@ const rightColumnFaqs = [
 
 export const FrequentlyAskedQuestionsSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col w-full gap-14 px-[120px] py-20">
-      <header className="gap-4 flex flex-col items-center w-full">
+    <section className="flex flex-col w-full max-w-[1400px] mx-auto gap-14 px-[120px] py-20">
+      <header className="flex flex-col items-center w-full gap-4">
         <Badge
           variant="outline"
           className="inline-flex items-center px-[15px] py-[5px] bg-[#ffffff01] rounded-[32px] border-[#4c2f8c] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)]"
@@ -78,11 +78,11 @@ export const FrequentlyAskedQuestionsSection = (): JSX.Element => {
           </span>
         </Badge>
 
-        <h2 className="[background:radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Inter',Helvetica] font-normal text-transparent text-[56px] text-center tracking-[-1.68px] leading-[56px]">
-          <span className="text-[#ffffff] tracking-[-0.94px]">
+        <h2 className="bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] bg-clip-text text-transparent [font-family:'Inter',Helvetica] font-normal text-[56px] text-center tracking-[-1.68px] leading-[56px]">
+          <span className="tracking-[-0.94px]">
             Your Burning{" "}
           </span>
-          <span className="[font-family:'Jomolhari',Helvetica] text-[#ffffff] tracking-[-0.94px]">
+          <span className="[font-family:'Jomolhari',Helvetica] tracking-[-0.94px]">
             Questions, Answered:
           </span>
         </h2>
@@ -94,20 +94,20 @@ export const FrequentlyAskedQuestionsSection = (): JSX.Element => {
         </p>
       </header>
 
-      <div className="flex items-start gap-14 w-full">
-        <div className="flex flex-col gap-4 flex-1">
+      <div className="flex items-start w-full gap-14">
+        <div className="flex flex-col flex-1 gap-4">
           <Accordion type="single" collapsible className="flex flex-col gap-4">
             {leftColumnFaqs.map((faq) => (
               <AccordionItem
                 key={faq.id}
                 value={faq.id}
-                className="flex flex-col items-start gap-4 p-6 rounded-xl overflow-hidden border border-solid border-[#1d1c20] shadow-regular-shadow-medium data-[state=open]:bg-transparent"
+                className="flex flex-col items-start gap-4 px-6 py-2 rounded-xl overflow-hidden border border-solid border-[#1d1c20] shadow-regular-shadow-medium data-[state=open]:bg-transparent"
               >
                 <AccordionTrigger className="flex items-center gap-4 w-full hover:no-underline [&[data-state=open]>svg]:hidden">
                   <span className="flex-1 text-left [font-family:'Inter',Helvetica] text-[#ffffff] text-base tracking-[-0.32px] leading-7 font-normal whitespace-pre-line">
                     {faq.question}
                   </span>
-                  <PlusIcon className="w-5 h-5 shrink-0 text-white" />
+                  <PlusIcon className="w-5 h-5 text-white shrink-0" />
                 </AccordionTrigger>
                 <AccordionContent></AccordionContent>
               </AccordionItem>
@@ -115,19 +115,19 @@ export const FrequentlyAskedQuestionsSection = (): JSX.Element => {
           </Accordion>
         </div>
 
-        <div className="flex flex-col gap-4 flex-1">
+        <div className="flex flex-col flex-1 gap-4">
           <Accordion type="single" collapsible className="flex flex-col gap-4">
             {rightColumnFaqs.map((faq) => (
               <AccordionItem
                 key={faq.id}
                 value={faq.id}
-                className="flex flex-col items-start gap-4 p-6 rounded-xl overflow-hidden border border-solid border-[#1d1c20] shadow-regular-shadow-medium data-[state=open]:bg-transparent"
+                className="flex flex-col items-start gap-4 px-6 py-2 rounded-xl overflow-hidden border border-solid border-[#1d1c20] shadow-regular-shadow-medium data-[state=open]:bg-transparent"
               >
                 <AccordionTrigger className="flex items-center gap-4 w-full hover:no-underline [&[data-state=open]>svg]:hidden">
                   <span className="flex-1 text-left [font-family:'Inter',Helvetica] text-[#ffffff] text-base tracking-[-0.32px] leading-7 font-normal whitespace-pre-line">
                     {faq.question}
                   </span>
-                  <PlusIcon className="w-5 h-5 shrink-0 text-white" />
+                  <PlusIcon className="w-5 h-5 text-white shrink-0" />
                 </AccordionTrigger>
                 <AccordionContent></AccordionContent>
               </AccordionItem>

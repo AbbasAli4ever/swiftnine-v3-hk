@@ -10,7 +10,7 @@ const features = [
 
 export const LayoutWrapperSection = (): JSX.Element => {
   return (
-    <section className="relative w-full bg-[#1d1c20] rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)] py-16">
+    <section className="relative w-full max-w-[1200px] mx-auto bg-[#1d1c20] rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)] py-16">
       <div className="flex flex-col w-full max-w-[974px] mx-auto items-center gap-10 px-4">
         <div className="flex flex-col items-center gap-[19px] w-full">
           <Badge className="px-3 py-2 bg-[#4ade801a] border-green-400 inline-flex items-center gap-1.5 rounded-[48px] border border-solid">
@@ -35,8 +35,8 @@ export const LayoutWrapperSection = (): JSX.Element => {
             </span>
           
           </h2>
-        <div className="flex flex-col items-center gap-4 w-full">
-          <div className="flex w-full items-center justify-center gap-3">
+        <div className="flex flex-col items-center w-full gap-4">
+          <div className="flex items-center justify-center w-full gap-3">
             <Button className="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#6d05fe] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe] relative">
               <div className="absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px]" />
               <span className="relative [font-family:'Figtree',Helvetica] font-semibold text-[#ffffff] text-lg tracking-[-0.36px] leading-7 whitespace-nowrap">
@@ -65,15 +65,15 @@ export const LayoutWrapperSection = (): JSX.Element => {
       </div>
 
       <img
-        className="absolute top-[366px] left-[-357px] w-[891px] h-[366px]"
+        className="absolute top-[366px] left-[-100px] w-[891px] h-[366px]"
         alt="Rectangle"
-        src="/rectangle-3.svg"
+        src="/GreenRectangle2.svg"
       />
 
       <img
         className="absolute top-[372px] left-[358px] w-[1071px] h-[380px]"
         alt="Rectangle"
-        src="/rectangle-2.svg"
+        src="/GreenRectangle.svg"
       />
     </section>
   );

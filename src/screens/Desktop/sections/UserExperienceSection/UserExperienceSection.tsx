@@ -60,19 +60,19 @@ export const UserExperienceSection = (): JSX.Element => {
           </h2>
         </header>
 
-        <div className="flex flex-col gap-6 w-full">
+        <div className="flex flex-col w-full gap-6">
           <div className="grid grid-cols-2 gap-6">
             <Card className="relative bg-[#1d1c20] rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)] border-0">
               <CardContent className="relative h-[273px] p-0">
                 <img
-                  className="absolute top-[170px] left-[-450px] w-[838px] h-[322px]"
+                  className="absolute top-[149px] left-[-257px] w-[850px] h-[362px]"
                   alt="Rectangle"
-                  src="/rectangle-8.svg"
+                  src="/rectangle-5.svg"
                 />
                 <img
-                  className="absolute top-[170px] left-[210px] w-[838px] h-[322px]"
+                  className="absolute top-[149px] left-[193px] w-[850px] h-[362px]"
                   alt="Rectangle"
-                  src="/rectangle-14.svg"
+                  src="/rectangle.svg"
                 />
 
                 <div className="absolute top-[39px] left-6 w-[291px] h-[198px]">
@@ -174,12 +174,12 @@ export const UserExperienceSection = (): JSX.Element => {
             <Card className="relative bg-[#1d1c20] rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)] border-0">
               <CardContent className="relative h-[273px] p-0">
                 <img
-                  className="absolute top-[179px] left-[-357px] w-[850px] h-[362px]"
+                  className="absolute top-[149px] left-[-257px] w-[850px] h-[362px]"
                   alt="Rectangle"
                   src="/rectangle-5.svg"
                 />
                 <img
-                  className="absolute top-[169px] left-[193px] w-[850px] h-[362px]"
+                  className="absolute top-[149px] left-[193px] w-[850px] h-[362px]"
                   alt="Rectangle"
                   src="/rectangle.svg"
                 />
@@ -234,15 +234,15 @@ export const UserExperienceSection = (): JSX.Element => {
           <Card className="relative bg-[#1d1c20] rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)] border-0">
             <CardContent className="relative h-[273px] p-0">
               <img
-                className="absolute top-[179px] left-[-357px] w-[850px] h-[362px]"
-                alt="Rectangle"
-                src="/rectangle-1.svg"
-              />
-              <img
-                className="absolute top-[182px] left-[358px] w-[1071px] h-[380px]"
-                alt="Rectangle"
-                src="/rectangle-6.svg"
-              />
+                  className="absolute top-[169px] left-[-157px] w-[850px] h-[362px]"
+                  alt="Rectangle"
+                  src="/rectangle-5.svg"
+                />
+                <img
+                  className="absolute top-[169px] -right-[100px] w-[850px] h-[362px]"
+                  alt="Rectangle"
+                  src="/rectangle.svg"
+                />
 
               <div className="inline-flex flex-col items-start gap-9 absolute top-[calc(50.00%_-_51px)] left-[83px]">
                 <div className="inline-flex flex-col items-start gap-[9.39px]">
