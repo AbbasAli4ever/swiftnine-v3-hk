@@ -15,6 +15,7 @@ import { SpecialistServicesSection } from "./sections/SpecialistServicesSection"
 import { TestimonialsSection } from "./sections/TestimonialsSection";
 import { UserExperienceSection } from "./sections/UserExperienceSection";
 import AlertBar from "../../components/AlertBar";
+import { Modal } from "../../components/ui/Modal";
 
 const timerSegments = [
   { value: "04d", className: "w-[32.7px]" },
@@ -120,6 +121,16 @@ export const Desktop = (): JSX.Element => {
         <FrequentlyAskedQuestionsSection />
         <MainContentSection />
         <SiteFooterSection />
+          <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
+                  <iframe
+                    src="https://calendly.com/numair-swiftnine/30min"
+                    width="100%"
+                    height="850"
+                    frameBorder="0"
+                    allowFullScreen
+                    className="rounded-b-xl"
+                  ></iframe>
+                </Modal>
       </div>
     </div>
   );

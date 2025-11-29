@@ -19,7 +19,7 @@ const leftColumnFaqs = [
     id: "item-2",
     question:
       "How much does the Hong Kong PSP setup cost and what payment methods do you accept?",
-    answer:"The complete Hong Kong PSP setup is $4,200 USD, payable via cryptocurrency, wire transfer, or existing payment processors. This one-time investment includes all company formation, banking, PSP activation, and compliance setup. No hidden fees or ongoing costs."
+    answer:"The complete Hong Kong PSP setup is $4,000 USD, payable via cryptocurrency, wire transfer, or existing payment processors. This one-time investment includes all company formation, banking, PSP activation, and compliance setup. No hidden fees or ongoing costs."
  },
   {
     id: "item-3",
@@ -40,7 +40,7 @@ const leftColumnFaqs = [
   {
     id: "item-6",
     question: "How do I get started with the Hong Kong\nPSP setup?",
-    answer:"Contact Max directly via Telegram @max_fbsolutionprovider. We'll conduct a business assessment, explain the complete process, provide timeline expectations, and can begin Hong Kong company formation within 24-48 hours of payment confirmation."
+    answer:"You can contact us directly on whatsapp +44 7848 102776. We'll conduct a business assessment, explain the complete process, provide timeline expectations, and can begin Hong Kong company formation within 24-48 hours of payment confirmation."
  },
 ];
 
@@ -49,7 +49,7 @@ const rightColumnFaqs = [
     id: "item-7",
     question:
       "Can you help if I've been banned by Stripe, PayPal, or other processors?",
-    answer:"Absolutely! Our Hong Kong PSP setup is specifically designed for businesses experiencing random bans, holds, or shutdowns from traditional processors. We've helped 50+ entrepreneurs escape payment processor restrictions and achieve stable, unlimited processing capacity."
+    answer:"Absolutely! Our Hong Kong PSP setup is specifically designed for businesses experiencing random bans, holds, or shutdowns from traditional processors. We've helped 2500+ entrepreneurs escape payment processor restrictions and achieve stable, unlimited processing capacity."
  },
   {
     id: "item-8",
@@ -69,7 +69,7 @@ const rightColumnFaqs = [
   {
     id: "item-11",
     question: "Do you offer any guarantees on the Hong Kong PSP setup?",
-    answer:"Yes, we offer a money-back guarantee. If we fail to deliver the complete Hong Kong PSP setup as promised due to issues on our end, we provide a full refund. Our 5+ years of experience and 50+ successful setups demonstrate our proven track record."
+    answer:"Yes, we offer a money-back guarantee. If we fail to deliver the complete Hong Kong PSP setup as promised due to issues on our end, we provide a full refund. Our 5+ years of experience and 2500+ successful setups demonstrate our proven track record."
  },
   {
     id: "item-12",

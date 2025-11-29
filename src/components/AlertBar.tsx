@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 
 const AlertBar = () => {
   const calculateTimeLeft = () => {
-    const targetDate = new Date("2025-11-28T23:50:00").getTime();
+    const targetDate = new Date("2025-12-15T23:59:59").getTime(); // Updated target date
     const now = Date.now();
     const diff = targetDate - now;
 

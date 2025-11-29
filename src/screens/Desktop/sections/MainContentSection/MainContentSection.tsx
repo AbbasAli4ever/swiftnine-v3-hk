@@ -62,7 +62,7 @@ const cards = [
   {
     title: "Investment Analysis",
     description:
-      "At a one-time cost of $4,200, a Hong Kong PSP setup delivers strong long-term value, especially when compared to the financial losses caused by the restrictions of traditional payment processors",
+      "At a one-time cost of $4,000, a Hong Kong PSP setup delivers strong long-term value, especially when compared to the financial losses caused by the restrictions of traditional payment processors",
     listTitle: "Cost Comparison:",
     items: [
       "Frozen Stripe funds: Losses ranging from $10K to $100K+",

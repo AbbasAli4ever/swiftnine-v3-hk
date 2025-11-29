@@ -38,7 +38,9 @@ const stats = [
 
 const benefits = [
   "Full support until PSP is active",
+
   "HK Company + Bank formation",
+   "Fully active payment processing ",
   "Personal guidance & insider strategies",
 ];
 
@@ -100,7 +102,7 @@ export const SpecialistServicesSection = (): JSX.Element => {
             />
           </div>
 
-          <div className="grid grid-cols-2 gap-3 sm:gap-4 w-full mt-8 sm:mt-12 md:mt-[57px]">
+          <div className="grid grid-cols-2 gap-3 sm:gap-4 w-full mt-5 sm:mt-10 md:mt-[45px]">
             {stats.map((stat, index) => (
               <div
                 key={index}
@@ -134,7 +136,7 @@ export const SpecialistServicesSection = (): JSX.Element => {
                 <div className="w-full h-10 sm:h-12 bg-[linear-gradient(138deg,rgba(151,103,228,1)_0%,rgba(109,5,254,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Arial-Bold',Helvetica] font-normal text-transparent text-3xl sm:text-4xl md:text-5xl text-center tracking-[0] leading-[40px] sm:leading-[48px]">
                   <span className="font-medium text-black">€</span>
                   <span className="[font-family:'Arial-Regular',Helvetica] text-black">
-                    3000
+                    4000
                   </span>
                 </div>
               </div>
@@ -181,7 +183,7 @@ export const SpecialistServicesSection = (): JSX.Element => {
                   <span className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffa1a2] text-[10px] sm:text-xs tracking-[0] leading-3 sm:leading-4">
                     Please ensure you have{" "}
                     <span className="[font-family:'Arial-Bold',Helvetica] font-bold">
-                      €3
+                      €4
                     </span>
                     000 ready before reaching out
                   </span>
@@ -189,7 +191,14 @@ export const SpecialistServicesSection = (): JSX.Element => {
               </Alert>
 </div>
               <div className="relative px-4 sm:px-5 md:px-[25px] mt-4 sm:mt-5 md:mt-[21px]">
-                <Button className="w-full h-11 sm:h-12 md:h-[50px] rounded-full sm:rounded-[96.88px] shadow-[0px_0.97px_1.94px_#0d0d120f] bg-[linear-gradient(0deg,rgba(109,5,254,1)_0%,rgba(109,5,254,1)_100%)] hover:bg-[linear-gradient(0deg,rgba(109,5,254,0.9)_0%,rgba(109,5,254,0.9)_100%)] border-0 relative overflow-hidden">
+                <Button 
+                onClick={() =>
+                window.open(
+                  "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                  "_blank"
+                )
+              }
+                className="w-full h-11 sm:h-12 md:h-[50px] rounded-full sm:rounded-[96.88px] shadow-[0px_0.97px_1.94px_#0d0d120f] bg-[linear-gradient(0deg,rgba(109,5,254,1)_0%,rgba(109,5,254,1)_100%)] hover:bg-[linear-gradient(0deg,rgba(109,5,254,0.9)_0%,rgba(109,5,254,0.9)_100%)] border-0 relative overflow-hidden">
                   <div className="hidden sm:block absolute top-[37px] left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
                   <span className="[font-family:'Figtree',Helvetica] font-semibold text-[#ffffff] text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 relative px-2">
                     Start Your Hong Kong PSP Setup

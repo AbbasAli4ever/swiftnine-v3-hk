@@ -35,7 +35,14 @@ export const LayoutWrapperSection = (): JSX.Element => {
         </h2>
         <div className="flex flex-col items-center w-full gap-4 md:gap-4">
           <div className="flex items-center justify-center w-full">
-            <Button className="inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3 bg-[#6d05fe] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe] relative w-full sm:w-auto max-w-full">
+            <Button
+             onClick={() =>
+                window.open(
+                  "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                  "_blank"
+                )
+              }
+             className="inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3 bg-[#6d05fe] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe] relative w-full sm:w-auto max-w-full">
               <div className="absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px] hidden sm:block" />
               <span className="relative [font-family:'Figtree',Helvetica] font-medium text-[#ffffff] text-[12px] lg:text-[17px] tracking-[-0.36px] leading-tight sm:leading-7 text-center sm:whitespace-nowrap">
                 Escape Stripe/PayPal/Shopify Bans – Unlock a Stable PSP Setup

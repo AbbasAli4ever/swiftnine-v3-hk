@@ -231,7 +231,7 @@ export const UserExperienceSection = (): JSX.Element => {
                     </h3>
                     <p className="[font-family:'Inter',Helvetica] font-normal text-white text-sm sm:text-sm md:text-base tracking-[0] leading-[18px] sm:leading-[19px] md:leading-[21px]">
                       Even for legit transactions, Stripe can
-                      <br className="hidden md:block" />
+                     
                       hold your funds 120–180+ days without
                       <br className="hidden md:block" />
                       clear updates

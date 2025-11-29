@@ -240,7 +240,7 @@ export const FrameContainerSection = (): JSX.Element => {
               >
                 {step.position === "bottom" && (
                   <>
-                    <div className="flex flex-col items-center gap-2.5">
+                    <div className="flex flex-col items-start gap-2.5">
                       <div className="relative w-20 h-[35.26px]">
                         <img
                           className="absolute top-0 left-0 w-[78px] h-[35px]"
@@ -311,7 +311,14 @@ export const FrameContainerSection = (): JSX.Element => {
 
       <div className="flex flex-col items-center gap-3 sm:gap-4 w-full max-w-[1343px] px-4 sm:px-6 md:px-8">
         <div className="flex items-center justify-center w-full gap-3">
-          <Button className="relative inline-flex items-center justify-center gap-2 px-6 sm:px-8 md:px-12 lg:px-[54px] py-2.5 sm:py-3 bg-[#6d05fe] rounded-lg sm:rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe]/90 w-full sm:w-auto max-w-full">
+          <Button
+           onClick={() =>
+                window.open(
+                  "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                  "_blank"
+                )
+              }
+           className="relative inline-flex items-center justify-center gap-2 px-6 sm:px-8 md:px-12 lg:px-[54px] py-2.5 sm:py-3 bg-[#6d05fe] rounded-lg sm:rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe]/90 w-full sm:w-auto max-w-full">
             <div className="hidden sm:block absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px]" />
             <span className="relative [font-family:'Figtree',Helvetica] font-semibold text-white text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 text-center">
               Start Your Hong Kong PSP Setup

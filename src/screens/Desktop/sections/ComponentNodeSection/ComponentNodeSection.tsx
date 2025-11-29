@@ -57,10 +57,10 @@ const employeeData = [
     title: "Company Registration Specialist",
     image: "/CompanyRegistrationSpecialist.png",
   },
-  {
-   title: "Company Registration Specialist",
-    image: "/CompanyRegistrationSpecialist2.png",
-  },
+  // {
+  //  title: "Company Registration Specialist",
+  //   image: "/CompanyRegistrationSpecialist2.png",
+  // },
   {
     title: "Customer Success Assistant",
     image: "/CustomerSuccessAssistant15.png",
@@ -104,7 +104,7 @@ export const ComponentNodeSection = (): JSX.Element => {
       </div>
 
       <h2 className="text-[40px] font-medium bg-[linear-gradient(138deg,rgba(151,103,228,1)_0%,rgba(109,5,254,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent]">
-        Our Onboard Team
+        Our Onboarding Team
       </h2>
 
       {/* Swiper Slider */}

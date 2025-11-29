@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import gsap from "gsap";
+import { Modal } from "../../../../components/ui/Modal";
 const featureBadges = [
   {
     text: "Insider‑backed Hong Kong setup",
@@ -16,7 +17,7 @@ const featureBadges = [
 
 
 export const HeroBannerSection = (): JSX.Element => {
-
+  const [showCalendly, setShowCalendly] = useState(false);
    const illustrationRef = useRef<HTMLImageElement>(null);
   const mobileIllustrationRef = useRef<HTMLImageElement>(null);
 
@@ -124,7 +125,7 @@ export const HeroBannerSection = (): JSX.Element => {
                 Escape bans, frozen funds & random reviews from Stripe & other weak processors.
               </p>
               <p className="text-[rgba(109,5,254,1)] text-sm sm:text-base md:text-lg lg:text-xl xl:text-[22px] font-light leading-relaxed mt-2">
-                Thanks to our insiders, access a Hong Kong PSP recognized for unmatched stability
+                Thanks to our insiders, access Hong Kong PSP recognized for unmatched stability
               </p>
             </div>
 
@@ -159,14 +160,24 @@ export const HeroBannerSection = (): JSX.Element => {
 
         <div className="flex flex-col items-start w-full gap-4 sm:gap-5">
           <div className="flex flex-col sm:flex-row items-center justify-center w-full gap-3">
-            <Button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-3 sm:px-3.5 py-2.5 sm:py-2 bg-[#6d05fe] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe] relative">
+            <Button
+            
+              onClick={() =>
+                window.open(
+                  "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                  "_blank"
+                )
+              }
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-3 sm:px-3.5 py-2.5 sm:py-2 bg-[#6d05fe] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe] relative">
               <div className="absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px]" />
               <span className="relative [font-family:'Figtree',Helvetica] font-semibold text-[#ffffff] text-sm sm:text-base tracking-[-0.32px] leading-6 sm:leading-7">
                 TALK TO A SPECIALIST NOW!
               </span>
             </Button>
 
-            <Button className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-3 sm:px-3.5 py-2.5 sm:py-2 bg-[#212121] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#212121] relative">
+            <Button 
+              onClick={() => setShowCalendly(true)}
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-3 sm:px-3.5 py-2.5 sm:py-2 bg-[#212121] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#212121] relative">
               <div className="absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px]" />
               <span className="relative [font-family:'Figtree',Helvetica] font-semibold text-[#ffffff] text-sm sm:text-base tracking-[-0.32px] leading-6 sm:leading-7">
                 BOOK A FREE CONSULTATION!
@@ -183,6 +194,16 @@ export const HeroBannerSection = (): JSX.Element => {
           </div>
         </div>
       </div>
+         <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
+                  <iframe
+                    src="https://calendly.com/numair-swiftnine/30min"
+                    width="100%"
+                    height="850"
+                    frameBorder="0"
+                    allowFullScreen
+                    className="rounded-b-xl"
+                  ></iframe>
+                </Modal>
     </section>
   );
 };
