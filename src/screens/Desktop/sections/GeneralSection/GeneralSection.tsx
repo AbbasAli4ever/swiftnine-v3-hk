@@ -13,9 +13,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import TestimonialCard from "../../../../components/ui/TestimonialCard";
 
-
-export const  GeneralSection = (): JSX.Element => {
-
+export const GeneralSection = (): JSX.Element => {
   const row1Ref = useRef<HTMLDivElement>(null);
   const wrapperRef = useRef<HTMLDivElement>(null);
   const swiperSectionRef = useRef<HTMLDivElement>(null);
@@ -128,7 +126,6 @@ export const  GeneralSection = (): JSX.Element => {
 
   return (
     <section className="flex flex-col w-full items-center gap-[50px] py-10 px-4 sm:px-0 relative mt-5 lg:mt-20">
-
       {/* ====================== HEADING ====================== */}
       <div className="relative w-full max-w-[1440px] text-center">
         <Badge className="bg-[#100e15] mb-4 mx-auto flex justify-center w-fit rounded-[32px] border border-solid border-[#4c2f8c] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] px-[15px] py-[5px]">
@@ -149,8 +146,10 @@ export const  GeneralSection = (): JSX.Element => {
       </div>
 
       {/* ====================== VIDEO SWIPER ====================== */}
-      <div ref={swiperSectionRef} className="relative w-full max-w-[1216px] px-0 lg:px-2">
-
+      <div
+        ref={swiperSectionRef}
+        className="relative w-full max-w-[1216px] px-0 lg:px-2"
+      >
         {/* Swipe Hint GIF - Mobile Only */}
         {showSwipeHint && (
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-[70] sm:hidden pointer-events-none">
@@ -182,7 +181,6 @@ export const  GeneralSection = (): JSX.Element => {
             <SwiperSlide key={index}>
               <Card className="relative w-full h-[480px] bg-[#171717] rounded-[20px] border-[15px] border-[#171717] overflow-hidden">
                 <CardContent className="relative w-full h-full p-0 rounded-[20px]">
-
                   {/* VIDEO */}
                   <video
                     ref={(el) => (videoRefs.current[index] = el)}
@@ -207,7 +205,6 @@ export const  GeneralSection = (): JSX.Element => {
                       className="w-5 h-5"
                     />
                   </button>
-
                 </CardContent>
               </Card>
             </SwiperSlide>
@@ -215,14 +212,21 @@ export const  GeneralSection = (): JSX.Element => {
         </Swiper>
 
         {/* Navigation Buttons */}
-        <button className="prevBtn hidden sm:flex absolute left-[-50px] top-1/2 -translate-y-1/2 z-[60] bg-white/15 hover:bg-white/25 backdrop-blur-md text-white w-12 h-12 rounded-full items-center justify-center">
-          <ChevronLeft size={44} />
+        <button className="prevBtn hidden sm:flex absolute left-[-50px] top-1/2 -translate-y-1/2 z-[60] bg-white/15 hover:bg-white/25 backdrop-blur-md text-white  rounded-full items-center justify-center">
+          <img
+            src="/left-arrow.png" // ← replace with your image path
+            alt="Previous"
+            className="w-15 h-15 object-contain"
+          />
         </button>
 
-        <button className="nextBtn hidden sm:flex absolute right-[-50px] top-1/2 -translate-y-1/2 z-[60] bg-white/15 hover:bg-white/25 backdrop-blur-md text-white w-12 h-12 rounded-full items-center justify-center">
-          <ChevronRight size={44} />
+        <button className="nextBtn hidden sm:flex absolute right-[-50px] top-1/2 -translate-y-1/2 z-[60] bg-white/15 hover:bg-white/25 backdrop-blur-md text-white rounded-full items-center justify-center">
+          <img
+            src="/right-arrow.png" // ← replace with your image path
+            alt="Next"
+            className="w-15 h-15 object-contain"
+          />
         </button>
-
       </div>
 
       {/* ====================== BOTTOM SCROLLER ====================== */}
@@ -246,9 +250,6 @@ export const  GeneralSection = (): JSX.Element => {
         {/* Gradient Masks */}
         <div className="absolute inset-0 pointer-events-none bg-gradient-to-r from-black via-transparent to-black" />
       </div>
-
     </section>
   );
 };
-
-

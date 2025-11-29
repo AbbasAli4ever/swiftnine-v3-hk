@@ -1,231 +1,260 @@
-import { CheckIcon } from "lucide-react";
 import React from "react";
+import { Alert, AlertDescription } from "../../../../components/ui/alert";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
 
 const pricingPlans = [
   {
-    name: "Starter Shield",
-    description: "Perfect for testing new markets",
-    subtitle: "HK Company + Airwallex Only",
+    title: "Starter Shield",
+    subtitle: "Perfect for testing new markets",
+    badge: "HK Company + Airwallex Only",
     features: [
       "Full company registration",
       "Airwallex business account",
-      "Basic payment processing",
+      "Basic payment processing", 
     ],
+    investment: {
+      own: "€1,800",
+      nominee: "€2,200",
+    },
     buttonText: "Get Started in 7 Days",
     buttonVariant: "secondary" as const,
-    height: "h-[780px]",
-    border: false,
+    highlighted: false,
   },
   {
-    name: "Fortress Package",
-    description: "Complete protection for serious sellers",
-    subtitle: "Everything You Need to Scale",
+    title: "Fortress Package",
+    subtitle: "Complete protection for serious sellers",
+    badge: "Everything You Need to Scale",
     features: [
       "HK Company Registration",
-      {
-        text: "PayPal with VIP Support\n(6% dispute tolerance)",
-        multiline: true,
-      },
+      "PayPal with VIP Support\n(6% dispute tolerance)",
       "Airwallex Account + Payments",
-      { text: "Payoneer VIP Account and\n5+ more banks", multiline: true },
+      "Payoneer VIP Account and\n5+ more banks",
       "Access to 9+ PayPal Reps",
-      "24/7 Nominee WhatsApp Access",
       "Unlimited PayPal Reactivations",
     ],
+    investment: {
+      own: "€3,000",
+      nominee: "€3,500",
+    },
     buttonText: "87% of Clients Choose This",
-    buttonVariant: "primary" as const,
-    height: "h-[862px]",
-    border: true,
-    popular: true,
+    buttonVariant: "default" as const,
+    highlighted: true,
   },
   {
-    name: "Titanium Protection",
-    description: "Maximum security for high-volume sellers",
-    subtitle: "The Ultimate Safety Net",
+    title: "Titanium Protection",
+    subtitle: "Maximum security for high-volume sellers",
+    badge: "The Ultimate Safety Net",
     features: [
       "Everything in Fortress Package PLUS",
-      {
-        text: "OceanPayments Integration\n(2.5% dispute tolerance)",
-        multiline: true,
-      },
+      "OceanPayments Integration\n(2.5% dispute tolerance)",
       "FREE Legal Letter for Money Holds",
       "Priority Support Queue",
       "Dedicated Account Manager",
     ],
-    buttonText: "For Sellers Doing €100K+/Month",
+    investment: {
+      own: "€4,000",
+      nominee: "€4,500",
+    },
+    buttonText: "For Sellers Doing €50K+/Month",
     buttonVariant: "secondary" as const,
-    height: "h-[753px]",
-    border: false,
+    highlighted: false,
   },
-]; 
+];
 
 export const PricingPlansSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col items-center w-full gap-16 px-4 py-0">
-      <header className="flex flex-col items-center justify-center gap-[19.38px]">
-        <h2 className="w-full max-w-[788px]  bg-gradient-to-r from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text [font-family:'Inter',Helvetica] font-normal text-transparent text-[56px] text-center tracking-[0.56px] leading-[67.2px]">
-          <span className=" tracking-[0.31px]">Choose Your </span>
-          <span className="[font-family:'Jomolhari',Helvetica] tracking-[0.31px]">
-            Armor Level
-          </span>
+    <section className="flex flex-col items-center gap-8 sm:gap-12 md:gap-16 lg:gap-[63px] py-8 sm:py-12 md:py-16 lg:py-20 w-full px-4 sm:px-6 md:px-8">
+      <header className="flex flex-col justify-center gap-4 sm:gap-5 md:gap-[19.38px] items-center w-full">
+        <h2 className="text-[32px] sm:text-[40px] md:text-[48px] lg:text-[56px] leading-[1.2] font-normal text-center tracking-tight font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] px-2">
+          Choose Your Armor Level
         </h2>
 
-        <p className="w-full max-w-[658.75px] [font-family:'Figtree',Helvetica] font-normal text-[#6f6f6f] text-xl text-center tracking-[0] leading-7">
+        <p className="max-w-[658px] px-2 text-[#6f6f6f] text-sm sm:text-base md:text-lg text-center leading-relaxed">
           Choose a plan that suits your needs and budget. Each plan is designed
-          to offer maximum value and flexibility
+          to offer maximum value and flexibility.
         </p>
 
-        <Badge className="px-3 py-1.5 bg-[#d0323230] border-[#d03232] inline-flex items-center gap-1.5 rounded-[48px] border border-solid hover:bg-[#d0323230]">
-          <img className="w-6 h-6" alt="Frame" src="/frame-2.svg" />
-          <span className="[font-family:'Open_Sans',Helvetica] font-semibold text-[#d03232] text-base text-center tracking-[0] leading-[17.6px] whitespace-nowrap">
-            Prices Increase December 1st • Lock in current pricing before
-            December 1st
-          </span>
-        </Badge>
+        <Alert className="flex items-center gap-2 px-3 sm:px-4 py-2  w-auto bg-[#d0323230] rounded-[48px] border border-solid border-[#d03232]">
+          <img
+            className="w-5 h-5 sm:w-6 sm:h-6 flex-shrink-0"
+            alt="Frame"
+            src="/frame-13.svg"
+          />
+          <AlertDescription className="font-['Open_Sans'] text-[#d03232] text-xs sm:text-sm md:text-base text-center leading-tight sm:leading-normal">
+            Prices Increase November 28 • Lock in current pricing before November 28
+          </AlertDescription>
+        </Alert>
       </header>
 
-      <div className="relative flex items-start justify-center gap-[38.75px] w-full">
-        <div className="absolute top-[274px] left-1/2 -translate-x-1/2 w-[1372px] h-[455px] bg-[#6d05fe33] rounded-[686px/227.5px] blur-[118px] pointer-events-none" />
-
+      <div className="relative flex flex-col lg:flex-row items-stretch justify-center gap-6 sm:gap-8 md:gap-[24px] lg:gap-[38.75px] w-full max-w-[1280px]">
         {pricingPlans.map((plan, index) => (
-          <Card
-            key={plan.name}
-            className={`flex w-[388px] ${plan.height} px-[23.25px] py-11 bg-[#1d1c20] ${
-              plan.border
-                ? "border border-solid border-[#6c04fd99]"
-                : "border-0"
-            } flex-col items-start gap-[23.25px] rounded-[29.06px] overflow-hidden relative`}
+          <div
+            className="w-full lg:w-[388px] flex justify-center"
+            key={index}
           >
-            <CardContent className="flex flex-col items-start gap-[39px] w-full p-0">
-              <div className="flex flex-col items-start gap-[82px] w-full">
-                <div className="flex flex-col gap-[23px] w-full items-start">
-                  <div className="inline-flex flex-col items-start gap-3">
-                    <div className="inline-flex flex-col items-start gap-1">
-                      <h3 className="w-fit mt-[-1.00px] [font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[32.9px] text-center tracking-[0] leading-[39.5px] whitespace-nowrap">
-                        {plan.name}
-                      </h3>
-                      <p className="w-fit [font-family:'Figtree',Helvetica] font-normal text-[#dddddd] text-lg text-center tracking-[0] leading-[27.9px] whitespace-nowrap">
-                        {plan.description}
+            <Card
+              className={`flex flex-col w-full ${
+                plan.highlighted
+                  ? "h-auto lg:h-[862px] border border-solid border-[#6c04fd99]"
+                  : "h-auto lg:h-[780px] border-none"
+              } gap-4 sm:gap-5 md:gap-[23.25px] px-4 sm:px-5 md:px-[23.25px] py-6 sm:py-7 md:py-8 bg-[#1d1c20] rounded-2xl sm:rounded-3xl md:rounded-[29.06px] overflow-visible relative`}
+            >
+              {/* Show Badge only if this is the Fortress Package */}
+              {plan.highlighted && (
+                <Badge className="absolute top-[-16px] sm:top-[-20px] left-1/2 transform -translate-x-1/2 inline-flex items-center justify-center gap-2.5 px-3 sm:px-4 py-1 sm:py-1.5 h-auto rounded-[130px] shadow-[0px_4px_24px_#00000040] bg-[linear-gradient(70deg,rgba(255,255,255,1)_0%,rgba(109,5,254,1)_100%)] border-0 z-100">
+                  <span className="[font-family:'Figtree',Helvetica] font-medium text-[#ffffff] text-sm sm:text-base text-center tracking-[0] leading-[20px] sm:leading-[24.8px] whitespace-nowrap">
+                    MOST POPULAR
+                  </span>
+                </Badge>
+              )}
+              <CardContent className="flex flex-col justify-between w-full h-full p-0">
+                {/* Top Content */}
+                <div className="flex flex-col gap-12 sm:gap-16 md:gap-[82px] w-full flex-grow">
+                  <div className="flex flex-col gap-4 sm:gap-5 md:gap-[23px] w-full">
+                    <div className="flex flex-col gap-2 sm:gap-3">
+                      <div className="flex flex-col gap-1">
+                        <h3 className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[24px] sm:text-[28px] md:text-[32.9px] text-center tracking-[0] leading-[30px] sm:leading-[35px] md:leading-[39.5px]">
+                          {plan.title}
+                        </h3>
+                        <p className="[font-family:'Figtree',Helvetica] font-normal text-[#dddddd] text-sm sm:text-base md:text-lg text-center tracking-[0] leading-[20px] sm:leading-[24px] md:leading-[27.9px]">
+                          {plan.subtitle}
+                        </p>
+                      </div>
+                      <p className="[font-family:'Figtree',Helvetica] font-normal text-[#6c04fd] text-base sm:text-lg md:text-[19.4px] text-center tracking-[0] leading-[24px] sm:leading-[28px] md:leading-[30.0px]">
+                        {plan.badge}
                       </p>
                     </div>
-                    <p className="w-fit [font-family:'Figtree',Helvetica] font-normal text-[#6c04fd] text-[19.4px] text-center tracking-[0] leading-[30.0px] whitespace-nowrap">
-                      {plan.subtitle}
-                    </p>
-                  </div>
 
-                  <div className="flex flex-col gap-[23px] w-full items-start">
-                    <div className="flex items-center gap-[23.25px] w-full">
-                      <span className="w-fit mt-[-0.97px] [font-family:'Figtree',Helvetica] font-normal text-[#cfcfcf] text-[17.4px] text-center tracking-[0] leading-[24.4px] whitespace-nowrap">
-                        What&apos;s Included
-                      </span>
-                      <img
-                        className="w-[191.78px] h-px"
-                        alt="Line"
-                        src="/line-17.svg"
-                      />
-                    </div>
+                    <div className="flex flex-col gap-4 sm:gap-5 md:gap-[23px] w-full">
+                      <div className="flex gap-2 sm:gap-[10.25px] w-full items-center">
+                        <span className="[font-family:'Figtree',Helvetica] font-normal text-[#cfcfcf] text-sm sm:text-base md:text-[17.4px] tracking-[0] leading-[20px] sm:leading-[24.4px] whitespace-nowrap">
+                          What&apos;s Included
+                        </span>
+                        <img
+                          className="flex-1 h-px max-w-[191.78px]"
+                          alt="Line"
+                          src="/line-17.svg"
+                        />
+                      </div>
 
-                    <ul className="flex flex-col items-start gap-[15.5px] w-full">
-                      {plan.features.map((feature, featureIndex) => {
-                        const isMultiline =
-                          typeof feature === "object" && feature.multiline;
-                        const featureText =
-                          typeof feature === "string" ? feature : feature.text;
-
-                        return (
+                      <ul className="flex flex-col gap-3 sm:gap-4 md:gap-[15.5px] w-full">
+                        {plan.features.map((feature, featureIndex) => (
                           <li
                             key={featureIndex}
-                            className="inline-flex items-start gap-[11.62px]"
+                            className="inline-flex items-start gap-2 sm:gap-3 md:gap-[11.62px]"
                           >
-                            <CheckIcon className="w-[23.25px] h-[23.25px] text-white flex-shrink-0" />
+                            <div className="w-5 h-5 sm:w-[23.25px] sm:h-[23.25px] bg-[url(/check.svg)] bg-[100%_100%] flex-shrink-0 mt-0.5" />
                             <span
-                              className={`w-fit mt-[-0.97px] [font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-[17.4px] ${
-                                isMultiline
-                                  ? "tracking-[0] leading-[24.4px]"
-                                  : "text-center tracking-[0] leading-[24.4px] whitespace-nowrap"
+                              className={`[font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-sm sm:text-base md:text-[17.4px] tracking-[0] leading-[20px] sm:leading-[22px] md:leading-[24.4px] ${
+                                feature.includes("\n")
+                                  ? ""
+                                  : ""
                               }`}
                             >
-                              {featureText.split("\n").map((line, i) => (
-                                <React.Fragment key={i}>
+                              {feature.split("\n").map((line, lineIndex) => (
+                                <React.Fragment key={lineIndex}>
                                   {line}
-                                  {i < featureText.split("\n").length - 1 && (
-                                    <br />
-                                  )}
+                                  {lineIndex <
+                                    feature.split("\n").length - 1 && <br />}
                                 </React.Fragment>
                               ))}
                             </span>
                           </li>
-                        );
-                      })}
-                    </ul>
+                        ))}
+                      </ul>
+                    </div>
                   </div>
                 </div>
-              </div>
 
-              <div className="flex flex-col items-start gap-4 p-4 w-full bg-[#ffffff12] rounded-2xl overflow-hidden relative">
-                <div className="flex items-center gap-[23.25px] w-full">
-                  <span className="w-fit mt-[-0.97px] [font-family:'Figtree',Helvetica] font-normal text-[#cfcfcf] text-[17.4px] text-center tracking-[0] leading-[24.4px] whitespace-nowrap">
-                    Your Investment:
-                  </span>
+                {/* Bottom - Investment & Button */}
+                <div className="flex flex-col w-full gap-3 sm:gap-4 mt-4 sm:mt-5">
+                  <div className="flex flex-col gap-3 sm:gap-4 p-3 sm:p-4 w-full bg-[#ffffff12] rounded-xl sm:rounded-2xl overflow-hidden relative">
+                  <div className="flex gap-3 sm:gap-[23.25px] w-full">
+                    <span className="[font-family:'Figtree',Helvetica] font-normal text-white text-sm sm:text-base md:text-[17.4px]">
+                      Your Investment:
+                    </span>
+                  </div>
+
+                  <div className="flex flex-col justify-start gap-1 sm:gap-[6px]">
+                    <span className="text-white text-lg sm:text-xl md:text-[24px] font-medium">
+                      Own Name: <span className="text-[#b583fe]">{plan.investment?.own}</span>
+                    </span>
+                    <span className="text-white text-lg sm:text-xl md:text-[24px] font-medium">
+                      With Nominee: <span className="text-[#b583fe]">{plan.investment?.nominee}</span>
+                    </span>
+                  </div>
+
+                  {plan.highlighted && (
+                    <div className="hidden sm:block absolute top-16 left-[calc(50%-132px)] w-[264px] h-[264px] bg-[#863cff] rounded-full blur-[62px] pointer-events-none" />
+                  )}
                 </div>
-                <div className="inline-flex flex-col items-start justify-center gap-[11.62px]" />
-                {plan.popular && (
-                  <div className="absolute top-16 left-[calc(50%_-_372px)] w-[264px] h-[264px] bg-[#863cff] rounded-[132px] blur-[62px] pointer-events-none" />
-                )}
-              </div>
 
-              <Button
-                className={`flex w-[341px] h-[50.38px] items-center justify-center gap-[7.75px] px-[23.25px] py-[7.75px] rounded-[96.88px] ${
-                  plan.buttonVariant === "primary"
-                    ? "bg-[linear-gradient(0deg,rgba(109,5,254,1)_0%,rgba(109,5,254,1)_100%)] shadow-[0px_0.97px_1.94px_#0d0d120f] hover:bg-[linear-gradient(0deg,rgba(109,5,254,0.9)_0%,rgba(109,5,254,0.9)_100%)] relative overflow-hidden"
-                    : "bg-[#ffffff] shadow-shadow-xsmall hover:bg-[#f5f5f5]"
-                }`}
-              >
-                {plan.buttonVariant === "primary" && (
-                  <div className="absolute top-[37px] left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px] pointer-events-none" />
-                )}
-                <span
-                  className={`[font-family:'Inter',Helvetica] font-normal text-[15.5px] tracking-[0] leading-[24.0px] text-center whitespace-nowrap ${
-                    plan.buttonVariant === "primary"
-                      ? "text-[#ffffff]"
-                      : "text-black"
-                  }`}
-                >
-                  {plan.buttonText}
-                </span>
-              </Button>
-            </CardContent>
+                  <Button
+                    variant={plan.buttonVariant}
+                      onClick={() => {
+            // ✅ Google Analytics event (if gtag is available)
+            if (typeof window !== "undefined" && (window as any).gtag) {
+              (window as any).gtag("event", "contact_button_click", {
+                event_category: "engagement",
+                event_label: "Claim HK Company",
+              });
+            }
 
-            {plan.popular && (
-              <img
-                className="absolute top-[-502px] left-[-186px] w-[1134px] h-[993px] pointer-events-none"
-                alt="Rectangle"
-                src="/rectangle-4.svg"
-              />
-            )}
-          </Card>
+            // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
+            if (typeof window !== "undefined" && (window as any).fbq) {
+              (window as any).fbq("track", "Contact");
+            }
+
+            // ✅ Open WhatsApp link in a new tab
+            window.open(
+              "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+              "_blank"
+            );
+          }}
+                    className={`w-full h-auto px-4 sm:px-5 md:px-[23.25px] py-2 sm:py-2.5 md:py-[7.75px] rounded-full sm:rounded-[96.88px] ${
+                      plan.highlighted
+                        ? "overflow-hidden shadow-[0px_0.97px_1.94px_#0d0d120f] bg-[linear-gradient(0deg,rgba(109,5,254,1)_0%,rgba(109,5,254,1)_100%)] relative"
+                        : "bg-[#ffffff] shadow-shadow-xsmall"
+                    }`}
+                  >
+                    {plan.highlighted && (
+                      <div className="hidden sm:block absolute top-[37px] left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px] pointer-events-none" />
+                    )}
+                    <span
+                      className={`[font-family:'Inter',Helvetica] font-normal text-xs sm:text-sm md:text-[15.5px] text-center tracking-[0] leading-[18px] sm:leading-[20px] md:leading-[24.0px] ${
+                        plan.highlighted
+                          ? "text-[#ffffff] relative z-10"
+                          : "text-black"
+                      }`}
+                    >
+                      {plan.buttonText}
+                    </span>
+                  </Button>
+                </div>
+              </CardContent>
+
+              {plan.highlighted && (
+                <img
+                  className="absolute top-[-502px] left-[-186px] w-[1134px] h-[993px] pointer-events-none"
+                  alt="Rectangle"
+                  src="/rectangle-6.svg"
+                />
+              )}
+            </Card>
+          </div>
         ))}
-
-        <Badge className="inline-flex items-center justify-center gap-2.5 px-4 py-1.5 absolute top-[243px] left-1/2 -translate-x-1/2 rounded-[130px] shadow-[0px_4px_24px_#00000040] bg-[linear-gradient(70deg,rgba(255,255,255,1)_0%,rgba(109,5,254,1)_100%)] hover:bg-[linear-gradient(70deg,rgba(255,255,255,1)_0%,rgba(109,5,254,1)_100%)] border-0">
-          <span className="w-fit mt-[-1.00px] [font-family:'Figtree',Helvetica] font-medium text-[#ffffff] text-base text-center tracking-[0] leading-[24.8px] whitespace-nowrap">
-            MOST POPULAR
-          </span>
-        </Badge>
       </div>
 
-      <Card className="flex flex-col items-start gap-2 p-[25px] w-full max-w-[1400px] bg-[#9767e41a] rounded-2xl border border-solid border-[#9767e433]">
-        <CardContent className="flex flex-col items-center w-full gap-2 p-0">
-          <p className="flex items-center justify-center w-full mt-[-1.00px] [font-family:'Inter',Helvetica] font-normal text-zinc-50 text-xl text-center tracking-[0] leading-7">
-            🎁 BONUS: Order Today, Save €200
-          </p>
-          <p className="flex items-center justify-center w-full mt-[-1.00px] [font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-[15.8px] text-center tracking-[0] leading-6">
-            Limited to next 10 signups
-          </p>
-        </CardContent>
-      </Card>
+      <Alert className="flex flex-col container gap-2 p-[25px] w-full bg-[#9767e41a] rounded-2xl border border-solid border-[#9767e433]">
+        <AlertDescription className="flex items-center leading-normal  justify-center w-full mt-[-1.00px] [font-family:'Inter',Helvetica] font-normal text-zinc-50 text-3xl sm:text-4xl text-center tracking-[0] ">
+          🎁 BONUS: Order Today, Save €200
+        </AlertDescription>
+        <AlertDescription className="flex items-center justify-center w-full mt-[-1.00px] [font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-lg sm:text-xl text-center tracking-[0] leading-6">
+          Limited to next 10 signups
+        </AlertDescription>
+      </Alert>
     </section>
   );
 };

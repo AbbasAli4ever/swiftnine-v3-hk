@@ -1,88 +1,168 @@
-import React from "react";
+import { useState } from "react";
 import { Card, CardContent } from "../../../../components/ui/card";
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Autoplay, Navigation } from "swiper/modules";
+
+// Swiper modules (default exports now)
+
+// Swiper styles
+
 
 const employeeData = [
   {
     name: "Employee Name",
     title: "Airwallex Support Coordinator",
-    image:
-      "/freepik--add-blazer-till-shoulder-a-professional-attire-fro--609-3.png",
+    image: "/AirwallexSupportCoordinator.png",
   },
   {
     name: "Employee Name",
     title: "Airwallex Support Coordinator",
-    image:
-      "/freepik--add-blazer-till-shoulder-a-professional-attire-fro--609-1.png",
+    image: "/AirwallexSupportCoordinator1.png",
   },
   {
     name: "Employee Name",
     title: "Airwallex Support Coordinator",
-    image:
-      "/freepik--add-blazer-till-shoulder-a-professional-attire-fro--609-2.png",
+    image: "/AirwallexSupportCoordinator3.png",
   },
   {
     name: "Employee Name",
     title: "Airwallex Support Coordinator",
-    image:
-      "/freepik--add-blazer-till-shoulder-a-professional-attire-fro--609-3.png",
+    image: "/AirwallexSupportCoordinator5.png",
+  },
+  {
+    title: "Airwallex Support Coordinator",
+    image: "/AirwallexSupportCoordinator10.png",
+  },
+  {
+    title: "Airwallex Support Coordinator",
+    image: "/AirwallexSupportCoordinator11.png",
+  },
+  {
+    title: "Airwallex Support Coordinator",
+    image: "/AirwallexSupportCoordinator14.png",
+  },
+  {
+    title: "Banking Support Coordinator",
+    image: "/BankingSupportCoordinator.png",
+  },
+  {
+    title: "Banking Support Coordinator",
+    image: "/BankingSupportCoordinator1.png",
+  },
+  {
+    title: "Banking Support Coordinator",
+    image: "/BankingSupportCoordinator2.png",
+  },
+  {
+    title: "Company Registration Specialist",
+    image: "/CompanyRegistrationSpecialist.png",
+  },
+  {
+   title: "Company Registration Specialist",
+    image: "/CompanyRegistrationSpecialist2.png",
+  },
+  {
+    title: "Customer Success Assistant",
+    image: "/CustomerSuccessAssistant15.png",
+  },
+    {
+    title: "PayPal Support Coordinator",
+    image: "/PayPalSupportCoordinator.png",
+  },
+     {
+    title: "PayPal Support Coordinator",
+    image: "/PayPalSupportCoordinator8.png",
+  },
+     {
+    title: "PayPal Support Coordinator",
+    image: "/PayPalSupportCoordinator15.png",
   },
 ];
 
 export const ComponentNodeSection = (): JSX.Element => {
+  const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+
   return (
     <section className="flex flex-col items-center gap-10 w-full py-10">
-      <div className="flex flex-col w-full max-w-[1315px] items-start gap-[19.31px]">
+      {/* Heading */}
+      <div className="flex flex-col w-full max-w-[1315px]  gap-[19.31px]">
         <div className="flex flex-col items-center w-full">
           <h1 className="[font-family:'Inter',Helvetica] font-medium text-[56px] text-center tracking-[-1.45px] leading-[64.9px]">
-            <span className=" bg-gradient-to-r from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text text-transparent  tracking-[-0.81px]">
+            <span className=" bg-gradient-to-r from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text text-transparent tracking-[-0.81px]">
               We Take You From Zero to a<br />
               Fully{" "}
             </span>
-
             <span className="[font-family:'Jomolhari',Helvetica] text-zinc-50 tracking-[-0.81px]">
               Activated Hong Kong PSP
             </span>
           </h1>
         </div>
-
-        <div className="flex flex-col items-center w-full">
-          <p className="max-w-[840px] [font-family:'Segoe_UI_Symbol-Regular',Helvetica] font-normal text-zinc-400 text-xl text-center tracking-[0] leading-6">
-            A Hong Kong PSP setup is a compliance maze... strict rules, banking
-            barriers, and hidden requirements that most entrepreneurs aren&#39;t
-            prepared for.
-          </p>
-        </div>
+        <p className="max-w-[840px] mx-auto flex flex-col items-center  [font-family:'Segoe_UI_Symbol-Regular',Helvetica] font-normal text-zinc-400 text-xl text-center tracking-[0] leading-6">
+          A Hong Kong PSP setup is a compliance maze... strict rules, banking
+          barriers, and hidden requirements that most entrepreneurs aren't prepared for.
+        </p>
       </div>
 
-      <h2 className="text-[40px] font-medium bg-[linear-gradient(138deg,rgba(151,103,228,1)_0%,rgba(109,5,254,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] ">
+      <h2 className="text-[40px] font-medium bg-[linear-gradient(138deg,rgba(151,103,228,1)_0%,rgba(109,5,254,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent]">
         Our Onboard Team
       </h2>
-      <div className="flex items-center gap-7 w-full max-w-[1440px] overflow-hidden">
-        {employeeData.map((employee, index) => (
-          <Card
-            key={index}
-            className="flex-shrink-0 w-[366px] h-[366px] bg-transparent border-0 overflow-hidden"
-          >
-            <CardContent className="relative w-full h-full p-0">
-              <div className="relative w-full h-full overflow-hidden">
-                <img
-                  className="w-full h-full object-cover"
-                  alt={employee.name}
-                  src={employee.image}
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-                <div className="absolute bottom-0 left-0 right-0 p-[29px]">
-                  <h3 className="[font-family:'Inter',Helvetica] font-bold text-white text-2xl tracking-[0] leading-[33.8px] whitespace-nowrap">
-                    {employee.name}
-                  </h3>
-                  <p className="[font-family:'Inter',Helvetica] font-normal text-white text-base tracking-[0] leading-[13.8px] whitespace-nowrap mt-2">
-                    {employee.title}
-                  </p>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-        ))}
+
+      {/* Swiper Slider */}
+      <div className="w-full max-w-[1440px] relative">
+        <Swiper
+          modules={[Navigation, Autoplay]}
+          
+          loop
+          autoplay={{ delay: 3000, disableOnInteraction: false }}
+          spaceBetween={20}
+          slidesPerView={1}
+          breakpoints={{
+            640: { slidesPerView: 1 },
+            768: { slidesPerView: 2 },
+            1024: { slidesPerView: 3 },
+          }}
+        >
+          {employeeData.map((employee, index) => (
+            <SwiperSlide key={index}>
+              <Card
+                className="w-full h-[366px] bg-transparent border-0 overflow-hidden cursor-pointer"
+                onMouseEnter={() => setHoveredIndex(index)}
+                onMouseLeave={() => setHoveredIndex(null)}
+              >
+                <CardContent className="relative w-full h-full p-0">
+                  <div className="relative w-full h-full overflow-hidden">
+                    <img
+                      className="w-full h-auto object-cover"
+                      alt={employee.name || "Employee"}
+                      src={employee.image}
+                    />
+                    <div
+                      className={`absolute inset-0 bg-gradient-to-t from-black/60 to-transparent transition-opacity duration-300 ${
+                        hoveredIndex === index ? "opacity-100" : "opacity-0"
+                      }`}
+                    />
+                    <div
+                      className={`absolute bottom-0 left-0 right-0 p-[29px] transition-all duration-300 ${
+                        hoveredIndex === index
+                          ? "opacity-100 translate-y-0"
+                          : "opacity-0 translate-y-4"
+                      }`}
+                    >
+                      {/* {employee.name && (
+                        <h3 className="[font-family:'Inter',Helvetica] font-bold text-white text-2xl tracking-[0] leading-[33.8px] whitespace-nowrap">
+                          {employee.name}
+                        </h3>
+                      )} */}
+                      <p className="[font-family:'Inter',Helvetica] text-center font-normal text-white text-base tracking-[0] leading-[13.8px] whitespace-nowrap mt-2">
+                        {employee.title}
+                      </p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </SwiperSlide>
+          ))}
+        </Swiper>
       </div>
     </section>
   );

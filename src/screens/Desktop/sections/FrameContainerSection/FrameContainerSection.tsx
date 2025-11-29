@@ -54,13 +54,14 @@ const benefits = [
 
 export const FrameContainerSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col w-full items-center gap-[83px] py-16">
-      <div className="flex flex-col items-center gap-10 w-full max-w-[1343px] px-4">
-        <header className="flex flex-col items-start gap-[19.31px] w-full">
+    <section className="flex flex-col w-full items-center gap-12 sm:gap-16 md:gap-20 lg:gap-[83px] py-8 sm:py-12 md:py-16">
+      <div className="flex flex-col items-center gap-6 sm:gap-8 md:gap-10 w-full max-w-[1343px] px-4 sm:px-6 md:px-8">
+        <header className="flex flex-col items-start gap-4 sm:gap-5 md:gap-[19.31px] w-full">
           <div className="flex flex-col items-center w-full">
-            <h2 className=" items-center justify-center w-full  [font-family:'Inter',Helvetica] font-normal text-transparent text-[56px] text-center tracking-[-1.45px] leading-[64.9px]">
-              <span className=" tracking-[-0.81px] bg-gradient-to-r from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text text-transparent ">
-                We Take You From Zero to a<br />
+            <h2 className="items-center justify-center w-full [font-family:'Inter',Helvetica] font-normal text-transparent text-[28px] sm:text-[36px] md:text-[42px] lg:text-[48px] xl:text-[56px] text-center tracking-[-1.45px] leading-[34px] sm:leading-[42px] md:leading-[50px] lg:leading-[58px] xl:leading-[64.9px] px-2">
+              <span className="tracking-[-0.81px] bg-gradient-to-r from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text text-transparent ">
+                We Take You From Zero to a
+                <br className="hidden sm:block" />
                 Fully{" "}
               </span>
               <span className="[font-family:'Jomolhari',Helvetica] text-zinc-50 tracking-[-0.81px]">
@@ -70,7 +71,7 @@ export const FrameContainerSection = (): JSX.Element => {
           </div>
 
           <div className="flex flex-col items-center w-full">
-            <p className="flex items-center justify-center w-full max-w-[840px] [font-family:'Segoe_UI_Symbol-Regular',Helvetica] font-normal text-zinc-400 text-xl text-center tracking-[0] leading-6">
+            <p className="flex items-center justify-center w-full max-w-[840px] [font-family:'Segoe_UI_Symbol-Regular',Helvetica] font-normal text-zinc-400 text-sm sm:text-base md:text-lg lg:text-xl text-center tracking-[0] leading-5 sm:leading-6 px-2">
               A Hong Kong PSP setup is a compliance maze... strict rules,
               banking barriers, and hidden requirements that most entrepreneurs
               aren't prepared for.
@@ -78,7 +79,83 @@ export const FrameContainerSection = (): JSX.Element => {
           </div>
         </header>
 
-        <div className="relative w-full max-w-[1347px] h-[636.57px]">
+        {/* Mobile/Tablet Timeline - Vertical Layout */}
+        <div className="flex lg:hidden flex-col w-full gap-6">
+          {processSteps.map((step) => (
+            <Card key={step.number} className="w-full bg-[#1d1c20] rounded-2xl border-0">
+              <CardContent className="flex flex-col items-center gap-4 p-4 sm:p-6">
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-4 border-solid border-[#33234d] bg-[linear-gradient(180deg,rgba(109,5,254,1)_0%,rgba(173,115,255,1)_100%)] flex items-center justify-center flex-shrink-0">
+                    <span className="[font-family:'Inter',Helvetica] font-bold text-white text-sm sm:text-base">
+                      {step.number}
+                    </span>
+                  </div>
+                  <div className="relative">
+                    <img
+                      className="w-16 h-8 sm:w-20 sm:h-9"
+                      alt="Duration badge"
+                      src="/chatdown.svg"
+                    />
+                    <span className="absolute top-1 sm:top-1.5 left-2 sm:left-3 [font-family:'Figtree',Helvetica] font-semibold text-white text-xs sm:text-sm whitespace-nowrap">
+                      {step.duration}
+                    </span>
+                  </div>
+                </div>
+
+                <h3 className="[font-family:'Figtree',Helvetica] font-bold text-[#dfdfdf] text-base sm:text-lg text-center leading-6">
+                  {step.title}
+                </h3>
+
+                <p className="[font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-sm sm:text-[15.5px] text-center leading-5">
+                  {step.description}
+                </p>
+              </CardContent>
+            </Card>
+          ))}
+
+          {/* Mission Accomplished Card for Mobile */}
+          <Card className="w-full bg-[#1d1c20] rounded-2xl border-0">
+            <CardContent className="flex flex-col items-center gap-4 p-4 sm:p-6">
+              <div className="flex items-center gap-4">
+                <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-4 border-solid border-[#33234d] bg-[linear-gradient(180deg,rgba(109,5,254,1)_0%,rgba(173,115,255,1)_100%)] flex items-center justify-center flex-shrink-0">
+                  <span className="[font-family:'Inter',Helvetica] font-bold text-white text-sm sm:text-base">
+                    6
+                  </span>
+                </div>
+              </div>
+
+              <img
+                className="w-16 h-16 sm:w-20 sm:h-20"
+                alt="Mission accomplished shield"
+                src="/freepik--two-overlapping-luxury-security-shields-front-shie--566.png"
+              />
+
+              <h3 className="[font-family:'Figtree',Helvetica] font-bold text-[#dfdfdf] text-base sm:text-lg text-center">
+                Mission Accomplished!
+              </h3>
+
+              <p className="[font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-sm sm:text-[15.5px] text-center leading-5">
+                Your Hong Kong PSP Empire is Active. Now You Have Access To:
+              </p>
+
+              <div className="flex flex-col items-start gap-2">
+                {benefits.map((benefit, index) => (
+                  <div key={index} className="flex gap-2 items-center">
+                    <span className="[font-family:'Figtree',Helvetica] font-normal text-green-400 text-base">
+                      ✓
+                    </span>
+                    <span className="opacity-90 [font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-sm sm:text-[15px]">
+                      {benefit}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+
+        {/* Desktop Timeline - Horizontal Layout */}
+        <div className="hidden lg:block relative w-full max-w-[1347px] h-[636.57px]">
           <img
             className="absolute top-[364px] left-1/2 -translate-x-1/2 w-[1142px] h-px object-cover"
             alt="Timeline connector"
@@ -126,11 +203,11 @@ export const FrameContainerSection = (): JSX.Element => {
                   src="/rectangle-13.svg"
                 />
 
-                <img
+                {/* <img
                   className="absolute top-[-4148px] left-[-1156px] w-[297px] h-[829px]"
                   alt="Background decoration"
                   src="/rectangle-10.svg"
-                />
+                /> */}
               </CardContent>
             </Card>
           </div>
@@ -232,19 +309,19 @@ export const FrameContainerSection = (): JSX.Element => {
         </div>
       </div>
 
-      <div className="flex flex-col items-center gap-4 w-full max-w-[1343px] px-4">
+      <div className="flex flex-col items-center gap-3 sm:gap-4 w-full max-w-[1343px] px-4 sm:px-6 md:px-8">
         <div className="flex items-center justify-center w-full gap-3">
-          <Button className="relative inline-flex items-center justify-center gap-2 px-[54px] py-3 bg-[#6d05fe] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe]/90">
-            <div className="absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px]" />
-            <span className="relative [font-family:'Figtree',Helvetica] font-semibold text-white text-lg tracking-[-0.36px] leading-7 whitespace-nowrap">
+          <Button className="relative inline-flex items-center justify-center gap-2 px-6 sm:px-8 md:px-12 lg:px-[54px] py-2.5 sm:py-3 bg-[#6d05fe] rounded-lg sm:rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe]/90 w-full sm:w-auto max-w-full">
+            <div className="hidden sm:block absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px]" />
+            <span className="relative [font-family:'Figtree',Helvetica] font-semibold text-white text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 text-center">
               Start Your Hong Kong PSP Setup
             </span>
           </Button>
         </div>
 
-        <div className="inline-flex items-start">
-          <div className="inline-flex h-10 items-center gap-2 px-4 py-2 rounded-xl backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)]">
-            <span className="flex items-center justify-center opacity-90 [font-family:'Figtree',Helvetica] font-normal text-zinc-50 text-[15px] text-center tracking-[0] leading-6 whitespace-nowrap">
+        <div className="inline-flex items-start w-full sm:w-auto justify-center">
+          <div className="inline-flex h-auto sm:h-10 items-center gap-2 px-3 sm:px-4 py-2 rounded-lg sm:rounded-xl backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)]">
+            <span className="flex items-center justify-center opacity-90 [font-family:'Figtree',Helvetica] font-normal text-zinc-50 text-xs sm:text-sm md:text-[15px] text-center tracking-[0] leading-5 sm:leading-6">
               Complete Hong Kong PSP setup - €4000 investment
             </span>
           </div>

@@ -116,23 +116,23 @@ const technicalSpecs = {
 
 export const MainContentSection = (): JSX.Element => {
   const [showCalendly, setShowCalendly] = useState(false);
-  
+
   return (
-    <section className="flex flex-col w-full items-center gap-[90px] py-12">
-      <div className="flex flex-col items-start w-full max-w-[1440px] px-4">
-        <div className="flex flex-col items-start gap-[69px] pt-[45.06px] pb-0 px-[149.26px] w-full">
-          <header className="flex flex-col items-center gap-[5px] w-full">
-            <h1 className="w-[990px] mt-[-1.00px] [background:radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Inter',Helvetica] text-transparent text-[56px] text-center leading-[67.5px] font-normal tracking-[0]">
-              <span className="text-[#ffffff]">Complete </span>
-              <span className="[font-family:'Jomolhari',Helvetica] text-[#ffffff]">
+    <section className="flex flex-col w-full items-center gap-12 md:gap-16 lg:gap-[90px] py-6 md:py-8 lg:py-12">
+      <div className="flex flex-col items-start w-full max-w-[1440px] px-4 md:px-6 lg:px-8">
+        <div className="flex flex-col items-start gap-8 md:gap-12 lg:gap-[69px] pt-6 md:pt-8 lg:pt-[45.06px] pb-0 px-4 md:px-8 lg:px-16 xl:px-[149.26px] w-full">
+          <header className="flex flex-col items-center gap-3 md:gap-4 lg:gap-[5px] w-full">
+            <h1 className="w-full max-w-[990px] mt-[-1.00px]  bg-gradient-to-r from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text  [font-family:'Inter',Helvetica] text-transparent text-3xl md:text-4xl lg:text-5xl xl:text-[56px] text-center leading-tight md:leading-snug lg:leading-[67.5px] font-normal tracking-[0] px-4">
+              <span className="">Complete </span>
+              <span className="[font-family:'Jomolhari',Helvetica] ">
                 Hong Kong Payment{" "}
               </span>
-              <span className="text-[#ffffff]">
+              <span className="">
                 Service Provider Guide 2025
               </span>
             </h1>
-            <p className="w-full h-[26.28px]">
-              <span className="block w-[835px] mx-auto [font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[16.9px] text-center tracking-[0] leading-[26.3px]">
+            <p className="w-full">
+              <span className="block w-full max-w-[835px] mx-auto [font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-sm md:text-base lg:text-[16.9px] text-center tracking-[0] leading-relaxed md:leading-[26.3px] px-4">
                 Professional insight into Hong Kong PSPs, payment regulations,
                 regulatory compliance, and unlimited payment processing
                 solutions
@@ -140,30 +140,30 @@ export const MainContentSection = (): JSX.Element => {
             </p>
           </header>
 
-          <div className="grid grid-cols-2 gap-[30.04px] w-full">
-            <article className="flex flex-col gap-4">
-              <h2 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[18.8px] tracking-[0] leading-[26.3px]">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8 lg:gap-[30.04px] w-full">
+            <article className="flex flex-col gap-3 md:gap-4">
+              <h2 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-base md:text-lg lg:text-[18.8px] tracking-[0] leading-relaxed lg:leading-[26.3px]">
                 {leftColumnContent.title}
               </h2>
-              <div className="flex flex-col gap-3">
+              <div className="flex flex-col gap-2 md:gap-3">
                 {leftColumnContent.paragraphs.map((paragraph, index) => (
                   <p
                     key={index}
-                    className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                    className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-xs md:text-sm lg:text-[13.1px] tracking-[0] leading-relaxed lg:leading-[18.8px]"
                   >
                     {paragraph}
                   </p>
                 ))}
               </div>
-              <div className="flex flex-col gap-3 mt-4">
-                <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[15px] leading-[22.5px] tracking-[0]">
+              <div className="flex flex-col gap-2 md:gap-3 mt-2 md:mt-4">
+                <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-sm md:text-[15px] leading-relaxed md:leading-[22.5px] tracking-[0]">
                   {leftColumnContent.featuresTitle}
                 </h3>
-                <ul className="flex flex-col gap-[5.63px]">
+                <ul className="flex flex-col gap-1 md:gap-[5.63px]">
                   {leftColumnContent.features.map((feature, index) => (
                     <li
                       key={index}
-                      className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                      className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-xs md:text-sm lg:text-[13.1px] tracking-[0] leading-relaxed lg:leading-[18.8px]"
                     >
                       • {feature}
                     </li>
@@ -172,44 +172,44 @@ export const MainContentSection = (): JSX.Element => {
               </div>
             </article>
 
-            <article className="flex flex-col gap-4">
-              <h2 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[18.8px] tracking-[0] leading-[26.3px]">
+            <article className="flex flex-col gap-3 md:gap-4">
+              <h2 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-base md:text-lg lg:text-[18.8px] tracking-[0] leading-relaxed lg:leading-[26.3px]">
                 {rightColumnContent.title}
               </h2>
-              <div className="flex flex-col gap-[22.26px]">
+              <div className="flex flex-col gap-4 md:gap-[22.26px]">
                 {rightColumnContent.paragraphs.map((paragraph, index) => (
                   <p
                     key={index}
-                    className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                    className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-xs md:text-sm lg:text-[13.1px] tracking-[0] leading-relaxed lg:leading-[18.8px]"
                   >
                     {paragraph}
                   </p>
                 ))}
               </div>
-              <div className="flex flex-col gap-3 mt-2">
-                <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[15px] tracking-[0] leading-[22.5px]">
+              <div className="flex flex-col gap-2 md:gap-3 mt-2">
+                <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-sm md:text-[15px] tracking-[0] leading-relaxed md:leading-[22.5px]">
                   {rightColumnContent.problemsTitle}
                 </h3>
-                <ul className="flex flex-col gap-[5.63px]">
+                <ul className="flex flex-col gap-1 md:gap-[5.63px]">
                   {rightColumnContent.problems.map((problem, index) => (
                     <li
                       key={index}
-                      className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                      className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-xs md:text-sm lg:text-[13.1px] tracking-[0] leading-relaxed lg:leading-[18.8px]"
                     >
                       • {problem}
                     </li>
                   ))}
                 </ul>
               </div>
-              <div className="flex flex-col gap-3 mt-4">
-                <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[15px] tracking-[0] leading-[22.5px]">
+              <div className="flex flex-col gap-2 md:gap-3 mt-2 md:mt-4">
+                <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-sm md:text-[15px] tracking-[0] leading-relaxed md:leading-[22.5px]">
                   {rightColumnContent.advantagesTitle}
                 </h3>
-                <ul className="flex flex-col gap-[5.63px]">
+                <ul className="flex flex-col gap-1 md:gap-[5.63px]">
                   {rightColumnContent.advantages.map((advantage, index) => (
                     <li
                       key={index}
-                      className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                      className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-xs md:text-sm lg:text-[13.1px] tracking-[0] leading-relaxed lg:leading-[18.8px]"
                     >
                       • {advantage}
                     </li>
@@ -219,41 +219,46 @@ export const MainContentSection = (): JSX.Element => {
             </article>
           </div>
 
-          <div className="grid grid-cols-3 gap-[23px] w-full">
-            {cards.map((card, index) => (
-              <Card
-                key={index}
-                className="bg-[#17161a] rounded-2xl overflow-hidden border-0"
-              >
-                <CardContent className="p-[23px] relative">
-                  <div className="top-[-69px] w-[238px] rounded-[119px] absolute left-[-17px] h-[238px] blur-[82px] bg-[linear-gradient(270deg,rgba(109,5,254,0.3)_0%,rgba(151,103,228,0.3)_100%)]" />
-                  <div className="relative z-10 flex flex-col gap-4">
-                    <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[18.8px] tracking-[0] leading-[26.3px]">
-                      {card.title}
-                    </h3>
-                    <p className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]">
-                      {card.description}
-                    </p>
-                    <div className="flex flex-col gap-3 mt-4">
-                      <h4 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[13.1px] tracking-[0] leading-[18.8px]">
-                        {card.listTitle}
-                      </h4>
-                      <ul className="flex flex-col gap-[5.63px]">
-                        {card.items.map((item, itemIndex) => (
-                          <li
-                            key={itemIndex}
-                            className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
-                          >
-                            • {item}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
+         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[23px] w-full">
+  {cards.map((card, index) => (
+    <Card
+      key={index}
+      className="bg-[#17161a] rounded-2xl overflow-hidden border-0"
+    >
+      <CardContent className="p-[23px] relative">
+        <div className="top-[-69px] w-[238px] rounded-[119px] absolute left-[-17px] h-[238px] blur-[82px] bg-[linear-gradient(270deg,rgba(109,5,254,0.3)_0%,rgba(151,103,228,0.3)_100%)]" />
+        
+        <div className="relative z-10 flex flex-col gap-4">
+          <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[18.8px] tracking-[0] leading-[26.3px]">
+            {card.title}
+          </h3>
+
+          <p className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]">
+            {card.description}
+          </p>
+
+          <div className="flex flex-col gap-3 mt-4">
+            <h4 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[13.1px] tracking-[0] leading-[18.8px]">
+              {card.listTitle}
+            </h4>
+
+            <ul className="flex flex-col gap-[5.63px]">
+              {card.items.map((item, itemIndex) => (
+                <li
+                  key={itemIndex}
+                  className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+                >
+                  • {item}
+                </li>
+              ))}
+            </ul>
           </div>
+        </div>
+      </CardContent>
+    </Card>
+  ))}
+</div>
+
 
           <Card className="bg-[#17161a] rounded-2xl overflow-hidden border-0 w-full">
             <CardContent className="p-[30.98px] relative">
@@ -262,148 +267,160 @@ export const MainContentSection = (): JSX.Element => {
                 <h2 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[28.2px] text-center tracking-[0] leading-[33.8px]">
                   Hong Kong PSP Technical Specifications
                 </h2>
-                <div className="grid grid-cols-2 gap-[45.06px]">
-                  <div className="flex flex-col gap-[15.02px]">
-                    <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[16.9px] tracking-[0] leading-[26.3px]">
-                      {technicalSpecs.left.title}
-                    </h3>
-                    <ul className="flex flex-col gap-[7.51px]">
-                      {technicalSpecs.left.items.map((item, index) => (
-                        <li
-                          key={index}
-                          className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
-                        >
-                          • {item}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div className="flex flex-col gap-[15.02px]">
-                    <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[16.9px] tracking-[0] leading-[26.3px]">
-                      {technicalSpecs.right.title}
-                    </h3>
-                    <ul className="flex flex-col gap-[7.51px]">
-                      {technicalSpecs.right.items.map((item, index) => (
-                        <li
-                          key={index}
-                          className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
-                        >
-                          • {item}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
+             <div className="relative z-10 flex flex-col gap-[30.04px]">
+
+
+  {/* Responsive Grid */}
+  <div className="grid grid-cols-1 md:grid-cols-2 gap-[45.06px]">
+    
+    <div className="flex flex-col gap-[15.02px]">
+      <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[16.9px] tracking-[0] leading-[26.3px]">
+        {technicalSpecs.left.title}
+      </h3>
+      <ul className="flex flex-col gap-[7.51px]">
+        {technicalSpecs.left.items.map((item, index) => (
+          <li
+            key={index}
+            className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+          >
+            • {item}
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <div className="flex flex-col gap-[15.02px]">
+      <h3 className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[16.9px] tracking-[0] leading-[26.3px]">
+        {technicalSpecs.right.title}
+      </h3>
+      <ul className="flex flex-col gap-[7.51px]">
+        {technicalSpecs.right.items.map((item, index) => (
+          <li
+            key={index}
+            className="[font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-[13.1px] tracking-[0] leading-[18.8px]"
+          >
+            • {item}
+          </li>
+        ))}
+      </ul>
+    </div>
+
+  </div>
+</div>
+
               </div>
             </CardContent>
           </Card>
         </div>
       </div>
 
-        <section
-      className="relative container w-full overflow-hidden bg-cover bg-center bg-no-repeat mt-10 mb-2 lg:mt-52 lg:mb-52 rounded-[17px]"
-      style={{ backgroundImage: "url(/div-lazy-background-image.png)" }}
-    >
-      <div className="absolute top-[-9.66%] left-[-5.32%] w-[110.64%] h-[31.46%] opacity-50 flex items-start pt-[221.34px]">
+      <section
+        className="relative container w-full overflow-hidden bg-cover bg-center bg-no-repeat mt-10 mb-2 lg:mt-52 lg:mb-52 rounded-[17px]"
+        style={{ backgroundImage: "url(/div-lazy-background-image.png)" }}
+      >
+        <div className="absolute top-[-9.66%] left-[-5.32%] w-[110.64%] h-[31.46%] opacity-50 flex items-start pt-[221.34px]">
+          <img
+            className="absolute w-full h-full top-[-4682.08%] left-[-2.65%]"
+            alt="Div lazy background"
+            src="/div-lazy-background-image-mask.png"
+          />
+          <img
+            className="relative flex-1 h-px mb-[-1.00px]"
+            alt="Div"
+            src="/div.svg"
+          />
+        </div>
+
         <img
-          className="absolute w-full h-full top-[-4682.08%] left-[-2.65%]"
-          alt="Div lazy background"
-          src="/div-lazy-background-image-mask.png"
+          className="absolute w-full h-full top-0 left-0 rounded-lg "
+          alt="Image"
+          src="/bluebg.png"
         />
-        <img
-          className="relative flex-1 h-px mb-[-1.00px]"
-          alt="Div"
-          src="/div.svg"
-        />
-      </div>
 
-      <img
-        className="absolute w-full h-full top-0 left-0 rounded-lg "
-        alt="Image"
-        src="/bluebg.png"
-      />
+        <div className="relative flex flex-col items-center gap-4 mx-auto px-4 py-[143px]">
+          <h1 className="max-w-[755px] text-center font-bold text-[56px] leading-[70.1px] tracking-[0] [font-family:'Roboto',Helvetica] bg-[linear-gradient(180deg,rgba(255,255,255,1)_22%,rgba(255,255,255,0.7)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent]">
+            Don&#39;t Let Payment Processors
+            <br />
+            Destroy Your Business
+          </h1>
 
-      <div className="relative flex flex-col items-center gap-4 mx-auto px-4 py-[143px]">
-        <h1 className="max-w-[755px] text-center font-bold text-[56px] leading-[70.1px] tracking-[0] [font-family:'Roboto',Helvetica] bg-[linear-gradient(180deg,rgba(255,255,255,1)_22%,rgba(255,255,255,0.7)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent]">
-          Don&#39;t Let Payment Processors
-          <br />
-          Destroy Your Business
-        </h1>
+          <p className="max-w-[591px] text-center text-[18px] lg:text-[26px] leading-8  [font-family:'Roboto',Helvetica]">
+            <span className="text-[#9b96b0]">
+              One setup with us prevents all the nightmares.{" "}
+            </span>
+            <span className=" text-[#ffffff]">
+              Join 1,000+ successful eCommerce entrepreneurs who chose
+              protection.
+            </span>
+          </p>
 
-        <p className="max-w-[591px] text-center text-[18px] lg:text-[26px] leading-8  [font-family:'Roboto',Helvetica]">
-          <span className="text-[#9b96b0]">
-            One setup with us prevents all the nightmares.{" "}
-          </span>
-          <span className=" text-[#ffffff]">
-            Join 1,000+ successful eCommerce entrepreneurs who chose protection.
-          </span>
-        </p>
+          <div className="flex flex-col items-center gap-3 mt-8">
+            <div className="flex flex-col sm:flex-row gap-3">
+              <Button
+                onClick={() => {
+                  // ✅ Google Analytics event (if gtag is available)
+                  if (typeof window !== "undefined" && (window as any).gtag) {
+                    (window as any).gtag("event", "contact_button_click", {
+                      event_category: "engagement",
+                      event_label: "Claim HK Company",
+                    });
+                  }
 
-        <div className="flex flex-col items-center gap-3 mt-8">
-          <div className="flex flex-col sm:flex-row gap-3">
-  <Button
-            onClick={() => {
-              // ✅ Google Analytics event (if gtag is available)
-              if (typeof window !== "undefined" && (window as any).gtag) {
-                (window as any).gtag("event", "contact_button_click", {
-                  event_category: "engagement",
-                  event_label: "Claim HK Company",
-                });
-              }
+                  // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
+                  if (typeof window !== "undefined" && (window as any).fbq) {
+                    (window as any).fbq("track", "Contact");
+                  }
 
-              // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
-              if (typeof window !== "undefined" && (window as any).fbq) {
-                (window as any).fbq("track", "Contact");
-              }
-
-              // ✅ Open WhatsApp link in a new tab
-              window.open("https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions", "_blank");
-            }}
-            className="h-auto px-6 py-3 bg-[#6d05fe] hover:bg-[#6d05fe]/90 rounded-xl
+                  // ✅ Open WhatsApp link in a new tab
+                  window.open(
+                    "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                    "_blank"
+                  );
+                }}
+                className="h-auto px-6 py-3 bg-[#6d05fe] hover:bg-[#6d05fe]/90 rounded-xl
              shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
              inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3]
              backdrop-blur-[6px] backdrop-brightness-[100%]
              [-webkit-backdrop-filter:blur(6px)_brightness(100%)]
              relative overflow-hidden"
-          >
-            <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
-            <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
-              talk to a specialist now ! 
-            </span>
-          </Button>
-          <Button
-          onClick={() => setShowCalendly(true)}
-            className="h-auto px-6 py-3 bg-black  rounded-xl
+              >
+                <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
+                <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
+                  talk to a specialist now !
+                </span>
+              </Button>
+              <Button
+                onClick={() => setShowCalendly(true)}
+                className="h-auto px-6 py-3 bg-black  rounded-xl
              shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
              inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3]
              backdrop-blur-[6px] backdrop-brightness-[100%]
              [-webkit-backdrop-filter:blur(6px)_brightness(100%)]
-             relative overflow-hidden border border-white " 
-          >
-            <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
-            <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
-              book a free consultation!
-            </span>
-          </Button>
-         </div>
-         
-        
-          <p className="font-normal text-sm leading-5 tracking-[0] text-zinc-400 text-center [font-family:'Figtree',Helvetica]">
-            ⚡ 100% Money-Back Guarantee
-          </p>
+             relative overflow-hidden border border-white "
+              >
+                <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
+                <span className="relative font-semibold text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
+                  book a free consultation!
+                </span>
+              </Button>
+            </div>
+
+            <p className="font-normal text-sm leading-5 tracking-[0] text-zinc-400 text-center [font-family:'Figtree',Helvetica]">
+              ⚡ 100% Money-Back Guarantee
+            </p>
+          </div>
         </div>
-      </div>
-       <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
-              <iframe
-                src="https://calendly.com/numair-swiftnine/30min"
-                width="100%"
-                height="850"
-                frameBorder="0"
-                allowFullScreen
-                className="rounded-b-xl"
-              ></iframe>
-            </Modal>
-    </section>
+        <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
+          <iframe
+            src="https://calendly.com/numair-swiftnine/30min"
+            width="100%"
+            height="850"
+            frameBorder="0"
+            allowFullScreen
+            className="rounded-b-xl"
+          ></iframe>
+        </Modal>
+      </section>
     </section>
   );
 };

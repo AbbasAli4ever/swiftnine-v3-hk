@@ -24,7 +24,7 @@ const timerSegments = [
 ];
 
 export const Desktop = (): JSX.Element => {
-    const [showCalendly, setShowCalendly] = useState(false);
+  const [showCalendly, setShowCalendly] = useState(false);
   return (
     <div className="relative w-full overflow-hidden bg-black">
       <img
@@ -34,97 +34,91 @@ export const Desktop = (): JSX.Element => {
       />
 
       <div className="fixed top-0 left-0 z-50 flex flex-col items-start w-full">
-        <AlertBar/>
+        <AlertBar />
 
-         <nav
-  className="flex items-center justify-between px-2 sm:px-8 md:px-12 lg:px-[100px] py-3
+        <nav
+          className="flex items-center justify-between px-2 sm:px-8 md:px-12 lg:px-[100px] py-3
              w-full z-50 bg-[#ffffff0d] backdrop-blur-md"
->
-        <div className="flex items-center gap-3">
-          <img
-            src="/hk-payments.png"
-            alt="Frame"
-            className="w-[120px] sm:w-[160px] md:w-[180px] h-auto object-contain"
-            width={180}
-            height={50}
-          />
-        </div>
+        >
+          <div className="flex items-center gap-3">
+            <img
+              src="/hk-payments.png"
+              alt="Frame"
+              className="w-[120px] sm:w-[160px] md:w-[180px] h-auto object-contain"
+              width={180}
+              height={50}
+            />
+          </div>
 
-        {/* Buttons - horizontal on all screens */}
-        <div className="flex items-center gap-2 sm:gap-4">
-          {/* WhatsApp Button */}
-          <button
-            onClick={() =>
-              window.open(
-                "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
-                "_blank"
-              )
-            }
-            className="flex items-center justify-center gap-2 px-3 sm:px-6 py-2
+          {/* Buttons - horizontal on all screens */}
+          <div className="flex items-center gap-2 sm:gap-4">
+            {/* WhatsApp Button */}
+            <button
+              onClick={() =>
+                window.open(
+                  "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                  "_blank"
+                )
+              }
+              className="flex items-center justify-center gap-2 px-3 sm:px-6 py-2
                        bg-[#6c04fd] rounded-lg overflow-hidden cursor-pointer
                        transition hover:opacity-90 relative text-xs sm:text-sm md:text-base"
-          >
-            <img
-              className="w-4 sm:w-6 h-[17px] sm:h-[20px]"
-              alt="Chat Icon"
-              src="/frame-12.svg"
-            />
-            <span className="font-bold text-[9px] sm:text-sm md:text-base  transition text-[#eeeeee] whitespace-nowrap">
-              Let’s Chat
-            </span>
- 
-            {/* Glow effect */}
-            <div
-              className="absolute top-2 left-[-3.5rem] w-[80px] h-[60px] sm:w-[98px] sm:h-[70px]
-                            rounded-[49px/35px] bg-[#d9d9d9] blur-[24px] sm:blur-[27px]"
-            />
-          </button>
+            >
+              <img
+                className="w-4 sm:w-5 h-[17px] sm:h-[20px]"
+                alt="Chat Icon"
+                src="/whatsapp.png"
+              />
+              <span className="font-bold text-[9px] sm:text-sm md:text-base  transition text-[#eeeeee] whitespace-nowrap">
+                Let’s Chat
+              </span>
 
-          {/* Schedule Meeting Button */}
-          <button
-            onClick={() => setShowCalendly(true)}
-            className="flex items-center justify-center px-3 sm:px-6 py-2
+              {/* Glow effect */}
+              <div
+                className="absolute top-2 left-[-3.5rem] w-[80px] h-[60px] sm:w-[98px] sm:h-[70px]
+                            rounded-[49px/35px] bg-[#d9d9d9] blur-[24px] sm:blur-[27px]"
+              />
+            </button>
+
+            {/* Schedule Meeting Button */}
+            <button
+              onClick={() => setShowCalendly(true)}
+              className="flex items-center justify-center px-3 sm:px-6 py-2
                        border border-white/20 hover:bg-white/10 rounded-lg
                        text-white font-bold text-[9px] sm:text-sm md:text-base whitespace-nowrap transition"
-          >
-            Book a Free Consultation!
-          </button>
-        </div>
-      </nav>
+            >
+              Book a Free Consultation!
+            </button>
+          </div>
+        </nav>
       </div>
 
       <div className="relative w-full pt-[79px]">
         <HeroBannerSection />
         <TestimonialsSection />
-
-        
-         <UserExperienceSection />
-
-       
+        <UserExperienceSection />
         <LayoutWrapperSection />
+     <div className="relative w-full">
+  <div className="relative mx-auto max-w-[1440px] px-4 sm:px-8 lg:px-20 py-10 lg:py-20">
+    <div className="relative w-full max-w-[585px] mx-auto">
+      <img
+        className="w-full h-auto object-contain"
+        alt="Group"
+        src="/Group691314573.png"
+      />
+    </div>
+  </div>
+</div>
 
-        <div className="relative w-full">
-          <div className="relative mx-auto max-w-[1440px] px-[100px] py-20">
-            <div className="relative w-[585px] h-[670px] mx-auto">
-              <img
-                className="absolute w-full h-full"
-                alt="Group"
-                src="/Group691314573.png"
-              />
-            </div>
-          </div>
-        </div>
+
         <FrameContainerSection />
         <PricingPlansSection />
-        <ContentFrameSection />
+        {/* <ContentFrameSection /> */}
         <SpecialistServicesSection />
         <ComponentNodeSection />
         <GeneralSection />
         <FrequentlyAskedQuestionsSection />
-
-       
         <MainContentSection />
-
         <SiteFooterSection />
       </div>
     </div>

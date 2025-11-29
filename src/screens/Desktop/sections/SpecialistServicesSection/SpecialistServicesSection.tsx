@@ -44,10 +44,10 @@ const benefits = [
 
 export const SpecialistServicesSection = (): JSX.Element => {
   return (
-    <section className="flex w-full items-start justify-center gap-[106px] px-[101px] py-0 relative">
-      <div className="inline-flex flex-col items-start gap-[57px] relative flex-[0_0_auto]">
-        <div className="inline-flex flex-col items-start gap-5 relative flex-[0_0_auto]">
-          <h2 className="relative w-fit mt-[-1.00px] bg-[radial-gradient(27.97%_37.54%_at_48.78%_12.9%,#B171FF_0%,#FFF_100%)] bg-clip-text text-transparent[-webkit-text-fill-color:transparent] [text-fill-color:transparent]  [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Inter',Helvetica] font-normal text-transparent text-[56px] tracking-[0.56px] leading-[67.2px] whitespace-nowrap">
+    <section className="flex flex-col lg:flex-row w-full max-w-[1440px] mx-4 sm:mx-6 md:mx-8 lg:mx-auto items-start justify-center gap-8 sm:gap-12 md:gap-16 lg:gap-[106px] px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[101px] py-8 sm:py-12 lg:py-0 relative">
+      <div className="inline-flex flex-col items-start gap-8 sm:gap-10 md:gap-12 lg:gap-[57px] relative flex-[0_0_auto] w-full lg:w-auto">
+        <div className="inline-flex flex-col items-start gap-4 sm:gap-5 relative flex-[0_0_auto] w-full">
+          <h2 className="relative w-full lg:w-fit mt-[-1.00px] bg-[radial-gradient(27.97%_37.54%_at_48.78%_12.9%,#B171FF_0%,#FFF_100%)] bg-clip-text text-transparent[-webkit-text-fill-color:transparent] [text-fill-color:transparent]  [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Inter',Helvetica] font-normal text-transparent text-[32px] sm:text-[40px] md:text-[48px] lg:text-[56px] tracking-[0.56px] leading-[38px] sm:leading-[48px] md:leading-[58px] lg:leading-[67.2px]">
             <span className="font-bold bg-[radial-gradient(27.97%_37.54%_at_48.78%_12.9%,#B171FF_0%,#FFF_100%)] bg-clip-text  [text-fill-color:transparent] tracking-[0.31px]">
               Meet Your
             </span>
@@ -57,26 +57,26 @@ export const SpecialistServicesSection = (): JSX.Element => {
             </span>
           </h2>
 
-          <p className="relative w-[622px] [font-family:'Arial-Regular',Helvetica] font-normal text-[#cad5e2] text-xl tracking-[0] leading-[29.2px]">
+          <p className="relative w-full lg:w-[622px] [font-family:'Arial-Regular',Helvetica] font-normal text-[#cad5e2] text-base sm:text-lg md:text-xl tracking-[0] leading-[24px] sm:leading-[27px] md:leading-[29.2px]">
             Max is the founder of Prime Circle Banking, specializing in helping
             entrepreneurs access reliable Hong Kong payment service providers
             since 2019.
           </p>
         </div>
 
-        <div className="flex flex-col w-[664px] items-start gap-[50px] relative">
+        <div className="flex flex-col w-full lg:w-[664px] items-start gap-8 sm:gap-10 md:gap-12 lg:gap-[50px] relative">
           {features.map((feature, index) => (
-            <div key={index} className="relative flex items-start w-full gap-4">
+            <div key={index} className="relative flex items-start w-full gap-3 sm:gap-4">
               <img
-                className="relative flex-shrink-0 w-12 h-12"
+                className="relative flex-shrink-0 w-10 h-10 sm:w-12 sm:h-12"
                 alt={feature.title}
                 src={feature.icon}
               />
-              <div className="relative flex flex-col items-start flex-1 gap-2">
-                <h3 className="relative w-full [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-lg tracking-[0] leading-6">
+              <div className="relative flex flex-col items-start flex-1 gap-1.5 sm:gap-2">
+                <h3 className="relative w-full [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-base sm:text-lg tracking-[0] leading-5 sm:leading-6">
                   {feature.title}
                 </h3>
-                <p className="relative w-full [font-family:'Arial-Regular',Helvetica] font-normal text-[#cad5e2] text-base tracking-[0] leading-[22.8px]">
+                <p className="relative w-full [font-family:'Arial-Regular',Helvetica] font-normal text-[#cad5e2] text-sm sm:text-base tracking-[0] leading-[20px] sm:leading-[22.8px]">
                   {feature.description}
                 </p>
               </div>
@@ -85,29 +85,29 @@ export const SpecialistServicesSection = (): JSX.Element => {
         </div>
       </div>
 
-      <Card className="flex flex-col w-[448px] items-start gap-6 py-[33px] px-[33px] relative bg-[#17161a] rounded-3xl shadow-[0px_25px_50px_-12px_#00000040] border-0">
+      <Card className="flex flex-col w-full lg:w-[448px] items-start gap-4 sm:gap-5 md:gap-6 py-6 sm:py-7 md:py-[33px] px-6 sm:px-7 md:px-[33px] relative bg-[#17161a] rounded-2xl sm:rounded-3xl shadow-[0px_25px_50px_-12px_#00000040] border-0">
         <CardContent className="w-full p-0">
-          <div className="relative w-full h-[164px]">
-            <div className="flex w-[158px] h-7 items-start absolute top-28 left-28">
-              <div className="relative flex-1 mt-[-1.00px] [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-xl text-center tracking-[0] leading-7">
+          <div className="relative w-full h-[120px] sm:h-[140px] md:h-[164px]">
+            <div className="flex w-[120px] sm:w-[140px] md:w-[158px] h-6 sm:h-7 items-start absolute top-20 sm:top-24 md:top-28 left-1/2 transform -translate-x-1/2 md:left-28 md:transform-none">
+              <div className="relative flex-1 mt-[-1.00px] [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-lg sm:text-xl text-center tracking-[0] leading-6 sm:leading-7">
                 Swiftnine
               </div>
             </div>
             <img
-              className="absolute top-px left-[145px] w-[98px] h-[98px]"
+              className="absolute top-px left-1/2 transform -translate-x-1/2 md:left-[145px] md:transform-none w-[80px] h-[80px] sm:w-[90px] sm:h-[90px] md:w-[98px] md:h-[98px]"
               alt="Swiftnine"
               src="/container-11.svg"
             />
           </div>
 
-          <div className="grid grid-cols-2 gap-4 w-full mt-[57px]">
+          <div className="grid grid-cols-2 gap-3 sm:gap-4 w-full mt-8 sm:mt-12 md:mt-[57px]">
             {stats.map((stat, index) => (
               <div
                 key={index}
                 className="flex flex-col items-start gap-1 px-0 py-[3px] bg-[#212124] rounded-[10px]"
               >
-                <div className="flex items-start w-full h-8">
-                  <div className="relative flex-1 mt-[-1.00px] [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-2xl text-center tracking-[0] leading-8">
+                <div className="flex items-start w-full h-7 sm:h-8">
+                  <div className="relative flex-1 mt-[-1.00px] [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-xl sm:text-2xl text-center tracking-[0] leading-7 sm:leading-8">
                     {stat.value}
                   </div>
                 </div>
@@ -120,64 +120,65 @@ export const SpecialistServicesSection = (): JSX.Element => {
             ))}
           </div>
 
-          <Card className="relative w-full mt-6 bg-[#212124] rounded-2xl border border-solid border-[#31415780]">
+          <Card className="relative w-full mt-4 sm:mt-5 md:mt-6 bg-[#212124] rounded-xl sm:rounded-2xl border border-solid border-[#31415780]">
             <CardContent className="p-0">
-              <div className="flex justify-center pt-[25px]">
-                <Badge className="h-7 px-4 py-1.5 bg-[#3a383e] rounded-[33554400px] border-0">
-                  <span className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-xs tracking-[0.30px] leading-4">
+              <div className="flex justify-center pt-4 sm:pt-5 md:pt-[25px]">
+                <Badge className="h-6 sm:h-7 px-3 sm:px-4 py-1 sm:py-1.5 bg-[#3a383e] rounded-[33554400px] border-0">
+                  <span className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-[10px] sm:text-xs tracking-[0.30px] leading-3 sm:leading-4">
                     MONEY BACK GUARANTEE
                   </span>
                 </Badge>
               </div>
 
-              <div className="flex justify-center mt-[19px]">
-                <div className="w-[134px] h-12 bg-[linear-gradient(138deg,rgba(151,103,228,1)_0%,rgba(109,5,254,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Arial-Bold',Helvetica] font-normal text-transparent text-5xl text-center tracking-[0] leading-[48px] whitespace-nowrap">
-                  <span className="font-bold text-black">€</span>
+              <div className="flex justify-center mt-3 sm:mt-4 md:mt-[19px]">
+                <div className="w-full h-10 sm:h-12 bg-[linear-gradient(138deg,rgba(151,103,228,1)_0%,rgba(109,5,254,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Arial-Bold',Helvetica] font-normal text-transparent text-3xl sm:text-4xl md:text-5xl text-center tracking-[0] leading-[40px] sm:leading-[48px]">
+                  <span className="font-medium text-black">€</span>
                   <span className="[font-family:'Arial-Regular',Helvetica] text-black">
                     3000
                   </span>
                 </div>
               </div>
 
-              <div className="flex flex-col items-start gap-2 px-[25px] mt-[12px]">
-                <h3 className="relative w-full [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-lg text-center tracking-[0] leading-7">
+              <div className="flex flex-col items-start gap-1.5 sm:gap-2 px-4 sm:px-5 md:px-[25px] mt-2 sm:mt-3 md:mt-[12px]">
+                <h3 className="relative w-full [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-base sm:text-lg text-center tracking-[0] leading-6 sm:leading-7">
                   Complete Hong Kong PSP Setup
                 </h3>
-                <p className="relative w-full [font-family:'Arial-Regular',Helvetica] font-normal text-[#70707b] text-sm text-center tracking-[0] leading-5">
+                <p className="relative w-full [font-family:'Arial-Regular',Helvetica] font-normal text-[#70707b] text-xs sm:text-sm text-center tracking-[0] leading-4 sm:leading-5">
                   We ensure your complete payment processor
                   <br />
                   setup is ready to go
                 </p>
               </div>
 
-              <div className="flex flex-col items-start gap-3 px-[25px] mt-6">
+              <div className="flex flex-col items-start gap-2 sm:gap-3 px-4 sm:px-5 md:px-[25px] mt-4 sm:mt-5 md:mt-6">
                 {benefits.map((benefit, index) => (
                   <div
                     key={index}
                     className="flex items-center w-full h-5 gap-2"
                   >
                     <img
-                      className="relative flex-shrink-0 w-4 h-4"
+                      className="relative flex-shrink-0 w-3.5 h-3.5 sm:w-4 sm:h-4"
                       alt="Check"
                       src="/icon.svg"
                     />
                     <div className="flex items-start">
-                      <span className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#cad5e2] text-sm tracking-[0] leading-5">
+                      <span className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#cad5e2] text-xs sm:text-sm tracking-[0] leading-4 sm:leading-5">
                         {benefit}
                       </span>
                     </div>
                   </div>
                 ))}
               </div>
+ <div className="flex flex-col items-start gap-2 sm:gap-3 px-4 sm:px-5 md:px-[25px] mt-4 sm:mt-5 md:mt-6">
 
-              <Alert className="mt-6 bg-[#82181a4c] rounded-[14px] border border-solid border-[#9e071180] p-[13px]">
-                <AlertDescription className="flex items-start gap-2">
+              <Alert className="mt-4 sm:mt-5 md:mt-6 bg-[#82181a4c] rounded-[12px] sm:rounded-[14px] border border-solid border-[#9e071180] p-2 sm:p-[13px]">
+                <AlertDescription className="flex items-start gap-1.5 sm:gap-2">
                   <img
-                    className="w-4 h-4 flex-shrink-0 mt-0.5"
+                    className="w-3.5 h-3.5 sm:w-4 sm:h-4 flex-shrink-0 mt-0.5"
                     alt="Warning"
                     src="/icon-1.svg"
                   />
-                  <span className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffa1a2] text-xs tracking-[0] leading-4">
+                  <span className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#ffa1a2] text-[10px] sm:text-xs tracking-[0] leading-3 sm:leading-4">
                     Please ensure you have{" "}
                     <span className="[font-family:'Arial-Bold',Helvetica] font-bold">
                       €3
@@ -186,37 +187,37 @@ export const SpecialistServicesSection = (): JSX.Element => {
                   </span>
                 </AlertDescription>
               </Alert>
-
-              <div className="relative px-[25px] mt-[21px]">
-                <Button className="w-full h-[50px] rounded-[96.88px] shadow-[0px_0.97px_1.94px_#0d0d120f] bg-[linear-gradient(0deg,rgba(109,5,254,1)_0%,rgba(109,5,254,1)_100%)] hover:bg-[linear-gradient(0deg,rgba(109,5,254,0.9)_0%,rgba(109,5,254,0.9)_100%)] border-0 relative overflow-hidden">
-                  <div className="absolute top-[37px] left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
-                  <span className="[font-family:'Figtree',Helvetica] font-semibold text-[#ffffff] text-lg tracking-[-0.36px] leading-7 relative whitespace-nowrap">
+</div>
+              <div className="relative px-4 sm:px-5 md:px-[25px] mt-4 sm:mt-5 md:mt-[21px]">
+                <Button className="w-full h-11 sm:h-12 md:h-[50px] rounded-full sm:rounded-[96.88px] shadow-[0px_0.97px_1.94px_#0d0d120f] bg-[linear-gradient(0deg,rgba(109,5,254,1)_0%,rgba(109,5,254,1)_100%)] hover:bg-[linear-gradient(0deg,rgba(109,5,254,0.9)_0%,rgba(109,5,254,0.9)_100%)] border-0 relative overflow-hidden">
+                  <div className="hidden sm:block absolute top-[37px] left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
+                  <span className="[font-family:'Figtree',Helvetica] font-semibold text-[#ffffff] text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 relative px-2">
                     Start Your Hong Kong PSP Setup
                   </span>
                 </Button>
               </div>
 
-              <div className="flex justify-center px-[25px] mt-4 pb-[25px]">
-                <span className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#70707b] text-xs text-center tracking-[0] leading-4">
+              <div className="flex justify-center px-4 sm:px-5 md:px-[25px] mt-3 sm:mt-4 pb-4 sm:pb-5 md:pb-[25px]">
+                <span className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#70707b] text-[10px] sm:text-xs text-center tracking-[0] leading-3 sm:leading-4">
                   For global entrepreneurs
                 </span>
               </div>
             </CardContent>
           </Card>
 
-          <div className="flex flex-col items-start w-full gap-4 mt-6">
+          <div className="flex flex-col items-start w-full gap-3 sm:gap-4 mt-4 sm:mt-5 md:mt-6">
             <div className="flex items-start w-full">
-              <span className="relative flex-1 mt-[-1.00px] [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-sm text-center tracking-[0] leading-5">
+              <span className="relative flex-1 mt-[-1.00px] [font-family:'Arial-Regular',Helvetica] font-normal text-[#ffffff] text-xs sm:text-sm text-center tracking-[0] leading-4 sm:leading-5">
                 Discover our mutual connections:
               </span>
             </div>
 
             <Button
               variant="outline"
-              className="w-full h-[46px] bg-[#212124] rounded-[14px] border border-solid border-[#31415780] hover:bg-[#212124] hover:border-[#31415780]"
+              className="w-full h-10 sm:h-11 md:h-[46px] bg-[#212124] rounded-[12px] sm:rounded-[14px] border border-solid border-[#31415780] hover:bg-[#212124] hover:border-[#31415780]"
             >
-              <img className="w-4 h-4" alt="Instagram" src="/icon-3.svg" />
-              <span className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#9143ff] text-sm text-center tracking-[0] leading-5 ml-2">
+              <img className="w-3.5 h-3.5 sm:w-4 sm:h-4" alt="Instagram" src="/icon-3.svg" />
+              <span className="[font-family:'Arial-Regular',Helvetica] font-normal text-[#9143ff] text-xs sm:text-sm text-center tracking-[0] leading-4 sm:leading-5 ml-1.5 sm:ml-2">
                 Instagram
               </span>
             </Button>
