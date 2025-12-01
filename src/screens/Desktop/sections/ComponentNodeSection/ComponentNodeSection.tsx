@@ -146,22 +146,28 @@ export const ComponentNodeSection = (): JSX.Element => {
                         hoveredIndex === index ? "opacity-100" : "opacity-0"
                       }`}
                     />
-                    <div
-                      className={`absolute bottom-0 left-0 right-0 p-[29px] transition-all duration-300 ${
-                        hoveredIndex === index
-                          ? "opacity-100 translate-y-0"
-                          : "opacity-0 translate-y-4"
-                      }`}
-                    >
-                      {/* {employee.name && (
-                        <h3 className="[font-family:'Inter',Helvetica] font-bold text-white text-2xl tracking-[0] leading-[33.8px] whitespace-nowrap">
-                          {employee.name}
-                        </h3>
-                      )} */}
-                      <p className="[font-family:'Inter',Helvetica] text-center font-normal text-white text-base tracking-[0] leading-[13.8px] whitespace-nowrap mt-2">
-                        {employee.title}
-                      </p>
-                    </div>
+                  {/* Overlay (desktop only) */}
+<div
+  className={`absolute inset-0 bg-gradient-to-t from-black/60 to-transparent 
+  transition-opacity duration-300 
+  hidden md:block 
+  ${hoveredIndex === index ? "opacity-100" : "opacity-0"}`}
+></div>
+
+{/* Title */}
+<div
+  className={`absolute bottom-0 left-0 right-0 p-[8px] transition-all duration-300  
+  opacity-100 translate-y-0 
+  ${hoveredIndex === index ? "md:opacity-100 md:translate-y-0" : "md:opacity-0 md:translate-y-4"}`}
+>
+  <p className="[font-family:'Inter',Helvetica] bg-[linear-gradient(138deg,rgba(151,103,228,1)_0%,rgba(109,5,254,1)_100%)] 
+    [-webkit-background-clip:text] bg-clip-text 
+    [-webkit-text-fill-color:transparent] [text-fill-color:transparent] 
+    text-center font-normal text-base tracking-[0] leading-[13.8px] whitespace-nowrap mt-2">
+      {employee.title}
+  </p>
+</div>
+
                   </div>
                 </CardContent>
               </Card>

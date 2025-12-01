@@ -11,6 +11,8 @@ const features = [
 export const LayoutWrapperSection = (): JSX.Element => {
   return (
     <section className="relative w-full max-w-[1200px] mx-auto bg-[#1d1c20] rounded-2xl md:rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)] py-8 md:py-12 lg:py-16 px-4 md:px-6 lg:px-8">
+     
+     
       <div className="flex flex-col w-full max-w-[974px] mx-auto items-center gap-6 md:gap-8 lg:gap-10">
         <div className="flex flex-col items-center gap-4 md:gap-[19px] w-full">
           <Badge className="px-3 py-2 bg-[#4ade801a] border-green-400 inline-flex items-center gap-1.5 rounded-[48px] border border-solid">
