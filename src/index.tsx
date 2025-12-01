@@ -4,6 +4,6 @@ import { Desktop } from "./screens/Desktop";
 
 createRoot(document.getElementById("app") as HTMLElement).render(
   <StrictMode>
-    <Desktop /> 
+    <Desktop />  
   </StrictMode>,  
 );
