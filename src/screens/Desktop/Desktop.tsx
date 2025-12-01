@@ -99,9 +99,9 @@ export const Desktop = (): JSX.Element => {
         <TestimonialsSection />
         <UserExperienceSection />
         <div className="mx-4">
- <LayoutWrapperSection />
+          <LayoutWrapperSection />
         </div>
-       
+
         <div className="relative w-full">
           <div className="relative mx-auto max-w-[1440px] px-4 sm:px-8 lg:px-20 py-10 lg:py-20">
             <div className="relative w-full max-w-[585px] mx-auto">

@@ -223,7 +223,7 @@ export const UserExperienceSection = (): JSX.Element => {
                 </div>
 
                 <div className="relative lg:absolute lg:top-[calc(50.00%_-_89px)] lg:left-72 inline-flex flex-col items-start gap-3 sm:gap-4 md:gap-9 w-full lg:w-auto">
-                  <div className="inline-flex flex-col items-start gap-2 sm:gap-[9.39px]">
+                  <div className="inline-flex flex-col items-start gap-2 sm:gap-[9.39px] px-1">
                     <h3 className="[font-family:'Inter',Helvetica] font-normal text-white text-lg sm:text-xl md:text-2xl tracking-[0] leading-6 sm:leading-7 md:leading-8">
                       Stripe lock your money
                       <br />
@@ -256,7 +256,7 @@ export const UserExperienceSection = (): JSX.Element => {
                 />
 
               <div className="relative lg:absolute lg:top-[calc(50.00%_-_51px)] lg:left-[83px] inline-flex flex-col items-start gap-3 sm:gap-4 md:gap-9 order-2 lg:order-1 w-full lg:w-auto">
-                <div className="inline-flex flex-col items-start gap-2 sm:gap-[9.39px]">
+                <div className="inline-flex flex-col items-start gap-2 sm:gap-[9.39px] px-1">
                   <h3 className="[font-family:'Inter',Helvetica] font-normal text-white text-lg sm:text-xl md:text-2xl tracking-[0] leading-6 sm:leading-7 md:leading-8">
                     They always side with the buyer
                   </h3>
