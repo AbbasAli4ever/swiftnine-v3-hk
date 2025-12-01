@@ -235,19 +235,19 @@ export const PricingPlansSection = (): JSX.Element => {
                 </div>
               </CardContent>
 
-              {plan.highlighted && (
+              {/* {plan.highlighted && (
                 <img
                   className="absolute top-[-502px] left-[-186px] w-[1134px] h-[993px] pointer-events-none"
                   alt="Rectangle"
                   src="/rectangle-6.svg"
                 />
-              )}
+              )} */}
             </Card>
           </div>
         ))}
       </div>
 
-      <Alert className="flex flex-col container gap-2 p-[25px] w-full bg-[#9767e41a] rounded-2xl border border-solid border-[#9767e433]">
+      <Alert className="flex flex-col container gap-2 p-[25px] max-w-[1400px] w-full bg-[#9767e41a] rounded-2xl border border-solid border-[#9767e433]">
         <AlertDescription className="flex items-center leading-normal  justify-center w-full mt-[-1.00px] [font-family:'Inter',Helvetica] font-normal text-zinc-50 text-3xl sm:text-4xl text-center tracking-[0] ">
           🎁 BONUS: Order Today, Save €200
         </AlertDescription>

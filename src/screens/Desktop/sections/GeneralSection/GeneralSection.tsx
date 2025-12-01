@@ -248,7 +248,7 @@ export const GeneralSection = (): JSX.Element => {
         </div>
 
         {/* Gradient Masks */}
-        <div className="absolute inset-0 pointer-events-none bg-gradient-to-r from-black via-transparent to-black" />
+        <div className="absolute inset-0 pointer-events-none bg-gradient-to-r from-black/80 via-transparent to-black/80" />
       </div>
     </section>
   );

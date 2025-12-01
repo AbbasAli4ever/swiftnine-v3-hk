@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Card, CardContent } from "../../../../components/ui/card";
 import { Swiper, SwiperSlide } from 'swiper/react';
-import { Autoplay, Navigation } from "swiper/modules";
+import { Autoplay, Navigation, FreeMode } from "swiper/modules";
 
 // Swiper modules (default exports now)
 
@@ -24,15 +24,15 @@ const employeeData = [
     title: "Airwallex Support Coordinator",
     image: "/AirwallexSupportCoordinator3.png",
   },
-  {
-    name: "Employee Name",
-    title: "Airwallex Support Coordinator",
-    image: "/AirwallexSupportCoordinator5.png",
-  },
-  {
-    title: "Airwallex Support Coordinator",
-    image: "/AirwallexSupportCoordinator10.png",
-  },
+  // {
+  //   name: "Employee Name",
+  //   title: "Airwallex Support Coordinator",
+  //   image: "/AirwallexSupportCoordinator5.png",
+  // },
+  // {
+  //   title: "Airwallex Support Coordinator",
+  //   image: "/AirwallexSupportCoordinator10.png",
+  // },
   {
     title: "Airwallex Support Coordinator",
     image: "/AirwallexSupportCoordinator11.png",
@@ -110,16 +110,21 @@ export const ComponentNodeSection = (): JSX.Element => {
       {/* Swiper Slider */}
       <div className="w-full max-w-[1440px] relative">
         <Swiper
-          modules={[Navigation, Autoplay]}
-          
-          loop
-          autoplay={{ delay: 3000, disableOnInteraction: false }}
+          modules={[Navigation, Autoplay, FreeMode]}
+          loop={true}
+          autoplay={{
+            delay: 0,
+            disableOnInteraction: false,
+            pauseOnMouseEnter: false
+          }}
+          speed={7000}
+          freeMode={true}
           spaceBetween={20}
           slidesPerView={1}
           breakpoints={{
             640: { slidesPerView: 1 },
             768: { slidesPerView: 2 },
-            1024: { slidesPerView: 3 },
+            1024: { slidesPerView: 4 },
           }}
         >
           {employeeData.map((employee, index) => (

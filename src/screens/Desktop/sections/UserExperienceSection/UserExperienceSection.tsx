@@ -75,7 +75,7 @@ export const UserExperienceSection = (): JSX.Element => {
                   src="/rectangle.svg"
                 />
 
-                <div className="relative lg:absolute lg:top-[39px] lg:left-6 w-full sm:w-[291px] max-w-[291px] h-auto lg:h-[198px]">
+                <div className="relative lg:absolute lg:top-[39px] lg:left-6 w-full sm:w-[291px] max-w-full lg:max-w-[291px] h-auto lg:h-[198px]">
                   <div className="flex w-full sm:w-[291px] h-auto sm:h-[198px] flex-col items-start gap-3 sm:gap-[18px] p-4 sm:pl-[20.25px] sm:pr-[92.27px] sm:py-[18px] bg-[#8989890d] rounded-[13.5px] border-[1.56px] border-solid border-[#ffffff0a]">
                     <div className="relative w-full sm:w-[259.5px] h-auto sm:h-[167.36px]">
                       <div className="flex w-full sm:w-[259px] h-auto sm:h-[42px] items-center justify-between relative sm:absolute top-0 left-0 mb-3 sm:mb-0">
@@ -175,7 +175,7 @@ export const UserExperienceSection = (): JSX.Element => {
                     <br />
                     hidden risk flags
                   </h3>
-                  <p className="w-full sm:w-[260px] [font-family:'Inter',Helvetica] font-normal text-white text-sm sm:text-sm md:text-base tracking-[0] leading-[18px] sm:leading-[19px] md:leading-[21px]">
+                  <p className="w-full sm:w-[260px] [font-family:'Inter',Helvetica] font-extralight  text-white text-sm sm:text-sm md:text-base tracking-[0] leading-[18px] sm:leading-[19px] md:leading-[21px]">
                     Even just $1k/day can cause instant reviews &amp; freezes
                   </p>
                 </div>
@@ -195,7 +195,7 @@ export const UserExperienceSection = (): JSX.Element => {
                   src="/rectangle.svg"
                 />
 
-                <div className="relative lg:absolute lg:top-8 lg:left-[29px] w-full sm:w-[239px] max-w-[239px] h-auto lg:h-[209px]">
+                <div className="relative lg:absolute lg:top-8 lg:left-[29px] w-full sm:w-[239px] max-w-full  lg:max-w-[239px] h-auto lg:h-[209px]">
                   <div className="w-full sm:w-[216px] h-auto sm:h-[173px] gap-3 sm:gap-[18px] p-4 sm:pl-[20.25px] sm:pr-[92.27px] sm:py-[18px] rounded-[13.5px] border-[1.56px] border-solid flex flex-col items-start relative sm:absolute top-0 left-0 bg-[#8989890d] border-[#ffffff0a]">
                     <div className="inline-flex items-center gap-[9px]">
                       <img
@@ -229,7 +229,7 @@ export const UserExperienceSection = (): JSX.Element => {
                       <br />
                       without warning
                     </h3>
-                    <p className="[font-family:'Inter',Helvetica] font-normal text-white text-sm sm:text-sm md:text-base tracking-[0] leading-[18px] sm:leading-[19px] md:leading-[21px]">
+                    <p className="[font-family:'Inter',Helvetica] font-extralight  text-white text-sm sm:text-sm md:text-base tracking-[0] leading-[18px] sm:leading-[19px] md:leading-[21px]">
                       Even for legit transactions, Stripe can
                      
                       hold your funds 120–180+ days without
@@ -260,14 +260,14 @@ export const UserExperienceSection = (): JSX.Element => {
                   <h3 className="[font-family:'Inter',Helvetica] font-normal text-white text-lg sm:text-xl md:text-2xl tracking-[0] leading-6 sm:leading-7 md:leading-8">
                     They always side with the buyer
                   </h3>
-                  <p className="w-full sm:w-[381px] [font-family:'Inter',Helvetica] font-normal text-white text-sm sm:text-sm md:text-base tracking-[0] leading-[18px] sm:leading-[19px] md:leading-[21px]">
+                  <p className="w-full sm:w-[381px] [font-family:'Inter',Helvetica] font-extralight text-white text-sm sm:text-sm md:text-base tracking-[0] leading-[18px] sm:leading-[19px] md:leading-[21px]">
                     They refund clients without asking, leaving you to absorb
                     the loss—even for legitimate sales.
                   </p>
                 </div>
               </div>
 
-              <div className="relative lg:absolute w-full sm:w-[337px] max-w-[337px] h-auto sm:h-[188px] gap-4 sm:gap-[19.8px] p-4 sm:pl-[22.27px] sm:pr-[101.45px] sm:py-[19.8px] lg:top-10 lg:left-[674px] rounded-[14.85px] border-[1.72px] border-solid flex flex-col items-start bg-[#8989890d] border-[#ffffff0a] order-1 lg:order-2">
+              <div className="relative lg:absolute w-full sm:w-[337px] lg:max-w-[337px] max-w-[100%] h-auto sm:h-[188px] gap-4 sm:gap-[19.8px] p-4 sm:pl-[22.27px] sm:pr-[101.45px] sm:py-[19.8px] lg:top-10 lg:left-[674px] rounded-[14.85px] border-[1.72px] border-solid flex flex-col items-start bg-[#8989890d] border-[#ffffff0a] order-1 lg:order-2">
                 <div className="inline-flex items-center gap-[9.9px]">
                   <img
                     className="w-14 h-14 sm:w-[69.56px] sm:h-[69.56px] rounded-[18px] object-cover"

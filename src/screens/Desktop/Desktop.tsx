@@ -28,22 +28,22 @@ export const Desktop = (): JSX.Element => {
   const [showCalendly, setShowCalendly] = useState(false);
   return (
     <div className="relative w-full overflow-hidden bg-black">
-      <img
+      {/* <img
         className="top-[13303px] left-[calc(50.00%_-_720px)] h-[944px] absolute w-[1440px]"
         alt="Light"
         src="/light.png"
-      />
+      /> */}
 
       <div className="fixed top-0 left-0 z-50 flex flex-col items-start w-full">
         <AlertBar />
 
         <nav
-          className="flex items-center justify-between px-2 sm:px-8 md:px-12 lg:px-[100px] py-3
+          className="flex items-center justify-between px-1 sm:px-8 md:px-12 lg:px-[100px] py-3
              w-full z-50 bg-[#ffffff0d] backdrop-blur-md"
         >
           <div className="flex items-center gap-3">
             <img
-              src="/hk-payments.png"
+              src="/HK-LOGO.png"
               alt="Frame"
               className="w-[120px] sm:w-[160px] md:w-[180px] h-auto object-contain"
               width={180}
@@ -52,7 +52,7 @@ export const Desktop = (): JSX.Element => {
           </div>
 
           {/* Buttons - horizontal on all screens */}
-          <div className="flex items-center gap-2 sm:gap-4">
+          <div className="flex items-center gap-1 sm:gap-4">
             {/* WhatsApp Button */}
             <button
               onClick={() =>
@@ -86,7 +86,7 @@ export const Desktop = (): JSX.Element => {
               onClick={() => setShowCalendly(true)}
               className="flex items-center justify-center px-3 sm:px-6 py-2
                        border border-white/20 hover:bg-white/10 rounded-lg
-                       text-white font-bold text-[9px] sm:text-sm md:text-base whitespace-nowrap transition"
+                       text-white font-medium text-[9px] sm:text-sm md:text-base whitespace-nowrap transition"
             >
               Book a Free Consultation!
             </button>
@@ -99,18 +99,17 @@ export const Desktop = (): JSX.Element => {
         <TestimonialsSection />
         <UserExperienceSection />
         <LayoutWrapperSection />
-     <div className="relative w-full">
-  <div className="relative mx-auto max-w-[1440px] px-4 sm:px-8 lg:px-20 py-10 lg:py-20">
-    <div className="relative w-full max-w-[585px] mx-auto">
-      <img
-        className="w-full h-auto object-contain"
-        alt="Group"
-        src="/Group691314573.png"
-      />
-    </div>
-  </div>
-</div>
-
+        <div className="relative w-full">
+          <div className="relative mx-auto max-w-[1440px] px-4 sm:px-8 lg:px-20 py-10 lg:py-20">
+            <div className="relative w-full max-w-[585px] mx-auto">
+              <img
+                className="w-full h-auto object-contain"
+                alt="Group"
+                src="/Group691314573.png"
+              />
+            </div>
+          </div>
+        </div>
 
         <FrameContainerSection />
         <PricingPlansSection />
@@ -121,16 +120,16 @@ export const Desktop = (): JSX.Element => {
         <FrequentlyAskedQuestionsSection />
         <MainContentSection />
         <SiteFooterSection />
-          <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
-                  <iframe
-                    src="https://calendly.com/numair-swiftnine/30min"
-                    width="100%"
-                    height="850"
-                    frameBorder="0"
-                    allowFullScreen
-                    className="rounded-b-xl"
-                  ></iframe>
-                </Modal>
+        <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
+          <iframe
+            src="https://calendly.com/numair-swiftnine/30min"
+            width="100%"
+            height="850"
+            frameBorder="0"
+            allowFullScreen
+            className="rounded-b-xl"
+          ></iframe>
+        </Modal>
       </div>
     </div>
   );

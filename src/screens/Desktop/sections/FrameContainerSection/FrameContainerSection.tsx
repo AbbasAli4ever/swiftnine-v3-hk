@@ -20,7 +20,7 @@ const processSteps = [
     position: "top",
   },
   {
-    number: 3,
+    number: 4,
     duration: "3-7 days",
     title: "Airwallex Multi-Currency Account",
     description:
@@ -28,7 +28,7 @@ const processSteps = [
     position: "top",
   },
   {
-    number: 4,
+    number: 5,
     duration: "5-10 days",
     title: "Ocean Payment Merchant Setup",
     description:
@@ -36,7 +36,7 @@ const processSteps = [
     position: "bottom",
   },
   {
-    number: 5,
+    number: 3,
     duration: "2-5 days",
     title: "PayPal HK Verified Account",
     description:
@@ -197,11 +197,11 @@ export const FrameContainerSection = (): JSX.Element => {
                   </div>
                 </div>
 
-                <img
+                {/* <img
                   className="absolute top-[190px] left-[-439px] w-[850px] h-[362px]"
                   alt="Background decoration"
                   src="/rectangle-13.svg"
-                />
+                /> */}
 
                 {/* <img
                   className="absolute top-[-4148px] left-[-1156px] w-[297px] h-[829px]"
@@ -320,7 +320,7 @@ export const FrameContainerSection = (): JSX.Element => {
               }
            className="relative inline-flex items-center justify-center gap-2 px-6 sm:px-8 md:px-12 lg:px-[54px] py-2.5 sm:py-3 bg-[#6d05fe] rounded-lg sm:rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe]/90 w-full sm:w-auto max-w-full">
             <div className="hidden sm:block absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px]" />
-            <span className="relative [font-family:'Figtree',Helvetica] font-semibold text-white text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 text-center">
+            <span className="relative [font-family:'Figtree',Helvetica] font-medium  text-white text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 text-center">
               Start Your Hong Kong PSP Setup
             </span>
           </Button>

@@ -46,7 +46,7 @@ const benefits = [
 
 export const SpecialistServicesSection = (): JSX.Element => {
   return (
-    <section className="flex flex-col lg:flex-row w-full max-w-[1440px] mx-4 sm:mx-6 md:mx-8 lg:mx-auto items-start justify-center gap-8 sm:gap-12 md:gap-16 lg:gap-[106px] px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[101px] py-8 sm:py-12 lg:py-0 relative">
+    <section className="flex flex-col lg:flex-row w-full max-w-[1440px]  sm:mx-6 md:mx-8 lg:mx-auto items-start justify-center gap-8 sm:gap-12 md:gap-16 lg:gap-[106px] px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[101px] py-8 sm:py-12 lg:py-0 relative">
       <div className="inline-flex flex-col items-start gap-8 sm:gap-10 md:gap-12 lg:gap-[57px] relative flex-[0_0_auto] w-full lg:w-auto">
         <div className="inline-flex flex-col items-start gap-4 sm:gap-5 relative flex-[0_0_auto] w-full">
           <h2 className="relative w-full lg:w-fit mt-[-1.00px] bg-[radial-gradient(27.97%_37.54%_at_48.78%_12.9%,#B171FF_0%,#FFF_100%)] bg-clip-text text-transparent[-webkit-text-fill-color:transparent] [text-fill-color:transparent]  [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Inter',Helvetica] font-normal text-transparent text-[32px] sm:text-[40px] md:text-[48px] lg:text-[56px] tracking-[0.56px] leading-[38px] sm:leading-[48px] md:leading-[58px] lg:leading-[67.2px]">
@@ -200,7 +200,7 @@ export const SpecialistServicesSection = (): JSX.Element => {
               }
                 className="w-full h-11 sm:h-12 md:h-[50px] rounded-full sm:rounded-[96.88px] shadow-[0px_0.97px_1.94px_#0d0d120f] bg-[linear-gradient(0deg,rgba(109,5,254,1)_0%,rgba(109,5,254,1)_100%)] hover:bg-[linear-gradient(0deg,rgba(109,5,254,0.9)_0%,rgba(109,5,254,0.9)_100%)] border-0 relative overflow-hidden">
                   <div className="hidden sm:block absolute top-[37px] left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
-                  <span className="[font-family:'Figtree',Helvetica] font-semibold text-[#ffffff] text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 relative px-2">
+                  <span className="[font-family:'Figtree',Helvetica] font-medium  text-[#ffffff] text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 relative px-2">
                     Start Your Hong Kong PSP Setup
                   </span>
                 </Button>
