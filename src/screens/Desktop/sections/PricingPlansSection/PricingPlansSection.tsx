@@ -11,8 +11,8 @@ const pricingPlans = [
     badge: "HK Company + Airwallex Only",
     features: [
       "Full company registration",
-      "Airwallex business account",
-      "Basic payment processing", 
+      "Airwallex banking account",
+      
     ],
     investment: {
       own: "€1,800",

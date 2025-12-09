@@ -61,7 +61,7 @@ export const FrameContainerSection = (): JSX.Element => {
             <h2 className="items-center justify-center w-full [font-family:'Inter',Helvetica]  font-bold text-[26px] leading-[34px] text-transparent  sm:text-[36px] md:text-[42px] lg:text-[48px] xl:text-[56px] text-center tracking-[-1.45px] sm:leading-[42px] md:leading-[50px] lg:leading-[58px] xl:leading-[64.9px] px-2">
               <span className="tracking-[-0.81px] bg-gradient-to-r  from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text text-transparent ">
                 We Take You From Zero to a
-                <br className="hidden sm:block" />
+                <br />
                 Fully{" "}
               </span>
               <span className="[font-family:'Jomolhari'] text-zinc-50 tracking-[-0.81px]">

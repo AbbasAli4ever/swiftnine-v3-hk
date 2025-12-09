@@ -74,7 +74,7 @@ export const HeroBannerSection = (): JSX.Element => {
   return (
     <section className="flex flex-col w-full items-center gap-4 sm:gap-5 md:gap-[22px] px-4 sm:px-6 md:px-8 lg:px-0 py-8 sm:py-12 md:py-16 relative">
       <img
-        className="absolute mt-[-200px] lg:top-0 left-0 w-full h-full sm:h-[600px] md:h-[800px] lg:h-[1054px] object-cover"
+        className="absolute mt-[-290px] lg:top-[100px] left-0 w-full h-full sm:h-[600px] md:h-[800px] lg:h-[1054px] object-none"
         alt="Light"
         src="/light-1.png"
       />
@@ -83,6 +83,7 @@ export const HeroBannerSection = (): JSX.Element => {
         ref={illustrationRef}
         className="relative w-full max-w-[400px] sm:max-w-[600px] md:max-w-[900px]  lg:max-w-[1200px] xl:max-w-[1400px] h-[180px] lg:h-[100%] object-contain mx-auto"
         alt="Illustration"
+      
         src="/nillus.svg"
       />
 

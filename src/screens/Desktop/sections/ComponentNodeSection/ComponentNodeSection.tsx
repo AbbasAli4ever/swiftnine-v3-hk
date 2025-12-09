@@ -89,7 +89,7 @@ export const ComponentNodeSection = (): JSX.Element => {
         <div className="flex flex-col items-center w-full">
           <h2 className="[font-family:'Inter',Helvetica]  font-bold text-[26px] leading-[34px] sm:leading-[42px] md:leading-[50px] lg:leading-[58px] xl:leading-[64.9px] lg:text-[56px] text-center tracking-[-1.45px] ">
             <span className=" bg-gradient-to-r from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text text-transparent tracking-[-0.81px]">
-              We Take You From Zero to a<br />
+              We Take You From Zero to a <br />
               Fully{" "}
             </span>
             <span className="[font-family:'Jomolhari'] text-zinc-50 tracking-[-0.81px]">
@@ -117,7 +117,7 @@ export const ComponentNodeSection = (): JSX.Element => {
             disableOnInteraction: false,
             pauseOnMouseEnter: false
           }}
-          speed={7000}
+          speed={9000}
           freeMode={true}
           spaceBetween={20}
           slidesPerView={1}

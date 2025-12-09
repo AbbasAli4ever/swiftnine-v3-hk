@@ -16,16 +16,41 @@ import { TestimonialsSection } from "./sections/TestimonialsSection";
 import { UserExperienceSection } from "./sections/UserExperienceSection";
 import AlertBar from "../../components/AlertBar";
 import { Modal } from "../../components/ui/Modal";
+import { gsap } from "gsap";
 
-const timerSegments = [
-  { value: "04d", className: "w-[32.7px]" },
-  { value: "11h", className: "w-[32.47px]" },
-  { value: "38m", className: "flex-1" },
-  { value: "54s", className: "w-[31.01px]" },
-];
+// const timerSegments = [
+//   { value: "04d", className: "w-[32.7px]" },
+//   { value: "11h", className: "w-[32.47px]" },
+//   { value: "38m", className: "flex-1" },
+//   { value: "54s", className: "w-[31.01px]" },
+// ];
 
 export const Desktop = (): JSX.Element => {
   const [showCalendly, setShowCalendly] = useState(false);
+    useEffect(() => {
+    const bounce = () => {
+      gsap.fromTo(
+        ".whatsapp-float",
+        { y: 0 },
+        {
+          y: -60,
+          duration: 0.1,
+          ease: "power1.out",
+          yoyo: true,
+          repeat: 3,
+        }
+      );
+    };
+
+    const timeout = setTimeout(bounce, 3000);
+    const interval = setInterval(bounce, 8000);
+
+    return () => {
+      clearTimeout(timeout);
+      clearInterval(interval);
+    };
+  }, []);
+
   return (
     <div className="relative w-full overflow-hidden bg-black">
       {/* <img
@@ -54,7 +79,7 @@ export const Desktop = (): JSX.Element => {
           {/* Buttons - horizontal on all screens */}
           <div className="flex items-center gap-1 sm:gap-4">
             {/* WhatsApp Button */}
-            <button
+            {/* <button
               onClick={() =>
                 window.open(
                   "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
@@ -74,12 +99,12 @@ export const Desktop = (): JSX.Element => {
                 Let’s Chat
               </span>
 
-              {/* Glow effect */}
+        
               <div
                 className="absolute top-2 left-[-3.5rem] w-[80px] h-[60px] sm:w-[98px] sm:h-[70px]
                             rounded-[49px/35px] bg-[#d9d9d9] blur-[24px] sm:blur-[27px]"
               />
-            </button>
+            </button> */}
 
             {/* Schedule Meeting Button */}
             <button
@@ -133,7 +158,29 @@ export const Desktop = (): JSX.Element => {
             className="rounded-b-xl"
           ></iframe>
         </Modal>
+
       </div>
+       {/* Floating WhatsApp Button */}
+      <a
+        href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={() =>
+          window.open(
+                  "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                  "_blank"
+                )
+        }
+        className="whatsapp-float fixed bottom-5 right-5 sm:bottom-8 sm:right-8 text-white rounded-full shadow-lg transition-all duration-300 z-[1000] flex items-center justify-center"
+      >
+        <img
+          src="/public/whatsapP.webp"
+          alt="WhatsApp"
+          className="w-12 h-12 sm:w-20 sm:h-20"
+          width={100}
+          height={100}
+        />
+      </a>
     </div>
   );
 };
