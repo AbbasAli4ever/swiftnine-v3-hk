@@ -174,7 +174,7 @@ export const Desktop = (): JSX.Element => {
         className="whatsapp-float fixed bottom-5 right-5 sm:bottom-8 sm:right-8 text-white rounded-full shadow-lg transition-all duration-300 z-[1000] flex items-center justify-center"
       >
         <img
-          src="/public/whatsapP.webp"
+          src="whatsapP.webp"
           alt="WhatsApp"
           className="w-12 h-12 sm:w-20 sm:h-20"
           width={100}
