@@ -3,28 +3,28 @@ import React from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
 
-const riskCards = [
-  {
-    id: 1,
-    type: "revenue",
-    title: "Scaling triggers\nhidden risk flags",
-    description: "Even just $1k/day can cause instant reviews & freezes",
-  },
-  {
-    id: 2,
-    type: "stripe",
-    title: "Stripe lock your money\nwithout warning",
-    description:
-      "Even for legit transactions, Stripe can\nhold your funds 120–180+ days without\nclear updates",
-  },
-  {
-    id: 3,
-    type: "shopify",
-    title: "They always side with the buyer",
-    description:
-      "They refund clients without asking, leaving you to absorb the loss—even for legitimate sales.",
-  },
-];
+// const riskCards = [
+//   {
+//     id: 1,
+//     type: "revenue",
+//     title: "Scaling triggers\nhidden risk flags",
+//     description: "Even just $1k/day can cause instant reviews & freezes",
+//   },
+//   {
+//     id: 2,
+//     type: "stripe",
+//     title: "Stripe lock your money\nwithout warning",
+//     description:
+//       "Even for legit transactions, Stripe can\nhold your funds 120–180+ days without\nclear updates",
+//   },
+//   {
+//     id: 3,
+//     type: "shopify",
+//     title: "They always side with the buyer",
+//     description:
+//       "They refund clients without asking, leaving you to absorb the loss—even for legitimate sales.",
+//   },
+// ];
 
 export const UserExperienceSection = (): JSX.Element => {
   return (
@@ -47,14 +47,14 @@ export const UserExperienceSection = (): JSX.Element => {
             </span>
           </Badge>
 
-          <h2 className="w-full max-w-[1002px] px-2 sm:px-4 [font-family:'Inter',Helvetica] font-normal text-transparent text-[24px] sm:text-[28px] md:text-[36px] lg:text-[42px] xl:text-[48px] 2xl:text-[56px] text-center tracking-[0] leading-[28px] sm:leading-[34px] md:leading-[42px] lg:leading-[48px] xl:leading-[54px] 2xl:leading-[61.6px]">
+          <h2 className="w-full max-w-[1002px] px-2 sm:px-4 [font-family:'Inter',Helvetica]  text-transparent font-bold text-[26px] sm:text-[28px] md:text-[36px] lg:text-[42px] xl:text-[48px] 2xl:text-[56px] text-center tracking-[0] leading-[34px] sm:leading-[34px] md:leading-[42px] lg:leading-[48px] xl:leading-[54px] 2xl:leading-[61.6px]">
             <span className="bg-gradient-to-r from-[rgba(208,50,50,1)] to-[rgba(255,255,255,1)] bg-clip-text">
               Why Stripe and Others
               <br />
               Keep Freezing the Dreams of
               <br />
             </span>
-            <span className="[font-family:'Jomolhari',Helvetica] text-[#d9d9d9]">
+            <span className="[font-family:'Jomolhari'] text-[#d9d9d9]">
               Independent Entrepreneurs
             </span>
           </h2>
@@ -80,20 +80,20 @@ export const UserExperienceSection = (): JSX.Element => {
                     <div className="relative w-full sm:w-[259.5px] h-auto sm:h-[167.36px]">
                       <div className="flex w-full sm:w-[259px] h-auto sm:h-[42px] items-center justify-between relative sm:absolute top-0 left-0 mb-3 sm:mb-0">
                         <div className="inline-flex flex-col items-start gap-[2.81px]">
-                          <div className="[font-family:'Inter',Helvetica] font-normal text-[#d03232] text-lg sm:text-xl md:text-2xl tracking-[0] leading-[28px] sm:leading-[33.6px] whitespace-nowrap">
+                          <div className="[font-family:'Inter',Helvetica] font-bold text-[#d03232] text-lg sm:text-xl md:text-2xl tracking-[0] leading-[28px] sm:leading-[33.6px] whitespace-nowrap">
                             $28,890.10
                           </div>
                           <div className="[font-family:'Figtree',Helvetica] text-neutral-50 text-xs sm:text-sm leading-[16px] sm:leading-[19.6px] font-medium tracking-[0] whitespace-nowrap">
                             Monthly Revenue
                           </div>
                         </div>
-                        <img
+                        {/* <img
                           className="relative w-8 h-8 sm:w-auto sm:h-auto"
                           alt="Value"
                           src="/value.svg"
-                        />
+                        /> */}
                       </div>
-
+{/* 
                       <div className="hidden sm:block">
                         <div className="absolute top-[117px] left-px w-[26px] h-[50px] flex items-end justify-center rounded-[5.62px] overflow-hidden border-[0.35px] border-solid border-[#ffffff1f] backdrop-blur-[12.39px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(12.39px)_brightness(100%)]">
                           <div className="w-[27.41px] h-[27.41px] bg-[#ffffff0f] rounded-[5.62px] backdrop-blur-[7.03px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(7.03px)_brightness(100%)]" />
@@ -155,16 +155,24 @@ export const UserExperienceSection = (): JSX.Element => {
                           alt="Pointer"
                           src="/pointer.png"
                         />
-                      </div>
+                      </div> */}
+<div className="relative w-full flex justify-center">
+  <img
+    src="/bars.png"
+    alt="Bars"
+    className="
+      w-full
+      max-w-[320px]
+      sm:max-w-[480px]
+      md:max-w-[600px]
+      h-auto
+      lg:mt-10 
+      mt-0
+    "
+  />
+</div>
 
-                      {/* Mobile status badge */}
-                      <div className="sm:hidden flex justify-center mt-2">
-                        <div className="inline-flex items-center px-3 py-1.5 bg-[#d03232] rounded-full">
-                          <span className="[font-family:'Inter',Helvetica] text-white text-xs font-medium">
-                            Under Review
-                          </span>
-                        </div>
-                      </div>
+                    
                     </div>
                   </div>
                 </div>
@@ -205,8 +213,8 @@ export const UserExperienceSection = (): JSX.Element => {
                       />
                     </div>
                     <div className="flex flex-col items-start gap-2 sm:gap-[9px] w-full">
-                      <div className="flex flex-col items-start justify-center gap-2 sm:gap-[11.25px] w-full">
-                        <div className="[font-family:'Open_Sans',Helvetica] font-semibold text-[#d03232] text-xl sm:text-[24.8px] text-center tracking-[0] leading-[24px] sm:leading-[27.2px] whitespace-nowrap">
+                      <div className="flex flex-col items-start justify-center gap-1 sm:gap-[11.25px] w-full">
+                        <div className="[font-family:'Open_Sans',Helvetica] font-semibold text-[#d03232] text-[19px] sm:text-[24.8px] text-center tracking-[0] leading-[24px] sm:leading-[27.2px] whitespace-nowrap">
                           $547,39
                         </div>
                         <div className="[font-family:'Open_Sans',Helvetica] text-sm sm:text-[15.8px] text-center leading-[16px] sm:leading-[17.3px] whitespace-nowrap font-normal text-white tracking-[0]">
@@ -267,7 +275,7 @@ export const UserExperienceSection = (): JSX.Element => {
                 </div>
               </div>
 
-              <div className="relative lg:absolute w-full sm:w-[337px] lg:max-w-[337px] max-w-[100%] h-auto sm:h-[188px] gap-4 sm:gap-[19.8px] p-4 sm:pl-[22.27px] sm:pr-[101.45px] sm:py-[19.8px] lg:top-10 lg:left-[674px] rounded-[14.85px] border-[1.72px] border-solid flex flex-col items-start bg-[#8989890d] border-[#ffffff0a] order-1 lg:order-2">
+              <div className="relative lg:absolute w-full sm:w-[337px] lg:max-w-[337px] max-w-[100%] h-auto sm:h-[188px] gap-3 sm:gap-[19.8px] p-4 sm:pl-[22.27px] sm:pr-[101.45px] sm:py-[19.8px] lg:top-10 lg:left-[674px] rounded-[14.85px] border-[1.72px] border-solid flex flex-col items-start bg-[#8989890d] border-[#ffffff0a] order-1 lg:order-2">
                 <div className="inline-flex items-center gap-[9.9px]">
                   <img
                     className="w-14 h-14 sm:w-[69.56px] sm:h-[69.56px] rounded-[18px] object-cover"
@@ -276,8 +284,8 @@ export const UserExperienceSection = (): JSX.Element => {
                   />
                 </div>
                 <div className="flex flex-col items-start gap-[5.9px] w-full">
-                  <div className="flex flex-col items-start justify-center gap-2 sm:gap-[8.37px] w-full">
-                    <div className="[font-family:'Open_Sans',Helvetica] font-semibold text-[#d03232] text-2xl sm:text-[28px] md:text-[32px] text-center tracking-[0] leading-[28px] sm:leading-[32px] md:leading-[35.2px] whitespace-nowrap">
+                  <div className="flex flex-col items-start justify-center gap-1 sm:gap-[8.37px] w-full">
+                    <div className="[font-family:'Open_Sans',Helvetica] font-semibold text-[#d03232] text-[19px] sm:text-[24.8px] text-center tracking-[0] leading-[28px] sm:leading-[32px] md:leading-[35.2px] whitespace-nowrap">
                       $245,27
                     </div>
                     <div className="[font-family:'Open_Sans',Helvetica] font-normal text-white text-sm sm:text-base text-center tracking-[0] leading-[16px] sm:leading-[17.6px] whitespace-nowrap">

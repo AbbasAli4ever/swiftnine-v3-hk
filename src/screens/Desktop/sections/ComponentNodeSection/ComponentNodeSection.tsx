@@ -87,15 +87,15 @@ export const ComponentNodeSection = (): JSX.Element => {
       {/* Heading */}
       <div className="flex flex-col w-full max-w-[1315px]  gap-[19.31px]">
         <div className="flex flex-col items-center w-full">
-          <h1 className="[font-family:'Inter',Helvetica] font-medium text-[56px] text-center tracking-[-1.45px] leading-[64.9px]">
+          <h2 className="[font-family:'Inter',Helvetica]  font-bold text-[26px] leading-[34px] sm:leading-[42px] md:leading-[50px] lg:leading-[58px] xl:leading-[64.9px] lg:text-[56px] text-center tracking-[-1.45px] ">
             <span className=" bg-gradient-to-r from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text text-transparent tracking-[-0.81px]">
               We Take You From Zero to a<br />
               Fully{" "}
             </span>
-            <span className="[font-family:'Jomolhari',Helvetica] text-zinc-50 tracking-[-0.81px]">
+            <span className="[font-family:'Jomolhari'] text-zinc-50 tracking-[-0.81px]">
               Activated Hong Kong PSP
             </span>
-          </h1>
+          </h2>
         </div>
         <p className="max-w-[840px] mx-auto flex flex-col items-center  [font-family:'Segoe_UI_Symbol-Regular',Helvetica] font-normal text-zinc-400 text-xl text-center tracking-[0] leading-6">
           A Hong Kong PSP setup is a compliance maze... strict rules, banking
@@ -103,7 +103,7 @@ export const ComponentNodeSection = (): JSX.Element => {
         </p>
       </div>
 
-      <h2 className="text-[40px] font-medium bg-[linear-gradient(138deg,rgba(151,103,228,1)_0%,rgba(109,5,254,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent]">
+      <h2 className="text-[26px] mx-10 font-medium bg-[linear-gradient(138deg,rgba(151,103,228,1)_0%,rgba(109,5,254,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent]">
         Our Onboarding Team
       </h2>
 

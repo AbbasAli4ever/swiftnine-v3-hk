@@ -122,15 +122,15 @@ export const MainContentSection = (): JSX.Element => {
       <div className="flex flex-col items-start w-full max-w-[1440px] px-4 md:px-6 lg:px-8">
         <div className="flex flex-col items-start gap-8 md:gap-12 lg:gap-[69px] pt-6 md:pt-8 lg:pt-[45.06px] pb-0 px-4 md:px-8 lg:px-16 xl:px-[149.26px] w-full">
           <header className="flex flex-col items-center gap-3 md:gap-4 lg:gap-[5px] w-full">
-            <h1 className="w-full max-w-[990px] mt-[-1.00px]  bg-gradient-to-r from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text  [font-family:'Inter',Helvetica] text-transparent text-3xl md:text-4xl lg:text-5xl xl:text-[56px] text-center leading-tight md:leading-snug lg:leading-[67.5px] font-normal tracking-[0] px-4">
+            <h2 className="font-bold text-[26px] leading-[34px]  w-full max-w-[990px] mt-[-1.00px]  bg-gradient-to-r from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text  [font-family:'Inter',Helvetica] text-transparent text-3xl md:text-4xl lg:text-5xl xl:text-[56px] text-center md:leading-snug lg:leading-[67.5px]  tracking-[0] px-4">
               <span className="">Complete </span>
-              <span className="[font-family:'Jomolhari',Helvetica] ">
+              <span className="[font-family:'Jomolhari'] ">
                 Hong Kong Payment{" "}
               </span>
               <span className="">
                 Service Provider Guide 2025
               </span>
-            </h1>
+            </h2>
             <p className="w-full">
               <span className="block w-full max-w-[835px] mx-auto [font-family:'Arial-Regular',Helvetica] font-normal text-zinc-400 text-sm md:text-base lg:text-[16.9px] text-center tracking-[0] leading-relaxed md:leading-[26.3px] px-4">
                 Professional insight into Hong Kong PSPs, payment regulations,
@@ -337,73 +337,49 @@ export const MainContentSection = (): JSX.Element => {
           src="/bluebg.png"
         />
 
-        <div className="relative flex flex-col items-center gap-4 mx-auto px-4 py-[143px]">
-          <h1 className="max-w-[755px] text-center font-bold text-[56px] leading-[70.1px] tracking-[0] [font-family:'Roboto',Helvetica] bg-[linear-gradient(180deg,rgba(255,255,255,1)_22%,rgba(255,255,255,0.7)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent]">
+        <div className="relative flex flex-col items-center gap-4 mx-auto px-0 lg:px-4  py-[70px] lg:py-[143px]">
+          <h2 className="font-bold text-[26px] sm:text-[56px]  leading-[34px] max-w-[755px] text-center sm:leading-[48px] md:leading-[58px] lg:leading-[67.2px] tracking-[0] [font-family:'Roboto',Helvetica] bg-[linear-gradient(180deg,rgba(255,255,255,1)_22%,rgba(255,255,255,0.7)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent]">
             Don&#39;t Let Payment Processors
             <br />
             Destroy Your Business
-          </h1>
+          </h2>
 
-          <p className="max-w-[591px] text-center text-[18px] lg:text-[26px] leading-8  [font-family:'Roboto',Helvetica]">
+          <p className="max-w-[591px] text-center text-[18px] lg:text-[26px]  [font-family:'Roboto',Helvetica]">
             <span className="text-[#9b96b0]">
               One setup with us prevents all the nightmares.{" "}
             </span>
             <span className=" text-[#ffffff]">
-              Join 1,000+ successful eCommerce entrepreneurs who chose
+              Join 2500+ successful eCommerce entrepreneurs who chose
               protection.
             </span>
           </p>
 
-          <div className="flex flex-col items-center gap-3 mt-8">
-            <div className="flex flex-col sm:flex-row gap-3">
-              <Button
-                onClick={() => {
-                  // ✅ Google Analytics event (if gtag is available)
-                  if (typeof window !== "undefined" && (window as any).gtag) {
-                    (window as any).gtag("event", "contact_button_click", {
-                      event_category: "engagement",
-                      event_label: "Claim HK Company",
-                    });
-                  }
+          <div className="flex flex-col items-center gap-3 mt-1 lg:mt-8">
+            <div className="flex w-auto flex-col sm:flex-row items-center justify-center mx-auto lg:w-full gap-3">
+            <Button
+            
+              onClick={() =>
+                window.open(
+                  "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                  "_blank"
+                )
+              }
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-3 sm:px-3.5 py-2.5 sm:py-2 bg-[#6d05fe] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe] relative">
+              {/* <div className="absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px]" /> */}
+              <span className="relative [font-family:'Figtree',Helvetica] font-bold  text-[#ffffff] text-sm sm:text-base tracking-[-0.32px] leading-6 sm:leading-7">
+                TALK TO A SPECIALIST NOW!
+              </span>
+            </Button>
 
-                  // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
-                  if (typeof window !== "undefined" && (window as any).fbq) {
-                    (window as any).fbq("track", "Contact");
-                  }
-
-                  // ✅ Open WhatsApp link in a new tab
-                  window.open(
-                    "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
-                    "_blank"
-                  );
-                }}
-                className="h-auto px-6 py-3 bg-[#6d05fe] hover:bg-[#6d05fe]/90 rounded-xl
-             shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
-             inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3]
-             backdrop-blur-[6px] backdrop-brightness-[100%]
-             [-webkit-backdrop-filter:blur(6px)_brightness(100%)]
-             relative overflow-hidden"
-              >
-                <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
-                <span className="relative font-medium text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
-                  talk to a specialist now !
-                </span>
-              </Button>
-              <Button
-                onClick={() => setShowCalendly(true)}
-                className="h-auto px-6 py-3 bg-black  rounded-xl
-             shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,
-             inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3]
-             backdrop-blur-[6px] backdrop-brightness-[100%]
-             [-webkit-backdrop-filter:blur(6px)_brightness(100%)]
-             relative overflow-hidden border border-white "
-              >
-                <div className="absolute top-10 left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
-                <span className="relative font-medium text-base uppercase leading-7 tracking-[-0.32px] text-[#ffffff] [font-family:'Figtree',Helvetica]">
-                  book a free consultation!
-                </span>
-              </Button>
-            </div>
+            <Button 
+              onClick={() => setShowCalendly(true)}
+              className="w-auto sm:w-auto inline-flex  items-center justify-center gap-2 px-3 sm:px-3.5 py-2.5 sm:py-2 bg-[#212121] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#212121] relative">
+              {/* <div className="absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px]" /> */}
+              <span className="relative [font-family:'Figtree',Helvetica] font-bold  text-[#ffffff] text-sm sm:text-base tracking-[-0.32px] leading-6 sm:leading-7">
+                BOOK A FREE CONSULTATION!
+              </span>
+            </Button>
+          </div>
 
             <p className="font-normal text-sm leading-5 tracking-[0] text-zinc-400 text-center [font-family:'Figtree',Helvetica]">
               ⚡ 100% Money-Back Guarantee

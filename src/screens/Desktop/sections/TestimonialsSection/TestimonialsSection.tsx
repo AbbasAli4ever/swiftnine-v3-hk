@@ -26,7 +26,7 @@ export const TestimonialsSection = (): JSX.Element => {
   return (
     <section className="flex flex-col lg:flex-row items-start lg:items-start w-full max-w-[1400px] mx-auto justify-between gap-6 sm:gap-8 md:gap-10 lg:gap-5 pt-10 sm:pt-14 md:pt-16 lg:pt-20 pb-8 sm:pb-10 md:pb-12 lg:pb-[50px] px-4 sm:px-6 md:px-12 lg:px-20 xl:px-[100px] rounded-[20px] sm:rounded-[30px] lg:rounded-[40px] overflow-hidden">
       <div className="inline-flex items-center gap-2.5 px-0 py-3 relative flex-[0_0_auto] rounded-[99px]">
-        <h2 className="relative w-fit mt-[-1.00px] bg-[radial-gradient(27.97%_37.54%_at_48.78%_12.9%,#B171FF_0%,#FFF_100%)] bg-clip-text [font-family:'Inter',Helvetica] font-normal text-transparent text-[36px] sm:text-[42px] md:text-[48px] lg:text-[52px] xl:text-[56px] tracking-[-1.2px] sm:tracking-[-1.4px] md:tracking-[-1.56px] lg:tracking-[-1.68px] leading-[42px] sm:leading-[48px] md:leading-[54px] lg:leading-[57.2px] xl:leading-[61.6px]">
+        <h2 className="relative w-fit mt-[-1.00px] bg-[radial-gradient(27.97%_37.54%_at_48.78%_12.9%,#B171FF_0%,#FFF_100%)] bg-clip-text [font-family:'Inter',Helvetica] font-bold text-transparent text-[26px] sm:text-[42px] md:text-[48px] lg:text-[52px] xl:text-[56px] tracking-[-1.2px] sm:tracking-[-1.4px] md:tracking-[-1.56px] lg:tracking-[-1.68px] leading-[34px] sm:leading-[48px] md:leading-[54px] lg:leading-[57.2px] xl:leading-[61.6px]">
           OUR
           <br />
           IMPACT
@@ -45,11 +45,11 @@ export const TestimonialsSection = (): JSX.Element => {
               </div>
 
               <div className="flex flex-col items-start gap-2 sm:gap-3 relative self-stretch w-full flex-[0_0_auto]">
-                <div className="relative self-stretch mt-[-1.00px] [font-family:'Inter',Helvetica] font-medium text-[#ffffff] text-lg sm:text-xl md:text-xl lg:text-2xl tracking-[-0.6px] sm:tracking-[-0.66px] md:tracking-[-0.7px] lg:tracking-[-0.72px] leading-[22px] sm:leading-[24px] md:leading-[25px] lg:leading-[26.4px]">
+                <div className="relative self-stretch mt-[-1.00px] [font-family:'Inter',Helvetica] font-medium text-[#ffffff] text-[19px] sm:text-xl md:text-xl lg:text-2xl tracking-[-0.6px] sm:tracking-[-0.66px] md:tracking-[-0.7px] lg:tracking-[-0.72px] leading-[22px] sm:leading-[24px] md:leading-[25px] lg:leading-[26.4px]">
                   {item.title}
                 </div>
 
-                <p className="relative self-stretch opacity-80 [font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-xs sm:text-sm tracking-[-0.36px] sm:tracking-[-0.42px] leading-[18px] sm:leading-5">
+                <p className="relative self-stretch opacity-80 [font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[14.5px]  sm:text-sm tracking-[-0.36px] sm:tracking-[-0.42px] leading-[18px] sm:leading-5">
                   {item.description}
                 </p>
               </div>

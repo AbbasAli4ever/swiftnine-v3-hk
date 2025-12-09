@@ -3,7 +3,7 @@ import { MailIcon, MapPin, PhoneIcon } from "lucide-react";
 
 
 const achievements = [
-  "1,000+ Successful Setups",
+  "2500+ Successful Setups",
   "€100M+ Processed Monthly",
   "4 Years of Excellence",
   "24/7 Support Guarantee",

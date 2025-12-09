@@ -129,15 +129,20 @@ export const GeneralSection = (): JSX.Element => {
       {/* ====================== HEADING ====================== */}
       <div className="relative w-full max-w-[1440px] text-center">
         <Badge className="bg-[#100e15] mb-4 mx-auto flex justify-center w-fit rounded-[32px] border border-solid border-[#4c2f8c] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] px-[15px] py-[5px]">
-          <span className="font-medium text-[#ffffff66] text-sm">
+          <span className="font-medium text-[#ffff] text-sm">
             Wall of love
           </span>
         </Badge>
 
-        <h2 className="text-4xl sm:text-[56px] leading-[60px] font-medium text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
+        <h2 className="font-bold text-[26px] leading-[34px]  sm:text-[56px] sm:leading-[48px] md:leading-[58px] lg:leading-[67.2px] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)]">
           Our Clients Come
           <br />
-          First, Always
+          First, {" "}
+          
+         
+              <span className="[font-family:'Jomolhari']">
+                Always
+              </span> 
         </h2>
 
         <p className="text-[#efedfdb2] mt-4 text-[14px] sm:text-base max-w-[600px] mx-auto">

@@ -90,15 +90,19 @@ export const FrequentlyAskedQuestionsSection = (): JSX.Element => {
           variant="outline"
           className="inline-flex items-center px-[15px] py-[5px] bg-[#ffffff01] rounded-[32px] border-[#4c2f8c] shadow-[inset_0px_-7px_11px_#a48fff1f] backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)]"
         >
-          <span className="[font-family:'Inter',Helvetica] font-medium text-[#ffffff66] text-xs sm:text-sm tracking-[0] leading-5">
+          <span className="[font-family:'Inter',Helvetica] font-medium text-[#ffff] text-xs sm:text-sm tracking-[0] leading-5">
             FAQ
           </span>
         </Badge>
 
-        <h2 className="bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] bg-clip-text text-transparent [font-family:'Inter',Helvetica] font-normal text-3xl sm:text-4xl md:text-5xl lg:text-[56px] text-center tracking-[-1.68px] leading-tight md:leading-[56px] px-4">
+        <h2 className="font-bold text-[26px] sm:text-[56px]  leading-[34px]  bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] bg-clip-text text-transparent [font-family:'Inter',Helvetica] text-3xl sm:text-4xl md:text-5xl lg:text-[56px] text-center tracking-[-1.68px]  sm:leading-[48px] md:leading-[58px] lg:leading-[67.2px] px-4">
           <span className="tracking-[-0.94px]">Your Burning </span>
           <span className="[font-family:'Jomolhari',Helvetica] tracking-[-0.94px]">
-            Questions, Answered:
+            Questions,  {" "}
+
+              <span className="[font-family:'Jomolhari']">
+                Answered:
+              </span> 
           </span>
         </h2>
 

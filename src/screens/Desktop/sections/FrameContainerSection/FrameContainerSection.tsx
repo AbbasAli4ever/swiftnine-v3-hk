@@ -20,6 +20,14 @@ const processSteps = [
     position: "top",
   },
   {
+    number: 3,
+    duration: "2-5 days",
+    title: "PayPal HK Verified Account",
+    description:
+      "We complete PayPal Hong Kong setup with proper verification and insider approval tactics, giving you access to PayPal's global payment network from Hong Kong.",
+    position: "bottom",
+  },
+  {
     number: 4,
     duration: "3-7 days",
     title: "Airwallex Multi-Currency Account",
@@ -33,14 +41,6 @@ const processSteps = [
     title: "Ocean Payment Merchant Setup",
     description:
       "We activate your Ocean Payment merchant account with insider knowledge of their approval process, ensuring smooth underwriting and rapid account activation.",
-    position: "bottom",
-  },
-  {
-    number: 3,
-    duration: "2-5 days",
-    title: "PayPal HK Verified Account",
-    description:
-      "We complete PayPal Hong Kong setup with proper verification and insider approval tactics, giving you access to PayPal's global payment network from Hong Kong.",
     position: "bottom",
   },
 ];
@@ -58,13 +58,13 @@ export const FrameContainerSection = (): JSX.Element => {
       <div className="flex flex-col items-center gap-6 sm:gap-8 md:gap-10 w-full max-w-[1343px] px-4 sm:px-6 md:px-8">
         <header className="flex flex-col items-start gap-4 sm:gap-5 md:gap-[19.31px] w-full">
           <div className="flex flex-col items-center w-full">
-            <h2 className="items-center justify-center w-full [font-family:'Inter',Helvetica] font-normal text-transparent text-[28px] sm:text-[36px] md:text-[42px] lg:text-[48px] xl:text-[56px] text-center tracking-[-1.45px] leading-[34px] sm:leading-[42px] md:leading-[50px] lg:leading-[58px] xl:leading-[64.9px] px-2">
-              <span className="tracking-[-0.81px] bg-gradient-to-r from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text text-transparent ">
+            <h2 className="items-center justify-center w-full [font-family:'Inter',Helvetica]  font-bold text-[26px] leading-[34px] text-transparent  sm:text-[36px] md:text-[42px] lg:text-[48px] xl:text-[56px] text-center tracking-[-1.45px] sm:leading-[42px] md:leading-[50px] lg:leading-[58px] xl:leading-[64.9px] px-2">
+              <span className="tracking-[-0.81px] bg-gradient-to-r  from-[rgba(146,67,255,1)] to-[rgba(255,255,255,1)] bg-clip-text text-transparent ">
                 We Take You From Zero to a
                 <br className="hidden sm:block" />
                 Fully{" "}
               </span>
-              <span className="[font-family:'Jomolhari',Helvetica] text-zinc-50 tracking-[-0.81px]">
+              <span className="[font-family:'Jomolhari'] text-zinc-50 tracking-[-0.81px]">
                 Activated Hong Kong PSP
               </span>
             </h2>
@@ -83,8 +83,8 @@ export const FrameContainerSection = (): JSX.Element => {
         <div className="flex lg:hidden flex-col w-full gap-6">
           {processSteps.map((step) => (
             <Card key={step.number} className="w-full bg-[#1d1c20] rounded-2xl border-0">
-              <CardContent className="flex flex-col items-center gap-4 p-4 sm:p-6">
-                <div className="flex items-center gap-4">
+              <CardContent className="flex flex-col items-center gap-1 lg:gap-4 p-4 sm:p-6">
+                {/* <div className="flex items-center gap-4">
                   <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-4 border-solid border-[#33234d] bg-[linear-gradient(180deg,rgba(109,5,254,1)_0%,rgba(173,115,255,1)_100%)] flex items-center justify-center flex-shrink-0">
                     <span className="[font-family:'Inter',Helvetica] font-bold text-white text-sm sm:text-base">
                       {step.number}
@@ -100,7 +100,39 @@ export const FrameContainerSection = (): JSX.Element => {
                       {step.duration}
                     </span>
                   </div>
-                </div>
+                </div> */}
+<div className="flex flex-col sm:flex-row items-center sm:items-center gap-0 sm:gap-4">
+  {/* STEP NUMBER CIRCLE */}
+  <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-4 border-solid border-[#33234d]
+    bg-[linear-gradient(180deg,rgba(109,5,254,1)_0%,rgba(173,115,255,1)_100%)]
+    flex items-center justify-center flex-shrink-0
+  ">
+    <span className="[font-family:'Inter',Helvetica] font-bold text-white text-sm sm:text-base">
+      {step.number}
+    </span>
+  </div>
+
+  {/* DURATION BADGE */}
+  <div className="relative order-2 sm:order-none">
+    <img
+      className="w-16 h-8 sm:w-20 sm:h-9"
+      alt="Duration badge"
+      src="/chatdown.svg"
+    />
+    <span className="
+      absolute
+      top-1 sm:top-1.5
+      left-2 sm:left-3
+      [font-family:'Figtree',Helvetica]
+      font-semibold
+      text-white
+      text-xs sm:text-sm
+      whitespace-nowrap
+    ">
+      {step.duration}
+    </span>
+  </div>
+</div>
 
                 <h3 className="[font-family:'Figtree',Helvetica] font-bold text-[#dfdfdf] text-base sm:text-lg text-center leading-6">
                   {step.title}
@@ -219,24 +251,26 @@ export const FrameContainerSection = (): JSX.Element => {
           </div>
 
           {processSteps.map((step, index) => {
-            const leftPositions = ["0px", "229px", "674px", "924px", "443px"];
-            const topPositions =
-              step.position === "bottom"
-                ? ["295px", "", "", "291px", "297px"]
-                : ["", "131px", "131px", "", ""];
+      const desktopPositions = [
+  { left: "0px", top: "295px" },   // Step 1
+  { left: "229px", top: "131px" }, // Step 2
+  { left: "443px", top: "295px" }, // Step 3
+  { left: "674px", top: "131px" }, // Step 4
+  { left: "924px", top: "295px" }, // Step 5
+];
+
+
 
             return (
               <div
                 key={step.number}
                 className="absolute flex flex-col items-center gap-6"
-                style={{
-                  left: leftPositions[index],
-                  top:
-                    step.position === "bottom"
-                      ? topPositions[index]
-                      : topPositions[index],
-                  width: step.number === 5 ? "234px" : "214px",
-                }}
+            style={{
+  left: desktopPositions[index].left,
+  top: desktopPositions[index].top,
+  width: step.number === 5 ? "234px" : "214px",
+}}
+
               >
                 {step.position === "bottom" && (
                   <>
