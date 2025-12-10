@@ -117,7 +117,7 @@ export const ComponentNodeSection = (): JSX.Element => {
             disableOnInteraction: false,
             pauseOnMouseEnter: false
           }}
-          speed={9000}
+          speed={2000}
           freeMode={true}
           spaceBetween={20}
           slidesPerView={1}

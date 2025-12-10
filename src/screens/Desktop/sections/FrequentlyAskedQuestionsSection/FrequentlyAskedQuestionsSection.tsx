@@ -106,11 +106,11 @@ export const FrequentlyAskedQuestionsSection = (): JSX.Element => {
           </span>
         </h2>
 
-        <p className="max-w-[848px] [font-family:'Figtree',Helvetica] text-zinc-400 text-base sm:text-lg md:text-xl text-center tracking-[-0.40px] leading-6 md:leading-7 font-normal px-4">
+        {/* <p className="max-w-[848px] [font-family:'Figtree',Helvetica] text-zinc-400 text-base sm:text-lg md:text-xl text-center tracking-[-0.40px] leading-6 md:leading-7 font-normal px-4">
           We know Web3 security can sound like a black box. That&apos;s why
           we&apos;ve answered the most important questions so you can explore
           how Cirius keeps your finances safe, smart, and future-ready.
-        </p>
+        </p> */}
       </header>
 
       {/* Desktop & Tablet: Two columns */}
