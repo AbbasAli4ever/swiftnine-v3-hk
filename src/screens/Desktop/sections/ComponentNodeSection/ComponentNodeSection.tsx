@@ -79,7 +79,7 @@ const employeeData = [
   },
 ];
 
-export const ComponentNodeSection = (): JSX.Element => {
+export const ComponentNodeSection = () => {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
 
   return (
@@ -92,12 +92,12 @@ export const ComponentNodeSection = (): JSX.Element => {
               We Take You From Zero to a <br />
               Fully{" "}
             </span>
-            <span className="[font-family:'Jomolhari'] text-zinc-50 tracking-[-0.81px]">
+            <span className="[font-family:'Inter',Helvetica] text-zinc-50 tracking-[-0.81px]">
               Activated Hong Kong PSP
             </span>
           </h2>
         </div>
-        <p className="max-w-[840px] mx-auto flex flex-col items-center  [font-family:'Segoe_UI_Symbol-Regular',Helvetica] font-normal text-zinc-400 text-xl text-center tracking-[0] leading-6">
+        <p className="max-w-[840px] mx-auto flex flex-col items-center  [font-family:'Inter',Helvetica] font-normal text-zinc-400 text-xl text-center tracking-[0] leading-6">
           A Hong Kong PSP setup is a compliance maze... strict rules, banking
           barriers, and hidden requirements that most entrepreneurs aren't prepared for.
         </p>

@@ -79,7 +79,7 @@ const rightColumnFaqs = [
  },
 ];
 
-export const FrequentlyAskedQuestionsSection = (): JSX.Element => {
+export const FrequentlyAskedQuestionsSection = () => {
   // Combine all FAQs for mobile single column
   const allFaqs = [...leftColumnFaqs, ...rightColumnFaqs];
 
@@ -97,16 +97,16 @@ export const FrequentlyAskedQuestionsSection = (): JSX.Element => {
 
         <h2 className="font-bold text-[26px] sm:text-[56px]  leading-[34px]  bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] bg-clip-text text-transparent [font-family:'Inter',Helvetica] text-3xl sm:text-4xl md:text-5xl lg:text-[56px] text-center tracking-[-1.68px]  sm:leading-[48px] md:leading-[58px] lg:leading-[67.2px] px-4">
           <span className="tracking-[-0.94px]">Your Burning </span>
-          <span className="[font-family:'Jomolhari',Helvetica] tracking-[-0.94px]">
+          <span className="[font-family:'Inter',Helvetica] tracking-[-0.94px]">
             Questions,  {" "}
 
-              <span className="[font-family:'Jomolhari']">
+              <span className="[font-family:'Inter',Helvetica]">
                 Answered:
               </span> 
           </span>
         </h2>
 
-        {/* <p className="max-w-[848px] [font-family:'Figtree',Helvetica] text-zinc-400 text-base sm:text-lg md:text-xl text-center tracking-[-0.40px] leading-6 md:leading-7 font-normal px-4">
+        {/* <p className="max-w-[848px] [font-family:'Inter',Helvetica] text-zinc-400 text-base sm:text-lg md:text-xl text-center tracking-[-0.40px] leading-6 md:leading-7 font-normal px-4">
           We know Web3 security can sound like a black box. That&apos;s why
           we&apos;ve answered the most important questions so you can explore
           how Cirius keeps your finances safe, smart, and future-ready.

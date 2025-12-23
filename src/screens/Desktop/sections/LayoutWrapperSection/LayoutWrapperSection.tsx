@@ -8,7 +8,7 @@ const features = [
   { text: "Trusted by 7‑figure businesses" },
 ];
 
-export const LayoutWrapperSection = (): JSX.Element => {
+export const LayoutWrapperSection = () => {
   return (
     <section className="relative w-full max-w-[1200px] mx-auto bg-[#1d1c20] rounded-2xl md:rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)] py-8 md:py-12 lg:py-16 px-4 md:px-6 lg:px-8">
      
@@ -21,7 +21,7 @@ export const LayoutWrapperSection = (): JSX.Element => {
               alt="Frame"
               src="/frame.svg"
             />
-            <span className="[font-family:'Open_Sans',Helvetica] font-semibold text-green-400 text-sm md:text-base text-center tracking-[0] leading-[17.6px] whitespace-nowrap">
+            <span className="[font-family:'Inter',Helvetica] font-semibold text-green-400 text-sm md:text-base text-center tracking-[0] leading-[17.6px] whitespace-nowrap">
               Smart Strategy
             </span>
           </Badge>
@@ -46,7 +46,7 @@ export const LayoutWrapperSection = (): JSX.Element => {
               }
              className="inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3 bg-[#6d05fe] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe] relative w-full sm:w-auto max-w-full">
               <div className="absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px] hidden sm:block" />
-              <span className="relative [font-family:'Figtree',Helvetica] font-medium text-[#ffffff] text-[11px] lg:text-[17px] tracking-[-0.36px] leading-tight sm:leading-7 text-center sm:whitespace-nowrap">
+              <span className="relative [font-family:'Inter',Helvetica] font-medium text-[#ffffff] text-[11px] lg:text-[17px] tracking-[-0.36px] leading-tight sm:leading-7 text-center sm:whitespace-nowrap">
                 Escape Stripe/PayPal/Shopify Bans – Unlock a Stable PSP Setup
               </span>
             </Button>
@@ -59,10 +59,10 @@ export const LayoutWrapperSection = (): JSX.Element => {
                 variant="outline"
                 className={`h-auto md:h-10 inline-flex bg-[#29292a] items-center gap-2 px-3 md:px-4 lg:py-2 py-0 rounded-xl backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] border-0  ${index > 0 ? "md:ml-[-18px]" : ""}`}
               >
-                <span className="[font-family:'Figtree',Helvetica] font-normal text-green-400 text-sm md:text-base text-center tracking-[0] leading-6 whitespace-nowrap">
+                <span className="[font-family:'Inter',Helvetica] font-normal text-green-400 text-sm md:text-base text-center tracking-[0] leading-6 whitespace-nowrap">
                   ✓
                 </span>
-                <span className="opacity-90 [font-family:'Figtree',Helvetica] font-normal text-zinc-50 text-xs md:text-[15px] text-center tracking-[0] leading-6 whitespace-nowrap">
+                <span className="opacity-90 [font-family:'Inter',Helvetica] font-normal text-zinc-50 text-xs md:text-[15px] text-center tracking-[0] leading-6 whitespace-nowrap">
                   {feature.text}
                 </span>
               </Badge>

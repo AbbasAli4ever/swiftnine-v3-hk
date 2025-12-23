@@ -13,7 +13,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation } from "swiper/modules";
 import TestimonialCard from "../../../../components/ui/TestimonialCard";
 
-export const GeneralSection = (): JSX.Element => {
+export const GeneralSection = () => {
   const row1Ref = useRef<HTMLDivElement>(null);
   const wrapperRef = useRef<HTMLDivElement>(null);
   const swiperSectionRef = useRef<HTMLDivElement>(null);
@@ -52,8 +52,8 @@ export const GeneralSection = (): JSX.Element => {
     const swiperSection = swiperSectionRef.current;
     if (!swiperSection) return;
 
-    let showTimer: number;
-    let hideTimer: number;
+    let showTimer: ReturnType<typeof setTimeout>;
+    let hideTimer: ReturnType<typeof setTimeout>;
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -140,7 +140,7 @@ export const GeneralSection = (): JSX.Element => {
           First, {" "}
           
          
-              <span className="[font-family:'Jomolhari']">
+              <span className="[font-family:'Inter',Helvetica]">
                 Always
               </span> 
         </h2>
@@ -188,7 +188,9 @@ export const GeneralSection = (): JSX.Element => {
                 <CardContent className="relative w-full h-full p-0 rounded-[20px]">
                   {/* VIDEO */}
                   <video
-                    ref={(el) => (videoRefs.current[index] = el)}
+                    ref={(el) => {
+                      videoRefs.current[index] = el;
+                    }}
                     className="absolute inset-0 object-cover w-full h-full rounded-[20px]"
                     src={vid.video}
                     autoPlay

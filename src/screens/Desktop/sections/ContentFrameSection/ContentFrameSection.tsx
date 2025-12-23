@@ -46,10 +46,10 @@ const cryptoData = [
   },
 ];
 
-export const ContentFrameSection = (): JSX.Element => {
+export const ContentFrameSection = () => {
   return (
     <section className="flex flex-col items-center gap-16 px-[101px] py-0 w-full mx-auto max-w-[1450px]">
-      <h2 className="relative self-stretch bg-[radial-gradient(27.97%_37.54%_at_48.78%_12.9%,#B171FF_0%,#FFF_100%)] bg-clip-text text-transparent[-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Jomolhari',Helvetica] font-normal text-transparent text-[56px] text-center tracking-[0.56px] leading-[67.2px]">
+      <h2 className="relative self-stretch bg-[radial-gradient(27.97%_37.54%_at_48.78%_12.9%,#B171FF_0%,#FFF_100%)] bg-clip-text text-transparent[-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Inter',Helvetica] font-normal text-transparent text-[56px] text-center tracking-[0.56px] leading-[67.2px]">
         <span className="tracking-[0.31px]">Service</span>
         <span className="[font-family:'Inter',Helvetica] tracking-[0.31px]">
           {" "}
@@ -65,7 +65,7 @@ export const ContentFrameSection = (): JSX.Element => {
                 <CardContent className="flex flex-col h-[263px] items-start gap-6 pt-[21px] pb-px px-[21px] w-full bg-[#202023] rounded-[21px] border-[none] shadow-[0px_25px_50px_-12px_#0000001a] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[21px] before:[background:linear-gradient(144deg,rgba(255,255,255,1)_0%,rgba(153,153,153,0)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none">
                   <div className="flex items-start w-full gap-4 h-14">
                     <div className="flex flex-col w-14 h-14 items-start bg-zinc-800 rounded-[14px] overflow-hidden">
-                      <div className="w-full h-14 [background:url(..//imagewithfallback.png)_50%_50%_/_cover]" />
+                      <div className="w-full h-14 bg-zinc-700" />
                     </div>
                     <div className="flex flex-col items-start flex-1 h-12">
                       <div className="w-full h-7">
@@ -215,7 +215,7 @@ export const ContentFrameSection = (): JSX.Element => {
           <Card className="inline-flex pt-9 pb-[45px] px-[23.25px] flex-shrink-0 bg-[linear-gradient(0deg,rgba(0,0,0,0.2)_0%,rgba(0,0,0,0.2)_100%),linear-gradient(0deg,rgba(29,28,32,1)_0%,rgba(29,28,32,1)_100%)] flex-col items-start gap-[23.25px] rounded-[29.06px] overflow-hidden border-none relative">
             <div className="absolute top-[-70px] left-[-17px] w-[238px] h-[238px] rounded-[119px] blur-[82px] bg-[linear-gradient(270deg,rgba(109,5,254,0.3)_0%,rgba(151,103,228,0.3)_100%)]" />
             <CardContent className="relative z-10 inline-flex flex-col items-start gap-5 p-0">
-              <div className="w-[341.75px] h-[254px] rounded-[21px] border-[none] [background:url(..//container.png)_50%_50%_/_cover] before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[21px] before:[background:linear-gradient(144deg,rgba(255,255,255,1)_0%,rgba(153,153,153,0)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none" />
+              <div className="w-[341.75px] h-[254px] rounded-[21px] border-[none] bg-zinc-800 before:content-[''] before:absolute before:inset-0 before:p-px before:rounded-[21px] before:[background:linear-gradient(144deg,rgba(255,255,255,1)_0%,rgba(153,153,153,0)_100%)] before:[-webkit-mask:linear-gradient(#fff_0_0)_content-box,linear-gradient(#fff_0_0)] before:[-webkit-mask-composite:xor] before:[mask-composite:exclude] before:z-[1] before:pointer-events-none" />
               <h3 className="w-fit [font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-2xl tracking-[0] leading-10 whitespace-nowrap">
                 Luxury &amp; high-ticket Brands
               </h3>

@@ -26,7 +26,7 @@ import { Card, CardContent } from "../../../../components/ui/card";
 //   },
 // ];
 
-export const UserExperienceSection = (): JSX.Element => {
+export const UserExperienceSection = () => {
   return (
     <section className="relative w-full py-8 sm:py-12 md:py-16 lg:py-24 xl:py-32 2xl:py-[150px]">
       <img
@@ -42,7 +42,7 @@ export const UserExperienceSection = (): JSX.Element => {
             className="inline-flex items-center gap-1.5 px-3 sm:px-4 md:px-[18px] py-1.5 sm:py-2 bg-[#d0323230] rounded-[48px] border border-solid border-[#d03232] hover:bg-[#d0323230]"
           >
             <AlertCircleIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#d03232]" />
-            <span className="[font-family:'Open_Sans',Helvetica] font-semibold text-[#d03232] text-xs sm:text-sm md:text-base text-center tracking-[0] leading-[17.6px]">
+            <span className="[font-family:'Inter',Helvetica] font-semibold text-[#d03232] text-xs sm:text-sm md:text-base text-center tracking-[0] leading-[17.6px]">
               Critical Business Risk
             </span>
           </Badge>
@@ -54,7 +54,7 @@ export const UserExperienceSection = (): JSX.Element => {
               Keep Freezing the Dreams of
               <br />
             </span>
-            <span className="[font-family:'Jomolhari'] text-[#d9d9d9]">
+            <span className="[font-family:'Inter',Helvetica] text-[#d9d9d9]">
               Independent Entrepreneurs
             </span>
           </h2>
@@ -83,7 +83,7 @@ export const UserExperienceSection = (): JSX.Element => {
                           <div className="[font-family:'Inter',Helvetica] font-bold text-[#d03232] text-lg sm:text-xl md:text-2xl tracking-[0] leading-[28px] sm:leading-[33.6px] whitespace-nowrap">
                             $28,890.10
                           </div>
-                          <div className="[font-family:'Figtree',Helvetica] text-neutral-50 text-xs sm:text-sm leading-[16px] sm:leading-[19.6px] font-medium tracking-[0] whitespace-nowrap">
+                          <div className="[font-family:'Inter',Helvetica] text-neutral-50 text-xs sm:text-sm leading-[16px] sm:leading-[19.6px] font-medium tracking-[0] whitespace-nowrap">
                             Monthly Revenue
                           </div>
                         </div>
@@ -214,10 +214,10 @@ export const UserExperienceSection = (): JSX.Element => {
                     </div>
                     <div className="flex flex-col items-start gap-2 sm:gap-[9px] w-full">
                       <div className="flex flex-col items-start justify-center gap-1 sm:gap-[11.25px] w-full">
-                        <div className="[font-family:'Open_Sans',Helvetica] font-semibold text-[#d03232] text-[19px] sm:text-[24.8px] text-center tracking-[0] leading-[24px] sm:leading-[27.2px] whitespace-nowrap">
+                        <div className="[font-family:'Inter',Helvetica] font-semibold text-[#d03232] text-[19px] sm:text-[24.8px] text-center tracking-[0] leading-[24px] sm:leading-[27.2px] whitespace-nowrap">
                           $547,39
                         </div>
-                        <div className="[font-family:'Open_Sans',Helvetica] text-sm sm:text-[15.8px] text-center leading-[16px] sm:leading-[17.3px] whitespace-nowrap font-normal text-white tracking-[0]">
+                        <div className="[font-family:'Inter',Helvetica] text-sm sm:text-[15.8px] text-center leading-[16px] sm:leading-[17.3px] whitespace-nowrap font-normal text-white tracking-[0]">
                           Stripe
                         </div>
                       </div>
@@ -285,10 +285,10 @@ export const UserExperienceSection = (): JSX.Element => {
                 </div>
                 <div className="flex flex-col items-start gap-[5.9px] w-full">
                   <div className="flex flex-col items-start justify-center gap-1 sm:gap-[8.37px] w-full">
-                    <div className="[font-family:'Open_Sans',Helvetica] font-semibold text-[#d03232] text-[19px] sm:text-[24.8px] text-center tracking-[0] leading-[28px] sm:leading-[32px] md:leading-[35.2px] whitespace-nowrap">
+                    <div className="[font-family:'Inter',Helvetica] font-semibold text-[#d03232] text-[19px] sm:text-[24.8px] text-center tracking-[0] leading-[28px] sm:leading-[32px] md:leading-[35.2px] whitespace-nowrap">
                       $245,27
                     </div>
-                    <div className="[font-family:'Open_Sans',Helvetica] font-normal text-white text-sm sm:text-base text-center tracking-[0] leading-[16px] sm:leading-[17.6px] whitespace-nowrap">
+                    <div className="[font-family:'Inter',Helvetica] font-normal text-white text-sm sm:text-base text-center tracking-[0] leading-[16px] sm:leading-[17.6px] whitespace-nowrap">
                       Shopify
                     </div>
                   </div>

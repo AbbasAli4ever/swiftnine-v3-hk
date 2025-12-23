@@ -52,7 +52,7 @@ const benefits = [
   "100% Compliant & Secure",
 ];
 
-export const FrameContainerSection = (): JSX.Element => {
+export const FrameContainerSection = () => {
   return (
     <section className="flex flex-col w-full items-center gap-12 sm:gap-16 md:gap-20 lg:gap-[83px] py-8 sm:py-12 md:py-16">
       <div className="flex flex-col items-center gap-6 sm:gap-8 md:gap-10 w-full max-w-[1343px] px-4 sm:px-6 md:px-8">
@@ -64,14 +64,14 @@ export const FrameContainerSection = (): JSX.Element => {
                 <br />
                 Fully{" "}
               </span>
-              <span className="[font-family:'Jomolhari'] text-zinc-50 tracking-[-0.81px]">
+              <span className="[font-family:'Inter',Helvetica] text-zinc-50 tracking-[-0.81px]">
                 Activated Hong Kong PSP
               </span>
             </h2>
           </div>
 
           <div className="flex flex-col items-center w-full">
-            <p className="flex items-center justify-center w-full max-w-[840px] [font-family:'Segoe_UI_Symbol-Regular',Helvetica] font-normal text-zinc-400 text-sm sm:text-base md:text-lg lg:text-xl text-center tracking-[0] leading-5 sm:leading-6 px-2">
+            <p className="flex items-center justify-center w-full max-w-[840px] [font-family:'Inter',Helvetica] font-normal text-zinc-400 text-sm sm:text-base md:text-lg lg:text-xl text-center tracking-[0] leading-5 sm:leading-6 px-2">
               A Hong Kong PSP setup is a compliance maze... strict rules,
               banking barriers, and hidden requirements that most entrepreneurs
               aren't prepared for.
@@ -96,7 +96,7 @@ export const FrameContainerSection = (): JSX.Element => {
                       alt="Duration badge"
                       src="/chatdown.svg"
                     />
-                    <span className="absolute top-1 sm:top-1.5 left-2 sm:left-3 [font-family:'Figtree',Helvetica] font-semibold text-white text-xs sm:text-sm whitespace-nowrap">
+                    <span className="absolute top-1 sm:top-1.5 left-2 sm:left-3 [font-family:'Inter',Helvetica] font-semibold text-white text-xs sm:text-sm whitespace-nowrap">
                       {step.duration}
                     </span>
                   </div>
@@ -123,7 +123,7 @@ export const FrameContainerSection = (): JSX.Element => {
       absolute
       top-1 sm:top-1.5
       left-2 sm:left-3
-      [font-family:'Figtree',Helvetica]
+      [font-family:'Inter',Helvetica]
       font-semibold
       text-white
       text-xs sm:text-sm
@@ -134,11 +134,11 @@ export const FrameContainerSection = (): JSX.Element => {
   </div>
 </div>
 
-                <h3 className="[font-family:'Figtree',Helvetica] font-bold text-[#dfdfdf] text-base sm:text-lg text-center leading-6">
+                <h3 className="[font-family:'Inter',Helvetica] font-bold text-[#dfdfdf] text-base sm:text-lg text-center leading-6">
                   {step.title}
                 </h3>
 
-                <p className="[font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-sm sm:text-[15.5px] text-center leading-5">
+                <p className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-sm sm:text-[15.5px] text-center leading-5">
                   {step.description}
                 </p>
               </CardContent>
@@ -162,21 +162,21 @@ export const FrameContainerSection = (): JSX.Element => {
                 src="/freepik--two-overlapping-luxury-security-shields-front-shie--566.png"
               />
 
-              <h3 className="[font-family:'Figtree',Helvetica] font-bold text-[#dfdfdf] text-base sm:text-lg text-center">
+              <h3 className="[font-family:'Inter',Helvetica] font-bold text-[#dfdfdf] text-base sm:text-lg text-center">
                 Mission Accomplished!
               </h3>
 
-              <p className="[font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-sm sm:text-[15.5px] text-center leading-5">
+              <p className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-sm sm:text-[15.5px] text-center leading-5">
                 Your Hong Kong PSP Empire is Active. Now You Have Access To:
               </p>
 
               <div className="flex flex-col items-start gap-2">
                 {benefits.map((benefit, index) => (
                   <div key={index} className="flex gap-2 items-center">
-                    <span className="[font-family:'Figtree',Helvetica] font-normal text-green-400 text-base">
+                    <span className="[font-family:'Inter',Helvetica] font-normal text-green-400 text-base">
                       ✓
                     </span>
-                    <span className="opacity-90 [font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-sm sm:text-[15px]">
+                    <span className="opacity-90 [font-family:'Inter',Helvetica] font-normal text-zinc-400 text-sm sm:text-[15px]">
                       {benefit}
                     </span>
                   </div>
@@ -203,12 +203,12 @@ export const FrameContainerSection = (): JSX.Element => {
                   src="/freepik--two-overlapping-luxury-security-shields-front-shie--566.png"
                 />
 
-                <h3 className="flex items-center justify-center w-[214px] [font-family:'Figtree',Helvetica] font-bold text-[#dfdfdf] text-lg text-center tracking-[-0.72px] leading-6">
+                <h3 className="flex items-center justify-center w-[214px] [font-family:'Inter',Helvetica] font-bold text-[#dfdfdf] text-lg text-center tracking-[-0.72px] leading-6">
                   Mission Accomplished!
                 </h3>
 
                 <div className="flex flex-col items-center gap-[5px] w-full">
-                  <p className="flex items-center justify-center w-full [font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-[15.5px] text-center tracking-[-0.62px] leading-5">
+                  <p className="flex items-center justify-center w-full [font-family:'Inter',Helvetica] font-normal text-zinc-400 text-[15.5px] text-center tracking-[-0.62px] leading-5">
                     Your Hong Kong PSP Empire is Active. Now You Have Access To:
                   </p>
 
@@ -218,10 +218,10 @@ export const FrameContainerSection = (): JSX.Element => {
                         key={index}
                         className="flex justify-center gap-[5px] items-start"
                       >
-                        <span className="flex items-center justify-center [font-family:'Figtree',Helvetica] font-normal text-green-400 text-base text-center tracking-[0] leading-6">
+                        <span className="flex items-center justify-center [font-family:'Inter',Helvetica] font-normal text-green-400 text-base text-center tracking-[0] leading-6">
                           ✓
                         </span>
-                        <span className="flex items-center justify-center opacity-90 [font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-[15px] text-center tracking-[0] leading-6 whitespace-nowrap">
+                        <span className="flex items-center justify-center opacity-90 [font-family:'Inter',Helvetica] font-normal text-zinc-400 text-[15px] text-center tracking-[0] leading-6 whitespace-nowrap">
                           {benefit}
                         </span>
                       </div>
@@ -281,7 +281,7 @@ export const FrameContainerSection = (): JSX.Element => {
                           alt="Duration badge"
                           src="/chatdown.svg"
                         />
-                        <span className="absolute top-[5px] left-[11px] h-5 flex items-center justify-center [font-family:'Figtree',Helvetica] font-semibold text-white text-[15px] text-center tracking-[-0.60px] leading-5 whitespace-nowrap">
+                        <span className="absolute top-[5px] left-[11px] h-5 flex items-center justify-center [font-family:'Inter',Helvetica] font-semibold text-white text-[15px] text-center tracking-[-0.60px] leading-5 whitespace-nowrap">
                           {step.duration}
                         </span>
                       </div>
@@ -294,11 +294,11 @@ export const FrameContainerSection = (): JSX.Element => {
                     </div>
 
                     <div className="flex flex-col items-center w-full gap-4">
-                      <h3 className="flex items-center justify-center w-[178px] [font-family:'Figtree',Helvetica] font-bold text-[#dfdfdf] text-lg text-center tracking-[-0.72px] leading-6">
+                      <h3 className="flex items-center justify-center w-[178px] [font-family:'Inter',Helvetica] font-bold text-[#dfdfdf] text-lg text-center tracking-[-0.72px] leading-6">
                         {step.title}
                       </h3>
 
-                      <p className="flex items-center justify-center w-full [font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-[15.5px] text-center tracking-[-0.62px] leading-5">
+                      <p className="flex items-center justify-center w-full [font-family:'Inter',Helvetica] font-normal text-zinc-400 text-[15.5px] text-center tracking-[-0.62px] leading-5">
                         {step.description}
                       </p>
                     </div>
@@ -308,11 +308,11 @@ export const FrameContainerSection = (): JSX.Element => {
                 {step.position === "top" && (
                   <>
                     <div className="flex flex-col items-center w-full gap-4">
-                      <h3 className="flex items-center justify-center w-[178px] [font-family:'Figtree',Helvetica] font-bold text-[#dfdfdf] text-lg text-center tracking-[-0.72px] leading-6">
+                      <h3 className="flex items-center justify-center w-[178px] [font-family:'Inter',Helvetica] font-bold text-[#dfdfdf] text-lg text-center tracking-[-0.72px] leading-6">
                         {step.title}
                       </h3>
 
-                      <p className="flex items-center justify-center w-full [font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-[15.5px] text-center tracking-[-0.62px] leading-5">
+                      <p className="flex items-center justify-center w-full [font-family:'Inter',Helvetica] font-normal text-zinc-400 text-[15.5px] text-center tracking-[-0.62px] leading-5">
                         {step.description}
                       </p>
                     </div>
@@ -330,7 +330,7 @@ export const FrameContainerSection = (): JSX.Element => {
                           alt="Duration badge"
                           src="/union-1.svg"
                         />
-                        <span className="absolute top-2.5 left-[11px] h-5 flex items-center justify-center [font-family:'Figtree',Helvetica] font-bold text-white text-[15px] text-center tracking-[-0.60px] leading-5 whitespace-nowrap">
+                        <span className="absolute top-2.5 left-[11px] h-5 flex items-center justify-center [font-family:'Inter',Helvetica] font-bold text-white text-[15px] text-center tracking-[-0.60px] leading-5 whitespace-nowrap">
                           {step.duration}
                         </span>
                       </div>
@@ -354,7 +354,7 @@ export const FrameContainerSection = (): JSX.Element => {
               }
            className="relative inline-flex items-center justify-center gap-2 px-6 sm:px-8 md:px-12 lg:px-[54px] py-2.5 sm:py-3 bg-[#6d05fe] rounded-lg sm:rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe]/90 w-full sm:w-auto max-w-full">
             <div className="hidden sm:block absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px]" />
-            <span className="relative [font-family:'Figtree',Helvetica] font-medium  text-white text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 text-center">
+            <span className="relative [font-family:'Inter',Helvetica] font-medium  text-white text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 text-center">
               Start Your Hong Kong PSP Setup
             </span>
           </Button>
@@ -362,7 +362,7 @@ export const FrameContainerSection = (): JSX.Element => {
 
         <div className="inline-flex items-start w-full sm:w-auto justify-center">
           <div className="inline-flex h-auto sm:h-10 items-center gap-2 px-3 sm:px-4 py-2 rounded-lg sm:rounded-xl backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)]">
-            <span className="flex items-center justify-center opacity-90 [font-family:'Figtree',Helvetica] font-normal text-zinc-50 text-xs sm:text-sm md:text-[15px] text-center tracking-[0] leading-5 sm:leading-6">
+            <span className="flex items-center justify-center opacity-90 [font-family:'Inter',Helvetica] font-normal text-zinc-50 text-xs sm:text-sm md:text-[15px] text-center tracking-[0] leading-5 sm:leading-6">
               Complete Hong Kong PSP setup - €4000 investment
             </span>
           </div>

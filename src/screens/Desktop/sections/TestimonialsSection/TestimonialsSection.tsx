@@ -22,7 +22,7 @@ const impactData = [
   },
 ];
 
-export const TestimonialsSection = (): JSX.Element => {
+export const TestimonialsSection = () => {
   return (
     <section className="flex flex-col lg:flex-row items-start lg:items-start w-full max-w-[1400px] mx-auto justify-between gap-6 sm:gap-8 md:gap-10 lg:gap-5 pt-10 sm:pt-14 md:pt-16 lg:pt-20 pb-8 sm:pb-10 md:pb-12 lg:pb-[50px] px-4 sm:px-6 md:px-12 lg:px-20 xl:px-[100px] rounded-[20px] sm:rounded-[30px] lg:rounded-[40px] overflow-hidden">
       <div className="inline-flex items-center gap-2.5 px-0 py-3 relative flex-[0_0_auto] rounded-[99px]">

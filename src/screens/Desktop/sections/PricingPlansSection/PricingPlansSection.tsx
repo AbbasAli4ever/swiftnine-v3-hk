@@ -63,14 +63,14 @@ const pricingPlans = [
   },
 ];
 
-export const PricingPlansSection = (): JSX.Element => {
+export const PricingPlansSection = () => {
   return (
     <section className="flex flex-col items-center gap-8 sm:gap-12 md:gap-16 lg:gap-[63px] py-8 sm:py-12 md:py-16 lg:py-20 w-full px-4 sm:px-6 md:px-8">
       <header className="flex flex-col justify-center gap-4 sm:gap-5 md:gap-[19.38px] items-center w-full">
         <h2 className="font-bold text-[26px] leading-[34px] sm:text-[40px] md:text-[48px] lg:text-[56px]  text-center tracking-tight font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] px-2">
           Choose Your {" "}
       
-  <span className="[font-family:'Jomolhari'] ">
+  <span className="[font-family:'Inter',Helvetica] ">
                Armor Level
               </span>
                 </h2>
@@ -107,7 +107,7 @@ export const PricingPlansSection = (): JSX.Element => {
               {/* Show Badge only if this is the Fortress Package */}
               {plan.highlighted && (
                 <Badge className="absolute top-[-16px] sm:top-[-20px] left-1/2 transform -translate-x-1/2 inline-flex items-center justify-center gap-2.5 px-3 sm:px-4 py-1 sm:py-1.5 h-auto rounded-[130px] shadow-[0px_4px_24px_#00000040] bg-[linear-gradient(70deg,rgba(255,255,255,1)_0%,rgba(109,5,254,1)_100%)] border-0 z-100">
-                  <span className="[font-family:'Figtree',Helvetica] font-medium text-[#ffffff] text-sm sm:text-base text-center tracking-[0] leading-[20px] sm:leading-[24.8px] whitespace-nowrap">
+                  <span className="[font-family:'Inter',Helvetica] font-medium text-[#ffffff] text-sm sm:text-base text-center tracking-[0] leading-[20px] sm:leading-[24.8px] whitespace-nowrap">
                     MOST POPULAR
                   </span>
                 </Badge>
@@ -121,18 +121,18 @@ export const PricingPlansSection = (): JSX.Element => {
                         <h3 className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[24px] sm:text-[28px] md:text-[32.9px] text-center tracking-[0] leading-[30px] sm:leading-[35px] md:leading-[39.5px]">
                           {plan.title}
                         </h3>
-                        <p className="[font-family:'Figtree',Helvetica] font-normal text-[#dddddd] text-sm sm:text-base md:text-lg text-center tracking-[0] leading-[20px] sm:leading-[24px] md:leading-[27.9px]">
+                        <p className="[font-family:'Inter',Helvetica] font-normal text-[#dddddd] text-sm sm:text-base md:text-lg text-center tracking-[0] leading-[20px] sm:leading-[24px] md:leading-[27.9px]">
                           {plan.subtitle}
                         </p>
                       </div>
-                      <p className="[font-family:'Figtree',Helvetica] font-normal text-[#6c04fd] text-base sm:text-lg md:text-[19.4px] text-center tracking-[0] leading-[24px] sm:leading-[28px] md:leading-[30.0px]">
+                      <p className="[font-family:'Inter',Helvetica] font-normal text-[#6c04fd] text-base sm:text-lg md:text-[19.4px] text-center tracking-[0] leading-[24px] sm:leading-[28px] md:leading-[30.0px]">
                         {plan.badge}
                       </p>
                     </div>
 
                     <div className="flex flex-col gap-4 sm:gap-5 md:gap-[23px] w-full">
                       <div className="flex gap-2 sm:gap-[10.25px] w-full items-center">
-                        <span className="[font-family:'Figtree',Helvetica] font-normal text-[#cfcfcf] text-sm sm:text-base md:text-[17.4px] tracking-[0] leading-[20px] sm:leading-[24.4px] whitespace-nowrap">
+                        <span className="[font-family:'Inter',Helvetica] font-normal text-[#cfcfcf] text-sm sm:text-base md:text-[17.4px] tracking-[0] leading-[20px] sm:leading-[24.4px] whitespace-nowrap">
                           What&apos;s Included
                         </span>
                         <img
@@ -150,7 +150,7 @@ export const PricingPlansSection = (): JSX.Element => {
                           >
                             <div className="w-5 h-5 sm:w-[23.25px] sm:h-[23.25px] bg-[url(/check.svg)] bg-[100%_100%] flex-shrink-0 mt-0.5" />
                             <span
-                              className={`[font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-sm sm:text-base md:text-[17.4px] tracking-[0] leading-[20px] sm:leading-[22px] md:leading-[24.4px] ${
+                              className={`[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-sm sm:text-base md:text-[17.4px] tracking-[0] leading-[20px] sm:leading-[22px] md:leading-[24.4px] ${
                                 feature.includes("\n")
                                   ? ""
                                   : ""
@@ -175,7 +175,7 @@ export const PricingPlansSection = (): JSX.Element => {
                 <div className="flex flex-col w-full gap-3 sm:gap-4 mt-4 sm:mt-5">
                   <div className="flex flex-col gap-3 sm:gap-4 p-3 sm:p-4 w-full bg-[#ffffff12] rounded-xl sm:rounded-2xl overflow-hidden relative">
                   <div className="flex gap-3 sm:gap-[23.25px] w-full">
-                    <span className="[font-family:'Figtree',Helvetica] font-normal text-white text-sm sm:text-base md:text-[17.4px]">
+                    <span className="[font-family:'Inter',Helvetica] font-normal text-white text-sm sm:text-base md:text-[17.4px]">
                       Your Investment:
                     </span>
                   </div>
@@ -254,7 +254,7 @@ export const PricingPlansSection = (): JSX.Element => {
         <AlertDescription className="flex items-center leading-normal  justify-center w-full mt-[-1.00px] [font-family:'Inter',Helvetica] font-normal text-zinc-50 text-3xl sm:text-4xl text-center tracking-[0] ">
           🎁 BONUS: Order Today, Save €200
         </AlertDescription>
-        <AlertDescription className="flex items-center justify-center w-full mt-[-1.00px] [font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-lg sm:text-xl text-center tracking-[0] leading-6">
+        <AlertDescription className="flex items-center justify-center w-full mt-[-1.00px] [font-family:'Inter',Helvetica] font-normal text-zinc-400 text-lg sm:text-xl text-center tracking-[0] leading-6">
           Limited to next 10 signups
         </AlertDescription>
       </Alert>

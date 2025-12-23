@@ -9,7 +9,7 @@ const achievements = [
   "24/7 Support Guarantee",
 ];
 
-export const SiteFooterSection = (): JSX.Element => {
+export const SiteFooterSection = () => {
   return (
    <footer className="relative flex flex-col w-full pt-[49px] pb-12 px-4 lg:px-36 border-t border-[#9767e433]">
   {/* Background Image */}
@@ -32,14 +32,14 @@ export const SiteFooterSection = (): JSX.Element => {
           alt="Rectangle"
           src="/frame-427322003.webp"
         />
-        <p className="[font-family:'Figtree',Helvetica] font-normal text-zinc-400 text-base lg:text-lg tracking-[0] leading-6 lg:leading-7">
+        <p className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-base lg:text-lg tracking-[0] leading-6 lg:leading-7">
           Your Gateway to Global eCommerce
         </p>
         <div className="flex flex-col items-start w-full gap-2">
           {achievements.map((achievement, index) => (
             <div key={index} className="flex items-center w-full gap-2">
               <span className="text-sm text-green-400">✅</span>
-              <span className="[font-family:'Figtree',Helvetica] text-zinc-50 text-sm leading-5">
+              <span className="[font-family:'Inter',Helvetica] text-zinc-50 text-sm leading-5">
                 {achievement}
               </span>
             </div>
@@ -55,25 +55,30 @@ export const SiteFooterSection = (): JSX.Element => {
         <div className="flex flex-col items-start w-full gap-3">
           <div className="flex items-center w-full gap-3">
             <MailIcon className="w-5 h-5 text-zinc-400" />
-            <span className="[font-family:'Figtree',Helvetica] text-zinc-400 text-sm lg:text-base leading-6 whitespace-nowrap">
+            <span className="[font-family:'Inter',Helvetica] text-zinc-400 text-sm lg:text-base leading-6 whitespace-nowrap">
               info@swiftnine.com
             </span>
           </div>
           <div className="flex items-center w-full gap-3">
             <PhoneIcon className="w-5 h-5 text-zinc-400" />
-            <span className="[font-family:'Figtree',Helvetica] text-zinc-400 text-sm lg:text-base leading-6 whitespace-nowrap">
+            <a
+              href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="[font-family:'Inter',Helvetica] text-zinc-400 hover:text-zinc-200 text-sm lg:text-base leading-6 whitespace-nowrap transition-colors"
+            >
               WhatsApp: +44 7848 102776
-            </span>
+            </a>
           </div>
           {/* <div className="flex items-center w-full gap-3">
             <MapPin className="w-5 h-5 text-zinc-400" />
-            <span className="[font-family:'Figtree',Helvetica] text-zinc-400 text-sm lg:text-base leading-6 whitespace-nowrap">
+            <span className="[font-family:'Inter',Helvetica] text-zinc-400 text-sm lg:text-base leading-6 whitespace-nowrap">
               16192 Coastal Hwy, Lewes, DE 19958, USA.
             </span>
           </div>
           <div className="flex items-center w-full gap-3">
             <MapPin className="w-5 h-5 text-zinc-400" />
-            <span className="[font-family:'Figtree',Helvetica] text-zinc-400 text-sm lg:text-base leading-6 whitespace-nowrap">
+            <span className="[font-family:'Inter',Helvetica] text-zinc-400 text-sm lg:text-base leading-6 whitespace-nowrap">
               Sharjah Media City, Al Messaned, Al Mitsannid - Sharjah - United Arab Emirates.
             </span>
           </div> */}
@@ -83,8 +88,8 @@ export const SiteFooterSection = (): JSX.Element => {
 
     {/* Bottom Footer */}
     <div className="flex flex-col items-start pt-8 w-full border-t border-[#9767e433]">
-      <p className="w-full text-center [font-family:'Segoe_UI_Symbol-Regular',Helvetica] font-normal text-zinc-400 text-xs lg:text-sm leading-5">
-        © 2024 SwiftNine. Turning payment problems into profit opportunities.
+      <p className="w-full text-center [font-family:'Inter',Helvetica] font-normal text-zinc-400 text-xs lg:text-sm leading-5">
+        © 2026 SwiftNine. Turning payment problems into profit opportunities.
       </p>
     </div>
   </div>
