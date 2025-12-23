@@ -1,10 +1,10 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {
+const nextConfig = { 
   images: {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'fonts.googleapis.com',
+        hostname: 'fonts.googleapis.com', 
       },
       {
         protocol: 'https',
