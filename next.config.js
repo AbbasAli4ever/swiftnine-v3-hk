@@ -4,7 +4,7 @@ const nextConfig = {
     remotePatterns: [
       {
         protocol: 'https',
-        hostname: 'fonts.googleapis.com',
+        hostname: 'fonts.googleapis.com', 
       },
       {
         protocol: 'https',
