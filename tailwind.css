@@ -8,7 +8,7 @@
 @layer components {
   .all-\[unset\] {
     all: unset;
-  }
+  } 
 }
 
 :root {
