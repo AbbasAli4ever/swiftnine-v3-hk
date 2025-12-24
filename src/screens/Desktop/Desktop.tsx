@@ -122,6 +122,7 @@ export const Desktop = () => {
         </Modal>
       </div>
       {/* Floating WhatsApp Button */}
+    
       <a
         href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
         target="_blank"
@@ -146,7 +147,11 @@ export const Desktop = () => {
                         (window as any).fbq("track", "Contact");
                       }
 
-                   
+                      // ✅ Open WhatsApp link in a new tab
+                      window.open(
+                        "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                        "_blank"
+                      );
                     }}
         className="whatsapp-float cursor-pointer  fixed bottom-5 right-5 sm:bottom-8 sm:right-8 text-white rounded-full shadow-lg transition-all duration-300 z-[1000] flex items-center justify-center"
       >

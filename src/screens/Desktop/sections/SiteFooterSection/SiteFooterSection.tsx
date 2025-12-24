@@ -61,6 +61,9 @@ export const SiteFooterSection = () => {
           <div className="flex items-center w-full gap-3">
             <PhoneIcon className="w-5 h-5 text-zinc-400" />
             <a
+              href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
+            target="_blank"
+        rel="noopener noreferrer"
              onClick={() => {
                       // ✅ Google Analytics event (if gtag is available)
                       if (
@@ -82,13 +85,10 @@ export const SiteFooterSection = () => {
                       }
 
                       // ✅ Open WhatsApp link in a new tab
-                      window.open(
-                        "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
-                        "_blank"
-                      );
+                     
                     }}
-            target="_blank"
-              rel="noopener noreferrer"
+          
+       
               className="cursor-pointer [font-family:'Inter',Helvetica] text-zinc-400 hover:text-zinc-200 text-sm lg:text-base leading-6 whitespace-nowrap transition-colors"
             >
               WhatsApp: +44 7848 102776

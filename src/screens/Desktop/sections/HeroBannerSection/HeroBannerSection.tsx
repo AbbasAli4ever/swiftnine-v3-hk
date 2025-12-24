@@ -174,6 +174,7 @@ export const HeroBannerSection = () => {
         <div className="flex flex-col items-start w-full gap-4 sm:gap-5">
           <div className="flex w-auto flex-col sm:flex-row items-center justify-center mx-auto lg:w-full gap-3">
             <Button
+            
              onClick={() => {
                       // ✅ Google Analytics event (if gtag is available)
                       if (
@@ -243,6 +244,7 @@ export const HeroBannerSection = () => {
             </Button>
 
             <Button
+            
               onClick={() => setShowCalendly(true)}
               className="
     relative

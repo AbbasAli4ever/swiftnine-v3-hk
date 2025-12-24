@@ -64,7 +64,7 @@ export const PricingPlansSection = () => {
   return (
     <section className="flex flex-col items-center gap-8 sm:gap-12 md:gap-16 lg:gap-[63px] py-8 sm:py-12 md:py-16 lg:py-20 w-full px-4 sm:px-6 md:px-8">
       <header className="flex flex-col justify-center gap-4 sm:gap-5 md:gap-[19.38px] items-center w-full">
-        <h2 className="font-bold text-[26px] leading-[34px] sm:text-[40px] md:text-[48px] lg:text-[56px]  text-center tracking-tight font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] px-2">
+        <h2 className="font-bold text-[26px] sm:text-[40px] md:text-[48px] lg:text-[56px]  text-center tracking-tight font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] px-2">
           Choose Your{" "}
           <span className="[font-family:'Inter',Helvetica] ">Armor Level</span>
         </h2>
