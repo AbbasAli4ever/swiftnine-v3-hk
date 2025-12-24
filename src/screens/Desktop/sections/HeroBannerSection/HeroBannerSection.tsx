@@ -77,7 +77,7 @@ export const HeroBannerSection = () => {
       <img
         className="absolute mt-[-290px] lg:top-[100px] left-0 w-full h-full sm:h-[600px] md:h-[800px] lg:h-[1054px] object-none"
         alt="Light"
-        src="/light-1.png"
+        src="/Bg-Light.png"
         sizes="100vw"
       />
 
