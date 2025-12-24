@@ -5,7 +5,7 @@ const nextConfig = {
       {
         protocol: 'https',
         hostname: 'fonts.googleapis.com', 
-      }, 
+      },  
       { 
         protocol: 'https',
         hostname: 'fonts.gstatic.com',
