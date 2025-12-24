@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Image from "next/image";
 import { Card, CardContent } from "../../../../components/ui/card";
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay, Navigation, FreeMode } from "swiper/modules";
@@ -136,11 +137,10 @@ export const ComponentNodeSection = () => {
               >
                 <CardContent className="relative w-full h-full p-0">
                   <div className="relative w-full h-full overflow-hidden">
-                    <img
-                      className="w-full h-auto object-cover"
+                    <Image                       className="w-full h-auto object-cover"
                       alt={employee.name || "Employee"}
                       src={employee.image}
-                    />
+                    width={800} height={600} />
                     <div
                       className={`absolute inset-0 bg-gradient-to-t from-black/60 to-transparent transition-opacity duration-300 ${
                         hoveredIndex === index ? "opacity-100" : "opacity-0"

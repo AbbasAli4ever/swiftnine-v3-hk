@@ -3,6 +3,7 @@ import { Alert, AlertDescription } from "../../../../components/ui/alert";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
+import Image from "next/image";
 
 const pricingPlans = [
   {
@@ -80,10 +81,12 @@ export const PricingPlansSection = () => {
         </p>
 
         <Alert className="flex items-center gap-2 px-3 sm:px-4 py-2  w-auto bg-[#d0323230] rounded-[48px] border border-solid border-[#d03232]">
-          <img
+          <Image
             className="w-5 h-5 sm:w-6 sm:h-6 flex-shrink-0"
             alt="Frame"
             src="/frame-13.svg"
+            width={24}
+            height={24}
           />
           <AlertDescription className="font-['Open_Sans'] text-[#d03232] text-xs sm:text-sm md:text-base text-center leading-tight sm:leading-normal">
             Prices Increase December 15 • Lock in current pricing before December 15
@@ -135,10 +138,12 @@ export const PricingPlansSection = () => {
                         <span className="[font-family:'Inter',Helvetica] font-normal text-[#cfcfcf] text-sm sm:text-base md:text-[17.4px] tracking-[0] leading-[20px] sm:leading-[24.4px] whitespace-nowrap">
                           What&apos;s Included
                         </span>
-                        <img
+                        <Image
                           className="flex-1 h-px max-w-[191.78px]"
                           alt="Line"
                           src="/line-17.svg"
+                          width={192}
+                          height={1}
                         />
                       </div>
 

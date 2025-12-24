@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { Alert, AlertDescription } from "../../../../components/ui/alert";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
@@ -74,11 +75,10 @@ export const SpecialistServicesSection = () => {
         <div className="flex flex-col w-full lg:w-[664px] items-start gap-8 sm:gap-10 md:gap-12 lg:gap-[50px] relative">
           {features.map((feature, index) => (
             <div key={index} className="relative flex items-start w-full gap-3 sm:gap-4">
-              <img
-                className="relative flex-shrink-0 w-10 h-10 sm:w-12 sm:h-12"
+              <Image                 className="relative flex-shrink-0 w-10 h-10 sm:w-12 sm:h-12"
                 alt={feature.title}
                 src={feature.icon}
-              />
+              width={800} height={600} />
               <div className="relative flex flex-col items-start flex-1 gap-1.5 sm:gap-2">
                 <h3 className="relative w-full [font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-base sm:text-lg tracking-[0] leading-5 sm:leading-6">
                   {feature.title}
@@ -100,11 +100,10 @@ export const SpecialistServicesSection = () => {
                 Swiftnine
               </div>
             </div>
-            <img
-              className="absolute top-px left-1/2 transform -translate-x-1/2 md:left-[145px] md:transform-none w-[80px] h-[80px] sm:w-[90px] sm:h-[90px] md:w-[98px] md:h-[98px]"
+            <Image               className="absolute top-px left-1/2 transform -translate-x-1/2 md:left-[145px] md:transform-none w-[80px] h-[80px] sm:w-[90px] sm:h-[90px] md:w-[98px] md:h-[98px]"
               alt="Swiftnine"
               src="/container-11.svg"
-            />
+            width={800} height={600} />
           </div>
 
           <div className="grid grid-cols-2 gap-3 sm:gap-4 w-full mt-5 sm:mt-10 md:mt-[45px]">
@@ -163,11 +162,10 @@ export const SpecialistServicesSection = () => {
                     key={index}
                     className="flex items-center w-full h-5 gap-2"
                   >
-                    <img
-                      className="relative flex-shrink-0 w-3.5 h-3.5 sm:w-4 sm:h-4"
+                    <Image                       className="relative flex-shrink-0 w-3.5 h-3.5 sm:w-4 sm:h-4"
                       alt="Check"
                       src="/icon.svg"
-                    />
+                    width={800} height={600} />
                     <div className="flex items-start">
                       <span className="[font-family:'Inter',Helvetica] font-normal text-[#cad5e2] text-xs sm:text-sm tracking-[0] leading-4 sm:leading-5">
                         {benefit}
@@ -180,11 +178,10 @@ export const SpecialistServicesSection = () => {
 
               <Alert className="mt-4 sm:mt-5 md:mt-6 bg-[#82181a4c] rounded-[12px] sm:rounded-[14px] border border-solid border-[#9e071180] p-2 sm:p-[13px]">
                 <AlertDescription className="flex items-start gap-1.5 sm:gap-2">
-                  <img
-                    className="w-3.5 h-3.5 sm:w-4 sm:h-4 flex-shrink-0 mt-0.5"
+                  <Image                     className="w-3.5 h-3.5 sm:w-4 sm:h-4 flex-shrink-0 mt-0.5"
                     alt="Warning"
                     src="/icon-1.svg"
-                  />
+                  width={800} height={600} />
                   <span className="[font-family:'Inter',Helvetica] font-normal text-[#ffa1a2] text-[10px] sm:text-xs tracking-[0] leading-3 sm:leading-4">
                     Please ensure you have{" "}
                     <span className="[font-family:'Inter',Helvetica] font-bold">
@@ -247,11 +244,10 @@ export const SpecialistServicesSection = () => {
     rel="noopener noreferrer"
     className="flex items-center justify-center gap-1.5 sm:gap-2"
   >
-    <img
-      className="w-3.5 h-3.5 sm:w-4 sm:h-4"
+    <Image       className="w-3.5 h-3.5 sm:w-4 sm:h-4"
       alt="Instagram"
       src="/icon-3.svg"
-    />
+    width={800} height={600} />
     <span className="font-normal text-[#9143ff] text-xs sm:text-sm leading-4 sm:leading-5">
       Instagram
     </span>

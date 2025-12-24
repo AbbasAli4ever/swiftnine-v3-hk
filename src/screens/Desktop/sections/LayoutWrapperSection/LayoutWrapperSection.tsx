@@ -1,6 +1,7 @@
 import React from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
+import Image from "next/image";
 
 const features = [
   { text: "Backed by insiders" },
@@ -16,10 +17,12 @@ export const LayoutWrapperSection = () => {
       <div className="flex flex-col w-full max-w-[974px] mx-auto items-center gap-6 md:gap-8 lg:gap-10">
         <div className="flex flex-col items-center gap-4 md:gap-[19px] w-full">
           <Badge className="px-3 py-2 bg-[#4ade801a] border-green-400 inline-flex items-center gap-1.5 rounded-[48px] border border-solid">
-            <img
+            <Image
               className="relative flex-[0_0_auto] w-4 h-4"
               alt="Frame"
               src="/frame.svg"
+              width={16}
+              height={16}
             />
             <span className="[font-family:'Inter',Helvetica] font-semibold text-green-400 text-sm md:text-base text-center tracking-[0] leading-[17.6px] whitespace-nowrap">
               Smart Strategy
@@ -71,16 +74,20 @@ export const LayoutWrapperSection = () => {
         </div>
       </div>
 
-      <img
+      <Image
         className="absolute top-[366px] left-[-100px] w-[891px] h-[366px] hidden lg:block opacity-50"
         alt="Rectangle"
         src="/GreenRectangle2.svg"
+        width={891}
+        height={366}
       />
 
-      <img
+      <Image
         className="absolute top-[372px] left-[358px] w-[1071px] h-[380px] hidden lg:block opacity-50"
         alt="Rectangle"
         src="/GreenRectangle.svg"
+        width={1071}
+        height={380}
       />
     </section>
   );

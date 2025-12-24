@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { Card, CardContent } from "../../../../components/ui/card";
 import { Button } from "../../../../components/ui/button";
 import { ScrollArea, ScrollBar } from "../../../../components/ui/scroll-area";
@@ -79,7 +80,7 @@ export const ContentFrameSection = () => {
                         </p>
                       </div>
                     </div>
-                    <img className="w-5 h-5" alt="Button" src="/button.svg" />
+                    <Image className="w-5 h-5" alt="Button" src="/button.svg" width={800} height={600} />
                   </div>
                   <div className="flex flex-col h-[141px] items-start gap-3 pt-[17px] pb-0 px-0 w-full border-t [border-top-style:solid] border-[#26262a]">
                     <div className="flex items-center justify-between w-full h-6">
@@ -153,11 +154,10 @@ export const ContentFrameSection = () => {
                       <span className="[font-family:'Inter',Helvetica] font-normal text-[#70707b] text-[12.5px] text-center tracking-[0] leading-[17.8px] whitespace-nowrap">
                         See All
                       </span>
-                      <img
-                        className="absolute top-[3px] left-[41px] w-3 h-3"
+                      <Image                         className="absolute top-[3px] left-[41px] w-3 h-3"
                         alt="Icon"
                         src="/icon-6.svg"
-                      />
+                      width={800} height={600} />
                     </div>
                   </div>
                   <div className="flex flex-col h-[156.64px] items-start gap-[14.24px] w-full">
@@ -239,11 +239,10 @@ export const ContentFrameSection = () => {
                     </div>
                   </div>
                   <div className="flex w-[270px] h-[46px] items-center gap-3 absolute top-[101px] left-[25px]">
-                    <img
-                      className="w-[27.25px] h-10"
+                    <Image                       className="w-[27.25px] h-10"
                       alt="Container"
                       src="/container-10.svg"
-                    />
+                    width={800} height={600} />
                     <div className="flex flex-col w-[94.92px] h-[46px] items-start gap-0.5">
                       <div className="flex items-start w-full h-4">
                         <span className="flex-1 [font-family:'Inter',Helvetica] font-normal text-[#70707b] text-xs tracking-[0] leading-4">
@@ -258,11 +257,10 @@ export const ContentFrameSection = () => {
                     </div>
                   </div>
                   <div className="flex w-[270px] h-[42px] items-center gap-3 absolute top-[163px] left-[25px]">
-                    <img
-                      className="w-[27.25px] h-10"
+                    <Image                       className="w-[27.25px] h-10"
                       alt="Container"
                       src="/container-8.svg"
-                    />
+                    width={800} height={600} />
                     <div className="flex flex-col w-[63.84px] h-[42px] items-start gap-0.5">
                       <div className="flex items-start w-full h-4">
                         <span className="flex-1 [font-family:'Inter',Helvetica] font-normal text-[#70707b] text-xs tracking-[0] leading-4">
@@ -288,11 +286,10 @@ export const ContentFrameSection = () => {
           </Card>
           <Card className="w-96 h-[395px] flex-shrink-0 bg-[#17161a] rounded-3xl overflow-hidden border border-solid border-[#3141574c] shadow-[0px_25px_50px_-12px_#00000040] relative">
             <CardContent className="relative h-full p-0">
-              <img
-                className="absolute top-[-6624px] left-[-1786px] w-[136px] h-[136px]"
+              <Image                 className="absolute top-[-6624px] left-[-1786px] w-[136px] h-[136px]"
                 alt="Container"
                 src="/container-12.svg"
-              />
+              width={800} height={600} />
               <div className="flex w-[318px] items-start justify-center absolute top-[181px] left-[33px]">
                 <h3 className="w-fit [background:radial-gradient(50%_50%_at_26%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Inter',Helvetica] font-normal text-transparent text-2xl text-center tracking-[0] leading-[31px]">
                   Ready to Scale Your
@@ -327,11 +324,10 @@ export const ContentFrameSection = () => {
                     <CardContent className="flex flex-col w-full gap-4 p-0">
                       <div className="flex items-start w-full h-10 gap-3">
                         {crypto.icon ? (
-                          <img
-                            className="w-10 h-10"
+                          <Image                             className="w-10 h-10"
                             alt={crypto.name}
                             src={crypto.icon}
-                          />
+                          width={800} height={600} />
                         ) : (
                           <div className="flex w-10 h-10 items-center justify-center bg-[#ff6900] rounded-[33554400px]">
                             <span className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-base tracking-[0] leading-6 whitespace-nowrap">

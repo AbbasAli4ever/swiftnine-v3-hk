@@ -1,6 +1,7 @@
 import React from "react";
 import { Button } from "../../components/ui/button";
 import { useState, lazy, Suspense, useEffect } from "react";
+import Image from "next/image";
 import { ComponentNodeSection } from "./sections/ComponentNodeSection";
 import { ContentFrameSection } from "./sections/ContentFrameSection";
 import { FrameContainerSection } from "./sections/FrameContainerSection";
@@ -54,12 +55,13 @@ export const Desktop = () => {
              w-full z-50 bg-[#ffffff0d] backdrop-blur-md"
         >
           <div className="flex items-center gap-3">
-            <img
+            <Image
               src="/HK-LOGO.png"
               alt="Frame"
               className="w-[120px] sm:w-[160px] md:w-[180px] h-auto object-contain"
               width={180}
               height={50}
+              priority
             />
           </div>
 
@@ -88,10 +90,12 @@ export const Desktop = () => {
         <div className="relative w-full">
           <div className="relative mx-auto max-w-[1440px] px-4 sm:px-8 lg:px-20 py-10 lg:py-20">
             <div className="relative w-full max-w-[585px] mx-auto">
-              <img
+              <Image
                 className="w-full h-auto object-contain"
                 alt="Group"
                 src="/Group691314573.png"
+                width={585}
+                height={400}
               />
             </div>
           </div>
@@ -130,8 +134,8 @@ export const Desktop = () => {
         }
         className="whatsapp-float fixed bottom-5 right-5 sm:bottom-8 sm:right-8 text-white rounded-full shadow-lg transition-all duration-300 z-[1000] flex items-center justify-center"
       >
-        <img
-          src="whatsapP.webp"
+        <Image
+          src="/whatsapP.webp"
           alt="WhatsApp"
           className="w-12 h-12 sm:w-20 sm:h-20"
           width={100}

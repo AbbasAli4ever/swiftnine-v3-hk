@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
 
@@ -91,11 +92,10 @@ export const FrameContainerSection = () => {
                     </span>
                   </div>
                   <div className="relative">
-                    <img
-                      className="w-16 h-8 sm:w-20 sm:h-9"
+                    <Image                       className="w-16 h-8 sm:w-20 sm:h-9"
                       alt="Duration badge"
                       src="/chatdown.svg"
-                    />
+                    width={800} height={600} />
                     <span className="absolute top-1 sm:top-1.5 left-2 sm:left-3 [font-family:'Inter',Helvetica] font-semibold text-white text-xs sm:text-sm whitespace-nowrap">
                       {step.duration}
                     </span>
@@ -114,11 +114,10 @@ export const FrameContainerSection = () => {
 
   {/* DURATION BADGE */}
   <div className="relative order-2 sm:order-none">
-    <img
-      className="w-16 h-8 sm:w-20 sm:h-9"
+    <Image       className="w-16 h-8 sm:w-20 sm:h-9"
       alt="Duration badge"
       src="/chatdown.svg"
-    />
+    width={800} height={600} />
     <span className="
       absolute
       top-1 sm:top-1.5
@@ -156,11 +155,10 @@ export const FrameContainerSection = () => {
                 </div>
               </div>
 
-              <img
-                className="w-16 h-16 sm:w-20 sm:h-20"
+              <Image                 className="w-16 h-16 sm:w-20 sm:h-20"
                 alt="Mission accomplished shield"
                 src="/freepik--two-overlapping-luxury-security-shields-front-shie--566.png"
-              />
+              width={800} height={600} />
 
               <h3 className="[font-family:'Inter',Helvetica] font-bold text-[#dfdfdf] text-base sm:text-lg text-center">
                 Mission Accomplished!
@@ -188,20 +186,18 @@ export const FrameContainerSection = () => {
 
         {/* Desktop Timeline - Horizontal Layout */}
         <div className="hidden lg:block relative w-full max-w-[1347px] h-[636.57px]">
-          <img
-            className="absolute top-[364px] left-1/2 -translate-x-1/2 w-[1142px] h-px object-cover"
+          <Image             className="absolute top-[364px] left-1/2 -translate-x-1/2 w-[1142px] h-px object-cover"
             alt="Timeline connector"
             src="/line.svg"
-          />
+          width={800} height={600} />
 
           <div className="absolute top-0 right-0 w-[238px] h-[298px]">
             <Card className="w-full h-full bg-[#1d1c20] rounded-[10px] border-0">
               <CardContent className="flex flex-col items-center gap-4 p-2">
-                <img
-                  className="w-[70px] h-[70px]"
+                <Image                   className="w-[70px] h-[70px]"
                   alt="Mission accomplished shield"
                   src="/freepik--two-overlapping-luxury-security-shields-front-shie--566.png"
-                />
+                width={800} height={600} />
 
                 <h3 className="flex items-center justify-center w-[214px] [font-family:'Inter',Helvetica] font-bold text-[#dfdfdf] text-lg text-center tracking-[-0.72px] leading-6">
                   Mission Accomplished!
@@ -229,17 +225,15 @@ export const FrameContainerSection = () => {
                   </div>
                 </div>
 
-                {/* <img
-                  className="absolute top-[190px] left-[-439px] w-[850px] h-[362px]"
+                {/* <Image                   className="absolute top-[190px] left-[-439px] w-[850px] h-[362px]"
                   alt="Background decoration"
                   src="/rectangle-13.svg"
-                /> */}
+                width={800} height={600} /> */}
 
-                {/* <img
-                  className="absolute top-[-4148px] left-[-1156px] w-[297px] h-[829px]"
+                {/* <Image                   className="absolute top-[-4148px] left-[-1156px] w-[297px] h-[829px]"
                   alt="Background decoration"
                   src="/rectangle-10.svg"
-                /> */}
+                width={800} height={600} /> */}
               </CardContent>
             </Card>
           </div>
@@ -276,11 +270,10 @@ export const FrameContainerSection = () => {
                   <>
                     <div className="flex flex-col items-start gap-2.5">
                       <div className="relative w-20 h-[35.26px]">
-                        <img
-                          className="absolute top-0 left-0 w-[78px] h-[35px]"
+                        <Image                           className="absolute top-0 left-0 w-[78px] h-[35px]"
                           alt="Duration badge"
                           src="/chatdown.svg"
-                        />
+                        width={800} height={600} />
                         <span className="absolute top-[5px] left-[11px] h-5 flex items-center justify-center [font-family:'Inter',Helvetica] font-semibold text-white text-[15px] text-center tracking-[-0.60px] leading-5 whitespace-nowrap">
                           {step.duration}
                         </span>
@@ -325,11 +318,10 @@ export const FrameContainerSection = () => {
                       </div>
 
                       <div className="relative w-20 h-[35.26px]">
-                        <img
-                          className="absolute top-0 left-0 w-[78px] h-[35px]"
+                        <Image                           className="absolute top-0 left-0 w-[78px] h-[35px]"
                           alt="Duration badge"
                           src="/union-1.svg"
-                        />
+                        width={800} height={600} />
                         <span className="absolute top-2.5 left-[11px] h-5 flex items-center justify-center [font-family:'Inter',Helvetica] font-bold text-white text-[15px] text-center tracking-[-0.60px] leading-5 whitespace-nowrap">
                           {step.duration}
                         </span>

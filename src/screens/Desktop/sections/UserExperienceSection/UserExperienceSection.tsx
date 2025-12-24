@@ -1,4 +1,5 @@
 import { AlertCircleIcon } from "lucide-react";
+import Image from "next/image";
 import React from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
@@ -29,10 +30,10 @@ import { Card, CardContent } from "../../../../components/ui/card";
 export const UserExperienceSection = () => {
   return (
     <section className="relative w-full py-8 sm:py-12 md:py-16 lg:py-24 xl:py-32 2xl:py-[150px]">
-      <img
-        className="absolute top-[-150px] sm:top-[-200px] md:top-[-300px] lg:top-[-350px] xl:top-[-400px] 2xl:top-[-451px] left-0 w-full h-[600px] sm:h-[800px] md:h-[1000px] lg:h-[1200px] xl:h-[1300px] 2xl:h-[1377px] object-cover"
+      <Image         className="absolute top-[-150px] sm:top-[-200px] md:top-[-300px] lg:top-[-350px] xl:top-[-400px] 2xl:top-[-451px] left-0 w-full h-[600px] sm:h-[800px] md:h-[1000px] lg:h-[1200px] xl:h-[1300px] 2xl:h-[1377px] object-cover"
         alt="Rectangle"
         src="/rectangle-9.svg"
+        fill
       />
 
       <div className="relative flex flex-col w-full max-w-[1240px] mx-auto items-center gap-6 sm:gap-8 md:gap-10 lg:gap-12 xl:gap-14 px-4 sm:px-6 md:px-8 lg:px-10">
@@ -64,16 +65,14 @@ export const UserExperienceSection = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5 md:gap-6">
             <Card className="relative bg-[#1d1c20] rounded-2xl sm:rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)] border-0">
               <CardContent className="relative h-auto min-h-[200px] sm:min-h-[240px] md:min-h-[260px] lg:h-[273px] p-4 sm:p-5 md:p-6 lg:p-0 flex flex-col lg:flex-row items-center lg:items-start gap-4 sm:gap-5 md:gap-6 lg:gap-0">
-                <img
-                  className="hidden lg:block absolute top-[149px] left-[-257px] w-[850px] h-[362px]"
+                <Image                   className="hidden lg:block absolute top-[149px] left-[-257px] w-[850px] h-[362px]"
                   alt="Rectangle"
                   src="/rectangle-5.svg"
-                />
-                <img
-                  className="hidden lg:block absolute top-[149px] left-[193px] w-[850px] h-[362px]"
+                width={800} height={600} />
+                <Image                   className="hidden lg:block absolute top-[149px] left-[193px] w-[850px] h-[362px]"
                   alt="Rectangle"
                   src="/rectangle.svg"
-                />
+                width={800} height={600} />
 
                 <div className="relative lg:absolute lg:top-[39px] lg:left-6 w-full sm:w-[291px] max-w-full lg:max-w-[291px] h-auto lg:h-[198px]">
                   <div className="flex w-full sm:w-[291px] h-auto sm:h-[198px] flex-col items-start gap-3 sm:gap-[18px] p-4 sm:pl-[20.25px] sm:pr-[92.27px] sm:py-[18px] bg-[#8989890d] rounded-[13.5px] border-[1.56px] border-solid border-[#ffffff0a]">
@@ -87,11 +86,10 @@ export const UserExperienceSection = () => {
                             Monthly Revenue
                           </div>
                         </div>
-                        {/* <img
-                          className="relative w-8 h-8 sm:w-auto sm:h-auto"
+                        {/* <Image                           className="relative w-8 h-8 sm:w-auto sm:h-auto"
                           alt="Value"
                           src="/value.svg"
-                        /> */}
+                        width={800} height={600} /> */}
                       </div>
 {/* 
                       <div className="hidden sm:block">
@@ -131,11 +129,10 @@ export const UserExperienceSection = () => {
                           <div className="h-[55.52px] bg-[#ffffff0f] backdrop-blur-[7.03px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(7.03px)_brightness(100%)] w-[27.41px] rounded-[5.62px]" />
                         </div>
 
-                        <img
-                          className="absolute top-[75px] left-[-3px] w-[262px] h-1.5"
+                        <Image                           className="absolute top-[75px] left-[-3px] w-[262px] h-1.5"
                           alt="Vector"
                           src="/vector-1.svg"
-                        />
+                        width={800} height={600} />
 
                         <div className="flex w-[69px] h-[19px] items-center gap-[4.65px] absolute top-[66px] left-[120px]">
                           <div className="inline-flex items-center gap-[7.46px] p-[3.73px] bg-[#ffffff33] rounded-[92.31px] border-[0.7px] border-solid border-[#ffffff1a] shadow-[16.87px_16.87px_28.11px_#232f1a0f,5.62px_5.62px_28.11px_#232f1a0f,16.87px_16.87px_28.11px_#232f1a0f] backdrop-blur-[7.03px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(7.03px)_brightness(100%)]">
@@ -150,15 +147,13 @@ export const UserExperienceSection = () => {
                           </div>
                         </div>
 
-                        <img
-                          className="absolute top-[calc(50.00%_-_7px)] right-[118px] w-[15px] h-4"
+                        <Image                           className="absolute top-[calc(50.00%_-_7px)] right-[118px] w-[15px] h-4"
                           alt="Pointer"
                           src="/pointer.png"
-                        />
+                        width={800} height={600} />
                       </div> */}
 <div className="relative w-full flex justify-center">
-  <img
-    src="/bars.png"
+  <Image     src="/bars.png"
     alt="Bars"
     className="
       w-full
@@ -169,7 +164,7 @@ export const UserExperienceSection = () => {
       lg:mt-10 
       mt-0
     "
-  />
+  width={800} height={600} />
 </div>
 
                     
@@ -192,25 +187,22 @@ export const UserExperienceSection = () => {
 
             <Card className="relative bg-[#1d1c20] rounded-2xl sm:rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)] border-0">
               <CardContent className="relative h-auto min-h-[200px] sm:min-h-[240px] md:min-h-[260px] lg:h-[273px] p-4 sm:p-5 md:p-6 lg:p-0 flex flex-col lg:flex-row items-center lg:items-start gap-4 sm:gap-5 md:gap-6 lg:gap-0">
-                <img
-                  className="hidden lg:block absolute top-[149px] left-[-257px] w-[850px] h-[362px]"
+                <Image                   className="hidden lg:block absolute top-[149px] left-[-257px] w-[850px] h-[362px]"
                   alt="Rectangle"
                   src="/rectangle-5.svg"
-                />
-                <img
-                  className="hidden lg:block absolute top-[149px] left-[193px] w-[850px] h-[362px]"
+                width={800} height={600} />
+                <Image                   className="hidden lg:block absolute top-[149px] left-[193px] w-[850px] h-[362px]"
                   alt="Rectangle"
                   src="/rectangle.svg"
-                />
+                width={800} height={600} />
 
                 <div className="relative lg:absolute lg:top-8 lg:left-[29px] w-full sm:w-[239px] max-w-full  lg:max-w-[239px] h-auto lg:h-[209px]">
                   <div className="w-full sm:w-[216px] h-auto sm:h-[173px] gap-3 sm:gap-[18px] p-4 sm:pl-[20.25px] sm:pr-[92.27px] sm:py-[18px] rounded-[13.5px] border-[1.56px] border-solid flex flex-col items-start relative sm:absolute top-0 left-0 bg-[#8989890d] border-[#ffffff0a]">
                     <div className="inline-flex items-center gap-[9px]">
-                      <img
-                        className="w-12 h-12 sm:w-[63.26px] sm:h-[63.26px] rounded-[14px] object-cover"
+                      <Image                         className="w-12 h-12 sm:w-[63.26px] sm:h-[63.26px] rounded-[14px] object-cover"
                         alt="Image"
                         src="/image-2.png"
-                      />
+                      width={800} height={600} />
                     </div>
                     <div className="flex flex-col items-start gap-2 sm:gap-[9px] w-full">
                       <div className="flex flex-col items-start justify-center gap-1 sm:gap-[11.25px] w-full">
@@ -223,11 +215,10 @@ export const UserExperienceSection = () => {
                       </div>
                     </div>
                   </div>
-                  <img
-                    className="hidden sm:block absolute top-[106px] left-[124px] w-[153px] h-[135px]"
+                  <Image                     className="hidden sm:block absolute top-[106px] left-[124px] w-[153px] h-[135px]"
                     alt="Group"
                     src="/group-691314571.png"
-                  />
+                  width={800} height={600} />
                 </div>
 
                 <div className="relative lg:absolute lg:top-[calc(50.00%_-_89px)] lg:left-72 inline-flex flex-col items-start gap-3 sm:gap-4 md:gap-9 w-full lg:w-auto">
@@ -252,16 +243,14 @@ export const UserExperienceSection = () => {
 
           <Card className="relative bg-[#1d1c20] rounded-2xl sm:rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)] border-0">
             <CardContent className="relative h-auto min-h-[200px] sm:min-h-[240px] md:min-h-[260px] lg:h-[273px] p-4 sm:p-5 md:p-6 lg:p-0 flex flex-col lg:flex-row items-center lg:items-start gap-4 sm:gap-5 md:gap-6 lg:gap-0 justify-between">
-              <img
-                  className="hidden lg:block absolute top-[169px] left-[-157px] w-[850px] h-[362px]"
+              <Image                   className="hidden lg:block absolute top-[169px] left-[-157px] w-[850px] h-[362px]"
                   alt="Rectangle"
                   src="/rectangle-5.svg"
-                />
-                <img
-                  className="hidden lg:block absolute top-[169px] -right-[100px] w-[850px] h-[362px]"
+                width={800} height={600} />
+                <Image                   className="hidden lg:block absolute top-[169px] -right-[100px] w-[850px] h-[362px]"
                   alt="Rectangle"
                   src="/rectangle.svg"
-                />
+                width={800} height={600} />
 
               <div className="relative lg:absolute lg:top-[calc(50.00%_-_51px)] lg:left-[83px] inline-flex flex-col items-start gap-3 sm:gap-4 md:gap-9 order-2 lg:order-1 w-full lg:w-auto">
                 <div className="inline-flex flex-col items-start gap-2 sm:gap-[9.39px] px-1">
@@ -277,11 +266,10 @@ export const UserExperienceSection = () => {
 
               <div className="relative lg:absolute w-full sm:w-[337px] lg:max-w-[337px] max-w-[100%] h-auto sm:h-[188px] gap-3 sm:gap-[19.8px] p-4 sm:pl-[22.27px] sm:pr-[101.45px] sm:py-[19.8px] lg:top-10 lg:left-[674px] rounded-[14.85px] border-[1.72px] border-solid flex flex-col items-start bg-[#8989890d] border-[#ffffff0a] order-1 lg:order-2">
                 <div className="inline-flex items-center gap-[9.9px]">
-                  <img
-                    className="w-14 h-14 sm:w-[69.56px] sm:h-[69.56px] rounded-[18px] object-cover"
+                  <Image                     className="w-14 h-14 sm:w-[69.56px] sm:h-[69.56px] rounded-[18px] object-cover"
                     alt="Image"
                     src="/image-2-1.png"
-                  />
+                  width={800} height={600} />
                 </div>
                 <div className="flex flex-col items-start gap-[5.9px] w-full">
                   <div className="flex flex-col items-start justify-center gap-1 sm:gap-[8.37px] w-full">
@@ -302,17 +290,15 @@ export const UserExperienceSection = () => {
                 </div>
               </div>
 
-              <img
-                className="hidden lg:block absolute top-[5px] left-[892px] w-[294px] h-[168px]"
+              <Image                 className="hidden lg:block absolute top-[5px] left-[892px] w-[294px] h-[168px]"
                 alt="Content"
                 src="/content.svg"
-              />
+              width={800} height={600} />
 
-              <img
-                className="hidden lg:block absolute top-[111px] left-[839px] w-24 h-[97px]"
+              <Image                 className="hidden lg:block absolute top-[111px] left-[839px] w-24 h-[97px]"
                 alt="Vector"
                 src="/vector-13.svg"
-              />
+              width={800} height={600} />
             </CardContent>
           </Card>
         </div>

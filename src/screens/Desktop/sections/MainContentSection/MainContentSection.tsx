@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import Image from "next/image";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
 import { Modal } from "../../../../components/ui/Modal";
@@ -319,23 +320,20 @@ export const MainContentSection = () => {
         style={{ backgroundImage: "url(/div-lazy-background-image.png)" }}
       >
         <div className="absolute top-[-9.66%] left-[-5.32%] w-[110.64%] h-[31.46%] opacity-50 flex items-start pt-[221.34px]">
-          <img
-            className="absolute w-full h-full top-[-4682.08%] left-[-2.65%]"
+          <Image             className="absolute w-full h-full top-[-4682.08%] left-[-2.65%]"
             alt="Div lazy background"
             src="/div-lazy-background-image-mask.png"
-          />
-          <img
-            className="relative flex-1 h-px mb-[-1.00px]"
+          width={800} height={600} />
+          <Image             className="relative flex-1 h-px mb-[-1.00px]"
             alt="Div"
             src="/div.svg"
-          />
+          width={800} height={600} />
         </div>
 
-        <img
-          className="absolute w-full h-full top-0 left-0 rounded-lg "
+        <Image           className="absolute w-full h-full top-0 left-0 rounded-lg "
           alt="Image"
           src="/bluebg.png"
-        />
+        width={800} height={600} />
 
         <div className="relative flex flex-col items-center gap-4 mx-auto px-0 lg:px-4  py-[70px] lg:py-[143px]">
           <h2 className="font-bold text-[26px] sm:text-[56px]  leading-[34px] max-w-[755px] text-center sm:leading-[48px] md:leading-[58px] lg:leading-[67.2px] tracking-[0] [font-family:'Inter',Helvetica] bg-[linear-gradient(180deg,rgba(255,255,255,1)_22%,rgba(255,255,255,0.7)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent]">

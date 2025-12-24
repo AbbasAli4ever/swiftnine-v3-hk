@@ -1,4 +1,5 @@
 import { MailIcon, MapPin, PhoneIcon } from "lucide-react";
+import Image from "next/image";
 <link rel="preload" as="image" href="/footerbgse.webp" />
 
 
@@ -14,11 +15,10 @@ export const SiteFooterSection = () => {
    <footer className="relative flex flex-col w-full pt-[49px] pb-12 px-4 lg:px-36 border-t border-[#9767e433]">
   {/* Background Image */}
   <div className="absolute inset-0 z-0">
-    <img
-      src="/footerbgse.webp"
+    <Image       src="/footerbgse.webp"
       alt="Footer Background"
       className="w-full h-full object-cover opacity-70"
-    />
+    width={800} height={600} />
   </div>
 
   {/* Foreground Content */}
@@ -27,11 +27,10 @@ export const SiteFooterSection = () => {
     <div className="flex flex-col p-8 items-start justify-center w-full gap-10 lg:flex-row lg:gap-8">
       {/* Left Column */}
       <div className="flex flex-col w-full lg:w-[560px] items-start gap-4">
-        <img
-          className="w-[160px] lg:w-[214px] h-auto"
+        <Image           className="w-[160px] lg:w-[214px] h-auto"
           alt="Rectangle"
           src="/frame-427322003.webp"
-        />
+        width={800} height={600} />
         <p className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-base lg:text-lg tracking-[0] leading-6 lg:leading-7">
           Your Gateway to Global eCommerce
         </p>

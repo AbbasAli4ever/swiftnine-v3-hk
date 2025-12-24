@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { Card, CardContent } from "../../../../components/ui/card";
 
 const impactData = [
@@ -54,10 +55,10 @@ export const TestimonialsSection = () => {
                 </p>
               </div>
 
-              <img
-                className="absolute top-[-150px] sm:top-[-200px] md:top-[-250px] lg:top-[-299px] left-[-80px] sm:left-[-100px] md:left-[-130px] lg:left-[-168px] w-[150px] sm:w-[200px] md:w-[250px] lg:w-[297px] h-auto object-contain"
+              <Image                 className="absolute top-[-150px] sm:top-[-200px] md:top-[-250px] lg:top-[-299px] left-[-80px] sm:left-[-100px] md:left-[-130px] lg:left-[-168px] w-[150px] sm:w-[200px] md:w-[250px] lg:w-[297px] h-auto object-contain"
                 alt="Rectangle"
                 src={item.backgroundImage}
+                fill
               />
             </CardContent>
           </Card>

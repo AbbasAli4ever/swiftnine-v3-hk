@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { Avatar, AvatarFallback, AvatarImage } from "./avatar";
 
 
@@ -20,7 +21,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
       {/* Inner content */}
     <div className="relative z-10 flex flex-col flex-1 p-4 sm:p-5 pb-0 overflow-hidden">
         {/* Stars */}
-            <img className="w-full " alt="Stars" src={stars} width={120} height={24} />
+            <Image className="w-full " alt="Stars" src={stars} width={120} height={24} />
 
         {/* Text - scrollable if too long */}
         <p className="text-sm text-neutral-400 font-inter flex-1 overflow-y-auto pt-2 pr-1">

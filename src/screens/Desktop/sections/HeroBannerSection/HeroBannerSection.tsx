@@ -3,6 +3,7 @@ import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import gsap from "gsap";
 import { Modal } from "../../../../components/ui/Modal";
+import Image from "next/image";
 const featureBadges = [
   {
     text: "Insider‑backed Hong Kong setup",
@@ -17,8 +18,8 @@ const featureBadges = [
 
 export const HeroBannerSection = () => {
   const [showCalendly, setShowCalendly] = useState(false);
-  const illustrationRef = useRef<HTMLImageElement>(null);
-  const mobileIllustrationRef = useRef<HTMLImageElement>(null);
+  const illustrationRef = useRef<HTMLDivElement>(null);
+  const mobileIllustrationRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const imagesToPreload = [
@@ -29,9 +30,11 @@ export const HeroBannerSection = () => {
     const loadedImages: HTMLImageElement[] = [];
 
     imagesToPreload.forEach((src) => {
-      const img = new Image();
-      img.src = src;
-      loadedImages.push(img);
+      if (typeof window !== 'undefined') {
+        const img = window.Image ? new window.Image() : document.createElement('img');
+        img.src = src;
+        loadedImages.push(img);
+      }
     });
 
     return () => {
@@ -41,7 +44,7 @@ export const HeroBannerSection = () => {
   }, []);
 
   useEffect(() => {
-    const animate = (el: HTMLImageElement | null) => {
+    const animate = (el: HTMLElement | null) => {
       if (!el) return;
 
       gsap.fromTo(
@@ -75,14 +78,19 @@ export const HeroBannerSection = () => {
         className="absolute mt-[-290px] lg:top-[100px] left-0 w-full h-full sm:h-[600px] md:h-[800px] lg:h-[1054px] object-none"
         alt="Light"
         src="/light-1.png"
+        sizes="100vw"
       />
 
-      <img
-        ref={illustrationRef}
-        className="relative w-full max-w-[400px] sm:max-w-[600px] md:max-w-[900px]  lg:max-w-[1200px] xl:max-w-[1400px] h-[180px] lg:h-[100%] object-contain mx-auto"
-        alt="Illustration"
-        src="/nillus.svg"
-      />
+      <div ref={illustrationRef} className="relative w-full max-w-[400px] sm:max-w-[600px] md:max-w-[900px]  lg:max-w-[1200px] xl:max-w-[1400px] h-[180px] lg:h-[100%] mx-auto">
+        <Image
+          className="w-full h-full object-contain"
+          alt="Illustration"
+          src="/nillus.svg"
+          width={1400}
+          height={800}
+          priority
+        />
+      </div>
 
       {/* <img
         ref={mobileIllustrationRef}

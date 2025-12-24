@@ -5,6 +5,7 @@ import { Card, CardContent } from "../../../../components/ui/card";
 import gsap from "gsap";
 
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import Image from "next/image";
 
 import { testimonials, videoTestimonials } from "../../../../data/testimonials";
 
@@ -158,10 +159,13 @@ export const GeneralSection = () => {
         {/* Swipe Hint GIF - Mobile Only */}
         {showSwipeHint && (
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-[70] sm:hidden pointer-events-none">
-            <img
+            <Image
               src="/videos/swipeleftgif.gif"
               alt="Swipe left hint"
               className="w-24 h-24 drop-shadow-2xl"
+              width={96}
+              height={96}
+              unoptimized
             />
           </div>
         )}
@@ -207,9 +211,12 @@ export const GeneralSection = () => {
                     onClick={() => toggleMute(index)}
                     className="absolute z-20 flex items-center justify-center w-10 h-10 text-white rounded-full top-4 right-4 bg-white/20 backdrop-blur-md"
                   >
-                    <img
+                    <Image
                       src={mutedStates[index] ? "/mute.png" : "/unmute.png"}
                       className="w-5 h-5"
+                      alt={mutedStates[index] ? "Muted" : "Unmuted"}
+                      width={20}
+                      height={20}
                     />
                   </button>
                 </CardContent>
@@ -220,18 +227,22 @@ export const GeneralSection = () => {
 
         {/* Navigation Buttons */}
         <button className="prevBtn hidden sm:flex absolute left-[-50px] top-1/2 -translate-y-1/2 z-[60] bg-white/15 hover:bg-white/25 backdrop-blur-md text-white  rounded-full items-center justify-center">
-          <img
-            src="/left-arrow.png" // ← replace with your image path
+          <Image
+            src="/left-arrow.png"
             alt="Previous"
-            className="w-15 h-15 object-contain"
+            className="w-10 h-10 object-contain"
+            width={60}
+            height={60}
           />
         </button>
 
         <button className="nextBtn hidden sm:flex absolute right-[-50px] top-1/2 -translate-y-1/2 z-[60] bg-white/15 hover:bg-white/25 backdrop-blur-md text-white rounded-full items-center justify-center">
-          <img
-            src="/right-arrow.png" // ← replace with your image path
+          <Image
+            src="/right-arrow.png"
             alt="Next"
-            className="w-15 h-15 object-contain"
+            className="w-10 h-10 object-contain"
+            width={60}
+            height={60}
           />
         </button>
       </div>
@@ -239,7 +250,7 @@ export const GeneralSection = () => {
       {/* ====================== BOTTOM SCROLLER ====================== */}
       <div
         ref={wrapperRef}
-        className="relative w-full max-w-[1216px] h-[330px] lg:h-[260px] overflow-hidden"
+        className="relative w-full max-w-[1216px] h-[330px] lg:h-[300px] overflow-hidden"
       >
         <div
           ref={row1Ref}
