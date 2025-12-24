@@ -355,12 +355,32 @@ export const MainContentSection = () => {
           <div className="flex flex-col items-center gap-3 mt-1 lg:mt-8">
             <div className="flex w-auto flex-col sm:flex-row items-center justify-center mx-auto lg:w-full gap-3">
              <Button
-              onClick={() =>
-                window.open(
-                  "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
-                  "_blank"
-                )
-              }
+             onClick={() => {
+                      // ✅ Google Analytics event (if gtag is available)
+                      if (
+                        typeof window !== "undefined" &&
+                        (window as any).gtag
+                      ) {
+                        (window as any).gtag("event", "contact_button_click", {
+                          event_category: "engagement",
+                          event_label: "Claim HK Company",
+                        });
+                      }
+
+                      // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
+                      if (
+                        typeof window !== "undefined" &&
+                        (window as any).fbq
+                      ) {
+                        (window as any).fbq("track", "Contact");
+                      }
+
+                      // ✅ Open WhatsApp link in a new tab
+                      window.open(
+                        "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                        "_blank"
+                      );
+                    }}
               className="
     relative
     w-full sm:w-auto

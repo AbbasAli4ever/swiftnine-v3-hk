@@ -10,11 +10,7 @@ const pricingPlans = [
     title: "Starter Shield",
     subtitle: "Perfect for testing new markets",
     badge: "HK Company + Airwallex Only",
-    features: [
-      "Full company registration",
-      "Airwallex banking account",
-      
-    ],
+    features: ["Full company registration", "Airwallex banking account"],
     investment: {
       own: "€1,800",
       nominee: "€2,200",
@@ -69,12 +65,9 @@ export const PricingPlansSection = () => {
     <section className="flex flex-col items-center gap-8 sm:gap-12 md:gap-16 lg:gap-[63px] py-8 sm:py-12 md:py-16 lg:py-20 w-full px-4 sm:px-6 md:px-8">
       <header className="flex flex-col justify-center gap-4 sm:gap-5 md:gap-[19.38px] items-center w-full">
         <h2 className="font-bold text-[26px] leading-[34px] sm:text-[40px] md:text-[48px] lg:text-[56px]  text-center tracking-tight font-['Inter'] text-transparent bg-clip-text bg-[radial-gradient(50%_50%_at_44%_21%,rgba(146,67,255,1)_0%,rgba(255,255,255,1)_100%)] px-2">
-          Choose Your {" "}
-      
-  <span className="[font-family:'Inter',Helvetica] ">
-               Armor Level
-              </span>
-                </h2>
+          Choose Your{" "}
+          <span className="[font-family:'Inter',Helvetica] ">Armor Level</span>
+        </h2>
         <p className="max-w-[658px] px-2 text-[#6f6f6f] text-sm sm:text-base md:text-lg text-center leading-relaxed">
           Choose a plan that suits your needs and budget. Each plan is designed
           to offer maximum value and flexibility.
@@ -89,17 +82,15 @@ export const PricingPlansSection = () => {
             height={24}
           />
           <AlertDescription className="font-['Open_Sans'] text-[#d03232] text-xs sm:text-sm md:text-base text-center leading-tight sm:leading-normal">
-            Prices Increase December 15 • Lock in current pricing before December 15
+            Prices Increase December 15 • Lock in current pricing before
+            December 15
           </AlertDescription>
         </Alert>
       </header>
 
       <div className="relative flex flex-col lg:flex-row items-stretch justify-center gap-6 sm:gap-8 md:gap-[24px] lg:gap-[38.75px] w-full max-w-[1280px]">
         {pricingPlans.map((plan, index) => (
-          <div
-            className="w-full lg:w-[388px] flex justify-center"
-            key={index}
-          >
+          <div className="w-full lg:w-[388px] flex justify-center" key={index}>
             <Card
               className={`flex flex-col w-full ${
                 plan.highlighted
@@ -156,9 +147,7 @@ export const PricingPlansSection = () => {
                             <div className="w-5 h-5 sm:w-[23.25px] sm:h-[23.25px] bg-[url(/check.svg)] bg-[100%_100%] flex-shrink-0 mt-0.5" />
                             <span
                               className={`[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-sm sm:text-base md:text-[17.4px] tracking-[0] leading-[20px] sm:leading-[22px] md:leading-[24.4px] ${
-                                feature.includes("\n")
-                                  ? ""
-                                  : ""
+                                feature.includes("\n") ? "" : ""
                               }`}
                             >
                               {feature.split("\n").map((line, lineIndex) => (
@@ -179,48 +168,60 @@ export const PricingPlansSection = () => {
                 {/* Bottom - Investment & Button */}
                 <div className="flex flex-col w-full gap-3 sm:gap-4 mt-4 sm:mt-5">
                   <div className="flex flex-col gap-3 sm:gap-4 p-3 sm:p-4 w-full bg-[#ffffff12] rounded-xl sm:rounded-2xl overflow-hidden relative">
-                  <div className="flex gap-3 sm:gap-[23.25px] w-full">
-                    <span className="[font-family:'Inter',Helvetica] font-normal text-white text-sm sm:text-base md:text-[17.4px]">
-                      Your Investment:
-                    </span>
-                  </div>
+                    <div className="flex gap-3 sm:gap-[23.25px] w-full">
+                      <span className="[font-family:'Inter',Helvetica] font-normal text-white text-sm sm:text-base md:text-[17.4px]">
+                        Your Investment:
+                      </span>
+                    </div>
 
-                  <div className="flex flex-col justify-start gap-1 sm:gap-[6px]">
-                    <span className="text-white text-lg sm:text-xl md:text-[24px] font-medium">
-                      Own Name: <span className="text-[#b583fe]">{plan.investment?.own}</span>
-                    </span>
-                    <span className="text-white text-lg sm:text-xl md:text-[24px] font-medium">
-                      With Nominee: <span className="text-[#b583fe]">{plan.investment?.nominee}</span>
-                    </span>
-                  </div>
+                    <div className="flex flex-col justify-start gap-1 sm:gap-[6px]">
+                      <span className="text-white text-lg sm:text-xl md:text-[24px] font-medium">
+                        Own Name:{" "}
+                        <span className="text-[#b583fe]">
+                          {plan.investment?.own}
+                        </span>
+                      </span>
+                      <span className="text-white text-lg sm:text-xl md:text-[24px] font-medium">
+                        With Nominee:{" "}
+                        <span className="text-[#b583fe]">
+                          {plan.investment?.nominee}
+                        </span>
+                      </span>
+                    </div>
 
-                  {plan.highlighted && (
-                    <div className="hidden sm:block absolute top-16 left-[calc(50%-132px)] w-[264px] h-[264px] bg-[#863cff] rounded-full blur-[62px] pointer-events-none" />
-                  )}
-                </div>
+                    {plan.highlighted && (
+                      <div className="hidden sm:block absolute top-16 left-[calc(50%-132px)] w-[264px] h-[264px] bg-[#863cff] rounded-full blur-[62px] pointer-events-none" />
+                    )}
+                  </div>
 
                   <Button
                     variant={plan.buttonVariant}
-                      onClick={() => {
-            // ✅ Google Analytics event (if gtag is available)
-            if (typeof window !== "undefined" && (window as any).gtag) {
-              (window as any).gtag("event", "contact_button_click", {
-                event_category: "engagement",
-                event_label: "Claim HK Company",
-              });
-            }
+                    onClick={() => {
+                      // ✅ Google Analytics event (if gtag is available)
+                      if (
+                        typeof window !== "undefined" &&
+                        (window as any).gtag
+                      ) {
+                        (window as any).gtag("event", "contact_button_click", {
+                          event_category: "engagement",
+                          event_label: "Claim HK Company",
+                        });
+                      }
 
-            // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
-            if (typeof window !== "undefined" && (window as any).fbq) {
-              (window as any).fbq("track", "Contact");
-            }
+                      // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
+                      if (
+                        typeof window !== "undefined" &&
+                        (window as any).fbq
+                      ) {
+                        (window as any).fbq("track", "Contact");
+                      }
 
-            // ✅ Open WhatsApp link in a new tab
-            window.open(
-              "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
-              "_blank"
-            );
-          }}
+                      // ✅ Open WhatsApp link in a new tab
+                      window.open(
+                        "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                        "_blank"
+                      );
+                    }}
                     className={`w-full h-auto px-4 sm:px-5 md:px-[23.25px] py-2 sm:py-2.5 md:py-[7.75px] rounded-full sm:rounded-[96.88px] ${
                       plan.highlighted
                         ? "overflow-hidden shadow-[0px_0.97px_1.94px_#0d0d120f] bg-[linear-gradient(0deg,rgba(109,5,254,1)_0%,rgba(109,5,254,1)_100%)] relative"

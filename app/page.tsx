@@ -143,15 +143,34 @@ export default function Home() {
 
       {/* Floating WhatsApp Button */}
       <a
-        href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
-        target="_blank"
+     target="_blank"
         rel="noopener noreferrer"
-        onClick={() =>
-          window.open(
-                  "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
-                  "_blank"
-                )
-        }
+       onClick={() => {
+                      // ✅ Google Analytics event (if gtag is available)
+                      if (
+                        typeof window !== "undefined" &&
+                        (window as any).gtag
+                      ) {
+                        (window as any).gtag("event", "contact_button_click", {
+                          event_category: "engagement",
+                          event_label: "Claim HK Company",
+                        });
+                      }
+
+                      // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
+                      if (
+                        typeof window !== "undefined" &&
+                        (window as any).fbq
+                      ) {
+                        (window as any).fbq("track", "Contact");
+                      }
+
+                      // ✅ Open WhatsApp link in a new tab
+                      window.open(
+                        "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                        "_blank"
+                      );
+                    }}
         className="whatsapp-float fixed bottom-5 right-5 sm:bottom-8 sm:right-8 text-white rounded-full shadow-lg transition-all duration-300 z-[1000] flex items-center justify-center"
       >
         <Image

@@ -30,8 +30,10 @@ export const HeroBannerSection = () => {
     const loadedImages: HTMLImageElement[] = [];
 
     imagesToPreload.forEach((src) => {
-      if (typeof window !== 'undefined') {
-        const img = window.Image ? new window.Image() : document.createElement('img');
+      if (typeof window !== "undefined") {
+        const img = window.Image
+          ? new window.Image()
+          : document.createElement("img");
         img.src = src;
         loadedImages.push(img);
       }
@@ -81,7 +83,10 @@ export const HeroBannerSection = () => {
         sizes="100vw"
       />
 
-      <div ref={illustrationRef} className="relative w-full max-w-[400px] sm:max-w-[600px] md:max-w-[900px]  lg:max-w-[1200px] xl:max-w-[1400px] h-[180px] lg:h-[100%] mx-auto">
+      <div
+        ref={illustrationRef}
+        className="relative w-full max-w-[400px] sm:max-w-[600px] md:max-w-[900px]  lg:max-w-[1200px] xl:max-w-[1400px] h-[180px] lg:h-[100%] mx-auto"
+      >
         <Image
           className="w-full h-full object-contain"
           alt="Illustration"
@@ -169,12 +174,32 @@ export const HeroBannerSection = () => {
         <div className="flex flex-col items-start w-full gap-4 sm:gap-5">
           <div className="flex w-auto flex-col sm:flex-row items-center justify-center mx-auto lg:w-full gap-3">
             <Button
-              onClick={() =>
-                window.open(
-                  "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
-                  "_blank"
-                )
-              }
+             onClick={() => {
+                      // ✅ Google Analytics event (if gtag is available)
+                      if (
+                        typeof window !== "undefined" &&
+                        (window as any).gtag
+                      ) {
+                        (window as any).gtag("event", "contact_button_click", {
+                          event_category: "engagement",
+                          event_label: "Claim HK Company",
+                        });
+                      }
+
+                      // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
+                      if (
+                        typeof window !== "undefined" &&
+                        (window as any).fbq
+                      ) {
+                        (window as any).fbq("track", "Contact");
+                      }
+
+                      // ✅ Open WhatsApp link in a new tab
+                      window.open(
+                        "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                        "_blank"
+                      );
+                    }}
               className="
     relative
     w-full sm:w-auto

@@ -194,12 +194,32 @@ export const SpecialistServicesSection = () => {
 </div>
               <div className="relative px-4 sm:px-5 md:px-[25px] mt-4 sm:mt-5 md:mt-[21px]">
                 <Button 
-                onClick={() =>
-                window.open(
-                  "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
-                  "_blank"
-                )
-              }
+               onClick={() => {
+                      // ✅ Google Analytics event (if gtag is available)
+                      if (
+                        typeof window !== "undefined" &&
+                        (window as any).gtag
+                      ) {
+                        (window as any).gtag("event", "contact_button_click", {
+                          event_category: "engagement",
+                          event_label: "Claim HK Company",
+                        });
+                      }
+
+                      // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
+                      if (
+                        typeof window !== "undefined" &&
+                        (window as any).fbq
+                      ) {
+                        (window as any).fbq("track", "Contact");
+                      }
+
+                      // ✅ Open WhatsApp link in a new tab
+                      window.open(
+                        "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
+                        "_blank"
+                      );
+                    }}
                 className="w-full h-11 sm:h-12 md:h-[50px] rounded-full sm:rounded-[96.88px] shadow-[0px_0.97px_1.94px_#0d0d120f] bg-[linear-gradient(0deg,rgba(109,5,254,1)_0%,rgba(109,5,254,1)_100%)] hover:bg-[linear-gradient(0deg,rgba(109,5,254,0.9)_0%,rgba(109,5,254,0.9)_100%)] border-0 relative overflow-hidden">
                   <div className="hidden sm:block absolute top-[37px] left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
                   <span className="[font-family:'Inter',Helvetica] font-medium  text-[#ffffff] text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 relative px-2">
