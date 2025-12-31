@@ -41,32 +41,33 @@ export const LayoutWrapperSection = () => {
         <div className="flex flex-col items-center w-full gap-4 md:gap-4">
           <div className="flex items-center justify-center w-full">
             <Button
-            onClick={() => {
-                      // ✅ Google Analytics event (if gtag is available)
-                      if (
-                        typeof window !== "undefined" &&
-                        (window as any).gtag
-                      ) {
-                        (window as any).gtag("event", "contact_button_click", {
-                          event_category: "engagement",
-                          event_label: "Claim HK Company",
-                        });
-                      }
+             onClick={() => {
+    // ✅ Google Analytics
+    if (typeof window !== "undefined" && (window as any).gtag) {
+      (window as any).gtag("event", "contact_button_click", {
+        event_category: "engagement",
+        event_label: "Claim HK Company",
+      });
+    }
 
-                      // ✅ Meta Pixel tracking (optional — if you use Facebook Pixel)
-                      if (
-                        typeof window !== "undefined" &&
-                        (window as any).fbq
-                      ) {
-                        (window as any).fbq("track", "Contact");
-                      }
+    // ✅ Meta Pixel
+    if (typeof window !== "undefined" && (window as any).fbq) {
+      (window as any).fbq("track", "Contact");
+    }
 
-                      // ✅ Open WhatsApp link in a new tab
-                      window.open(
-                        "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions",
-                        "_blank"
-                      );
-                    }}
+    // ✅ Detect UTM source
+    const params = new URLSearchParams(window.location.search);
+    const utmSource = params.get("utm_source");
+
+    // ✅ WhatsApp message logic
+    const whatsappUrl =
+      utmSource === "google"
+        ? "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team%2C%20I%20found%20you%20on%20Google!%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
+        : "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions";
+
+    // ✅ Open WhatsApp
+    window.open(whatsappUrl, "_blank");
+  }}
              className="inline-flex items-center justify-center gap-2 px-4 sm:px-6 py-3 bg-[#6d05fe] rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe] relative w-full sm:w-auto max-w-full">
               <div className="absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px] hidden sm:block" />
               <span className="relative [font-family:'Inter',Helvetica] font-medium text-[#ffffff] text-[11px] lg:text-[17px] tracking-[-0.36px] leading-tight sm:leading-7 text-center sm:whitespace-nowrap">

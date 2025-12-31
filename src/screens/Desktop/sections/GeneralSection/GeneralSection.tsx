@@ -250,7 +250,7 @@ export const GeneralSection = () => {
       {/* ====================== BOTTOM SCROLLER ====================== */}
       <div
         ref={wrapperRef}
-        className="relative w-full max-w-[1216px] h-[330px] lg:h-[300px] overflow-hidden"
+        className="relative w-full max-w-[1216px] h-[330px] lg:h-[350px] overflow-hidden"
       >
         <div
           ref={row1Ref}
