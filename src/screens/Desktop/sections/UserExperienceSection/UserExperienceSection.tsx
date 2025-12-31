@@ -4,28 +4,7 @@ import React from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Card, CardContent } from "../../../../components/ui/card";
 
-// const riskCards = [
-//   {
-//     id: 1,
-//     type: "revenue",
-//     title: "Scaling triggers\nhidden risk flags",
-//     description: "Even just $1k/day can cause instant reviews & freezes",
-//   },
-//   {
-//     id: 2,
-//     type: "stripe",
-//     title: "Stripe lock your money\nwithout warning",
-//     description:
-//       "Even for legit transactions, Stripe can\nhold your funds 120–180+ days without\nclear updates",
-//   },
-//   {
-//     id: 3,
-//     type: "shopify",
-//     title: "They always side with the buyer",
-//     description:
-//       "They refund clients without asking, leaving you to absorb the loss—even for legitimate sales.",
-//   },
-// ];
+
 
 export const UserExperienceSection = () => {
   return (
