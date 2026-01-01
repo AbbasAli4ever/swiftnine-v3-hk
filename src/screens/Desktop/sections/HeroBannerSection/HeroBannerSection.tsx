@@ -21,29 +21,7 @@ export const HeroBannerSection = () => {
   const illustrationRef = useRef<HTMLDivElement>(null);
   const mobileIllustrationRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    const imagesToPreload = [
-      "/bgse.webp",
-      "/illustration.svg",
-      "/Millustration.svg",
-    ];
-    const loadedImages: HTMLImageElement[] = [];
-
-    imagesToPreload.forEach((src) => {
-      if (typeof window !== "undefined") {
-        const img = window.Image
-          ? new window.Image()
-          : document.createElement("img");
-        img.src = src;
-        loadedImages.push(img);
-      }
-    });
-
-    return () => {
-      // Cleanup references to allow GC
-      loadedImages.length = 0;
-    };
-  }, []);
+  
 
   useEffect(() => {
     const animate = (el: HTMLElement | null) => {
@@ -78,8 +56,12 @@ export const HeroBannerSection = () => {
     <section className="flex flex-col w-full items-center gap-4 sm:gap-5 md:gap-[22px] px-4 sm:px-6 md:px-8 lg:px-0 py-8 sm:py-12 md:py-16 relative">
       <img
         className="absolute mt-[-290px] lg:top-[100px] left-0 w-full h-full sm:h-[600px] md:h-[800px] lg:h-[1054px] object-none"
-        alt="Light"
+        alt="Light background"
         src="/Bg-Light.png"
+        width={1920}
+        height={1054}
+        // quality={75}
+        // priority
         sizes="100vw"
       />
 
