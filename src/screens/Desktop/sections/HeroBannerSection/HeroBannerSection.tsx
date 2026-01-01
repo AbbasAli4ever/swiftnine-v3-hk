@@ -147,7 +147,7 @@ export const HeroBannerSection = () => {
                 {featureBadges.slice(0, 2).map((badge, index) => (
                   <Badge
                     key={index}
-                    className=" sm:w-auto h-auto w-auto sm:h-10 bg-[#29292a] inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] border-0 hover:bg-[#1d1c20b2]"
+                    className=" sm:w-auto h-auto w-auto sm:h-10 bg-[#29292a] inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] border-0 "
                   >
                     <span className="[font-family:'Inter',Helvetica] font-normal text-green-400 text-sm sm:text-base text-center tracking-[0] leading-5 sm:leading-6 flex-shrink-0">
                       ✓
@@ -159,7 +159,7 @@ export const HeroBannerSection = () => {
                 ))}
               </div>
 
-              <Badge className="w-auto sm:w-auto h-auto sm:h-10 bg-[#29292a] inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] border-0 hover:bg-[#1d1c20b2]">
+              <Badge className="w-auto sm:w-auto h-auto sm:h-10 bg-[#29292a] inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-4 py-2 rounded-xl backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] border-0 ">
                 <span className="[font-family:'Inter',Helvetica] font-normal text-green-400 text-sm sm:text-base text-center tracking-[0] leading-5 sm:leading-6 flex-shrink-0">
                   ✓
                 </span>

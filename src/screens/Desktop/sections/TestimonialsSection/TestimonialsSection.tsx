@@ -55,10 +55,11 @@ export const TestimonialsSection = () => {
                 </p>
               </div>
 
-              <Image                 className="absolute top-[-150px] sm:top-[-200px] md:top-[-250px] lg:top-[-299px] left-[-80px] sm:left-[-100px] md:left-[-130px] lg:left-[-168px] w-[150px] sm:w-[200px] md:w-[250px] lg:w-[297px] h-auto object-contain"
+              <img                 className="absolute top-[-150px] sm:top-[-200px] md:top-[-250px] lg:top-[-209px] left-[-80px]  lg:left-[-108px] w-[150px] sm:w-[200px] md:w-[250px] lg:w-[277px] h-auto object-contain"
                 alt="Rectangle"
                 src={item.backgroundImage}
-                fill
+             width={100}
+             height={100}
               />
             </CardContent>
           </Card>
