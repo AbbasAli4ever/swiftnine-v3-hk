@@ -221,7 +221,25 @@ export const SpecialistServicesSection = () => {
     // ✅ Open WhatsApp
     window.open(whatsappUrl, "_blank");
   }}
-                className="w-full h-11 sm:h-12 md:h-[50px] rounded-full sm:rounded-[96.88px] shadow-[0px_0.97px_1.94px_#0d0d120f] bg-[linear-gradient(0deg,rgba(109,5,254,1)_0%,rgba(109,5,254,1)_100%)] hover:bg-[linear-gradient(0deg,rgba(109,5,254,0.9)_0%,rgba(109,5,254,0.9)_100%)] border-0 relative overflow-hidden">
+                      className="
+    relative
+    w-full sm:w-auto
+    inline-flex items-center justify-center gap-2
+    px-3 sm:px-7 py-2.5 sm:py-6
+    rounded-xl
+    bg-[#6d05fe]
+    text-white
+    font-bold
+    overflow-hidden
+
+    shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3]
+    transition-all duration-300 ease-out
+    hover:scale-[1.03]
+    hover:-translate-y-1
+    hover:shadow-[0_12px_30px_rgba(109,5,254,0.45)]
+    hover:bg-gradient-to-r hover:from-[#7f2bff] hover:to-[#5b00e6]
+    active:scale-[0.98]
+    ">
                   <div className="hidden sm:block absolute top-[37px] left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
                   <span className="[font-family:'Inter',Helvetica] font-medium  text-[#ffffff] text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 relative px-2">
                     Start Your Hong Kong PSP Setup

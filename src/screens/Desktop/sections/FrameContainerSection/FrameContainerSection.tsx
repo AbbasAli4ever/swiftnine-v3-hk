@@ -365,7 +365,26 @@ export const FrameContainerSection = () => {
     // ✅ Open WhatsApp
     window.open(whatsappUrl, "_blank");
   }}
-           className="relative inline-flex items-center justify-center gap-2 px-6 sm:px-8 md:px-12 lg:px-[54px] py-2.5 sm:py-3 bg-[#6d05fe] rounded-lg sm:rounded-xl overflow-hidden shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3] backdrop-blur-[6px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(6px)_brightness(100%)] hover:bg-[#6d05fe]/90 w-full sm:w-auto max-w-full">
+                 className="
+    relative
+    w-full sm:w-auto
+    inline-flex items-center justify-center gap-2
+    px-3 sm:px-7 py-2.5 sm:py-6
+    rounded-xl
+    bg-[#6d05fe]
+    text-white
+    font-bold
+    overflow-hidden
+
+    shadow-[inset_0px_0px_22px_#f2f2f280,inset_0px_0px_0px_1px_#999999,inset_-2px_-2px_1px_-2px_#b3b3b3,inset_2px_2px_1px_-2px_#b3b3b3]
+
+    transition-all duration-300 ease-out
+    hover:scale-[1.03]
+    hover:-translate-y-1
+    hover:shadow-[0_12px_30px_rgba(109,5,254,0.45)]
+    hover:bg-gradient-to-r hover:from-[#7f2bff] hover:to-[#5b00e6]
+    active:scale-[0.98]
+  ">
             <div className="hidden sm:block absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px]" />
             <span className="relative [font-family:'Inter',Helvetica] font-medium  text-white text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 text-center">
               Start Your Hong Kong PSP Setup
