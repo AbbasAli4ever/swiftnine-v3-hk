@@ -1,3 +1,4 @@
+'use client'
 import { useEffect, useRef, useState } from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
@@ -53,17 +54,16 @@ export const HeroBannerSection = () => {
     animate(mobileIllustrationRef.current);
   }, []);
   return (
-    <section className="flex flex-col w-full items-center gap-4 sm:gap-5 md:gap-[22px] px-4 sm:px-6 md:px-8 lg:px-0 py-8 sm:py-12 md:py-16 relative">
-      <img
-        className="absolute mt-[-290px] lg:top-[100px] left-0 w-full h-full sm:h-[600px] md:h-[800px] lg:h-[1054px] object-none"
-        alt="Light background"
-        src="/Bg-Light.png"
-        width={1920}
-        height={1054}
-        // quality={75}
-        // priority
-        sizes="100vw"
-      />
+    <section className=" bg-flex flex-col w-full items-center gap-4 sm:gap-5 md:gap-[22px] px-4 sm:px-6 md:px-8 lg:px-0 py-8 sm:py-12 md:py-16 relative">
+  <Image
+  src="/Light.svg"   // 👈 convert to WebP (see next step)
+  alt="Light background"
+   fill
+  priority
+  fetchPriority="high"
+  sizes="100vw"
+  className="absolute lg:mt-[-50px] mt-[-290px]  left-0 object-cover"
+/>
 
       <div
         ref={illustrationRef}
@@ -91,7 +91,7 @@ export const HeroBannerSection = () => {
       <div className="relative flex flex-col items-center w-full gap-6 sm:gap-8 md:gap-10">
         <div className="relative flex flex-col items-center w-full gap-4 sm:gap-5 md:gap-6">
           <Badge className="inline-flex items-center justify-center gap-1.5 sm:gap-2 md:gap-2.5 px-2 sm:px-3 md:px-4 py-1 sm:py-1.5 bg-[#ffffff0f] rounded-[160px] border-0 hover:bg-[#ffffff0f] max-w-full">
-            <div className="relative w-[20px] h-[20px] sm:w-[24px] sm:h-[24px] md:w-[26px] md:h-[26px] bg-[url(/ellipse-157.png)] bg-cover bg-[50%_50%] flex-shrink-0" />
+            <div className="relative w-[20px] h-[20px] sm:w-[24px] sm:h-[24px] md:w-[26px] md:h-[26px] bg-[url(/ellipse-157.webp)] bg-cover bg-[50%_50%] flex-shrink-0" />
             <span className="[font-family:'Inter',Helvetica] text-[#ffffff] text-[11.5px] sm:text-sm md:text-base text-center tracking-[-0.32px] leading-6 sm:leading-7 md:leading-8 font-normal">
               2500+ Stores Processing Millions Monthly Through Our HK Setups
             </span>
