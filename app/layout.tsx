@@ -12,9 +12,6 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: 'Swiftnine',
   description: 'Hong Kong Payment Solutions by SwiftNine Limited',
-  icons: {
-    icon: '/favicon.png',
-  },
 }
 
 export default function RootLayout({
