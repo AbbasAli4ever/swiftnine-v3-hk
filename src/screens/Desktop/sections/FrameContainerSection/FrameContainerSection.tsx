@@ -85,40 +85,25 @@ export const FrameContainerSection = () => {
           {processSteps.map((step) => (
             <Card key={step.number} className="w-full bg-[#1d1c20] rounded-2xl border-0">
               <CardContent className="flex flex-col items-center gap-1 lg:gap-4 p-4 sm:p-6">
-                {/* <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-4 border-solid border-[#33234d] bg-[linear-gradient(180deg,rgba(109,5,254,1)_0%,rgba(173,115,255,1)_100%)] flex items-center justify-center flex-shrink-0">
+
+                <div className="flex flex-col sm:flex-row items-center sm:items-center gap-0 sm:gap-4">
+                  {/* STEP NUMBER CIRCLE */}
+                  <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-4 border-solid border-[#33234d]
+    bg-[linear-gradient(180deg,rgba(109,5,254,1)_0%,rgba(173,115,255,1)_100%)]
+    flex items-center justify-center flex-shrink-0
+  ">
                     <span className="[font-family:'Inter',Helvetica] font-bold text-white text-sm sm:text-base">
                       {step.number}
                     </span>
                   </div>
-                  <div className="relative">
-                    <Image                       className="w-16 h-8 sm:w-20 sm:h-9"
+
+                  {/* DURATION BADGE */}
+                  <div className="relative order-2 sm:order-none">
+                    <Image className="w-16 h-8 sm:w-20 sm:h-9"
                       alt="Duration badge"
                       src="/chatdown.svg"
-                    width={800} height={600} />
-                    <span className="absolute top-1 sm:top-1.5 left-2 sm:left-3 [font-family:'Inter',Helvetica] font-semibold text-white text-xs sm:text-sm whitespace-nowrap">
-                      {step.duration}
-                    </span>
-                  </div>
-                </div> */}
-<div className="flex flex-col sm:flex-row items-center sm:items-center gap-0 sm:gap-4">
-  {/* STEP NUMBER CIRCLE */}
-  <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full border-4 border-solid border-[#33234d]
-    bg-[linear-gradient(180deg,rgba(109,5,254,1)_0%,rgba(173,115,255,1)_100%)]
-    flex items-center justify-center flex-shrink-0
-  ">
-    <span className="[font-family:'Inter',Helvetica] font-bold text-white text-sm sm:text-base">
-      {step.number}
-    </span>
-  </div>
-
-  {/* DURATION BADGE */}
-  <div className="relative order-2 sm:order-none">
-    <Image       className="w-16 h-8 sm:w-20 sm:h-9"
-      alt="Duration badge"
-      src="/chatdown.svg"
-    width={800} height={600} />
-    <span className="
+                      width={800} height={600} />
+                    <span className="
       absolute
       top-1 sm:top-1.5
       left-2 sm:left-3
@@ -128,10 +113,10 @@ export const FrameContainerSection = () => {
       text-xs sm:text-sm
       whitespace-nowrap
     ">
-      {step.duration}
-    </span>
-  </div>
-</div>
+                      {step.duration}
+                    </span>
+                  </div>
+                </div>
 
                 <h3 className="[font-family:'Inter',Helvetica] font-bold text-[#dfdfdf] text-base sm:text-lg text-center leading-6">
                   {step.title}
@@ -155,10 +140,10 @@ export const FrameContainerSection = () => {
                 </div>
               </div>
 
-              <Image                 className="w-16 h-16 sm:w-20 sm:h-20"
+              <Image className="w-16 h-16 sm:w-20 sm:h-20"
                 alt="Mission accomplished shield"
                 src="/freepik--two-overlapping-luxury-security-shields-front-shie--566.png"
-              width={800} height={600} />
+                width={800} height={600} />
 
               <h3 className="[font-family:'Inter',Helvetica] font-bold text-[#dfdfdf] text-base sm:text-lg text-center">
                 Mission Accomplished!
@@ -186,18 +171,18 @@ export const FrameContainerSection = () => {
 
         {/* Desktop Timeline - Horizontal Layout */}
         <div className="hidden lg:block relative w-full max-w-[1347px] h-[636.57px]">
-          <Image             className="absolute top-[364px] left-1/2 -translate-x-1/2 w-[1142px] h-px object-cover"
+          <Image className="absolute top-[364px] left-1/2 -translate-x-1/2 w-[1142px] h-px object-cover"
             alt="Timeline connector"
             src="/line.svg"
-          width={800} height={600} />
+            width={800} height={600} />
 
-          <div className="absolute top-0 right-0 w-[238px] h-[298px]">
+          <div className="absolute top-0 right-0 w-[250px] h-[298px]">
             <Card className="w-full h-full bg-[#1d1c20] rounded-[10px] border-0">
               <CardContent className="flex flex-col items-center gap-4 p-2">
-                <Image                   className="w-[70px] h-[70px]"
+                <Image className="w-[70px] h-[70px]"
                   alt="Mission accomplished shield"
                   src="/freepik--two-overlapping-luxury-security-shields-front-shie--566.png"
-                width={800} height={600} />
+                  width={800} height={600} />
 
                 <h3 className="flex items-center justify-center w-[214px] [font-family:'Inter',Helvetica] font-bold text-[#dfdfdf] text-lg text-center tracking-[-0.72px] leading-6">
                   Mission Accomplished!
@@ -245,13 +230,13 @@ export const FrameContainerSection = () => {
           </div>
 
           {processSteps.map((step, index) => {
-      const desktopPositions = [
-  { left: "0px", top: "295px" },   // Step 1
-  { left: "229px", top: "131px" }, // Step 2
-  { left: "443px", top: "295px" }, // Step 3
-  { left: "674px", top: "131px" }, // Step 4
-  { left: "924px", top: "295px" }, // Step 5
-];
+            const desktopPositions = [
+              { left: "0px", top: "295px" },   // Step 1
+              { left: "229px", top: "131px" }, // Step 2
+              { left: "443px", top: "295px" }, // Step 3
+              { left: "674px", top: "131px" }, // Step 4
+              { left: "924px", top: "295px" }, // Step 5
+            ];
 
 
 
@@ -259,21 +244,21 @@ export const FrameContainerSection = () => {
               <div
                 key={step.number}
                 className="absolute flex flex-col items-center gap-6"
-            style={{
-  left: desktopPositions[index].left,
-  top: desktopPositions[index].top,
-  width: step.number === 5 ? "234px" : "214px",
-}}
+                style={{
+                  left: desktopPositions[index].left,
+                  top: desktopPositions[index].top,
+                  width: step.number === 5 ? "234px" : "214px",
+                }}
 
               >
                 {step.position === "bottom" && (
                   <>
                     <div className="flex flex-col items-start gap-2.5">
                       <div className="relative w-20 h-[35.26px]">
-                        <Image                           className="absolute top-0 left-0 w-[78px] h-[35px]"
+                        <Image className="absolute top-0 left-0 w-[78px] h-[35px]"
                           alt="Duration badge"
                           src="/chatdown.svg"
-                        width={800} height={600} />
+                          width={800} height={600} />
                         <span className="absolute top-[5px] left-[11px] h-5 flex items-center justify-center [font-family:'Inter',Helvetica] font-semibold text-white text-[15px] text-center tracking-[-0.60px] leading-5 whitespace-nowrap">
                           {step.duration}
                         </span>
@@ -318,10 +303,10 @@ export const FrameContainerSection = () => {
                       </div>
 
                       <div className="relative w-20 h-[35.26px]">
-                        <Image                           className="absolute top-0 left-0 w-[78px] h-[35px]"
+                        <Image className="absolute top-0 left-0 w-[78px] h-[35px]"
                           alt="Duration badge"
                           src="/union-1.svg"
-                        width={800} height={600} />
+                          width={800} height={600} />
                         <span className="absolute top-2.5 left-[11px] h-5 flex items-center justify-center [font-family:'Inter',Helvetica] font-bold text-white text-[15px] text-center tracking-[-0.60px] leading-5 whitespace-nowrap">
                           {step.duration}
                         </span>
@@ -338,34 +323,34 @@ export const FrameContainerSection = () => {
       <div className="flex flex-col items-center gap-3 sm:gap-4 w-full max-w-[1343px] px-4 sm:px-6 md:px-8">
         <div className="flex items-center justify-center w-full gap-3">
           <Button
-           onClick={() => {
-    // ✅ Google Analytics
-    if (typeof window !== "undefined" && (window as any).gtag) {
-      (window as any).gtag("event", "contact_button_click", {
-        event_category: "engagement",
-        event_label: "Claim HK Company",
-      });
-    }
+            onClick={() => {
+              // ✅ Google Analytics
+              if (typeof window !== "undefined" && (window as any).gtag) {
+                (window as any).gtag("event", "contact_button_click", {
+                  event_category: "engagement",
+                  event_label: "Claim HK Company",
+                });
+              }
 
-    // ✅ Meta Pixel
-    if (typeof window !== "undefined" && (window as any).fbq) {
-      (window as any).fbq("track", "Contact");
-    }
+              // ✅ Meta Pixel
+              if (typeof window !== "undefined" && (window as any).fbq) {
+                (window as any).fbq("track", "Contact");
+              }
 
-    // ✅ Detect UTM source
-    const params = new URLSearchParams(window.location.search);
-    const utmSource = params.get("utm_source");
+              // ✅ Detect UTM source
+              const params = new URLSearchParams(window.location.search);
+              const utmSource = params.get("utm_source");
 
-    // ✅ WhatsApp message logic
-    const whatsappUrl =
-      utmSource === "google"
-        ? "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team%2C%20I%20found%20you%20on%20Google!%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
-        : "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions";
+              // ✅ WhatsApp message logic
+              const whatsappUrl =
+                utmSource === "google"
+                  ? "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team%2C%20I%20found%20you%20on%20Google!%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
+                  : "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions";
 
-    // ✅ Open WhatsApp
-    window.open(whatsappUrl, "_blank");
-  }}
-                 className="
+              // ✅ Open WhatsApp
+              window.open(whatsappUrl, "_blank");
+            }}
+            className="
     relative
     w-full sm:w-auto
     inline-flex items-center justify-center gap-2
