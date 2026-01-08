@@ -8,7 +8,9 @@ import { Modal } from "./ui/Modal";
   const [showCalendly, setShowCalendly] = useState(false);
 
    return (
-    <nav
+
+<>
+  <nav
           className="flex items-center justify-between px-1 sm:px-8 md:px-12 lg:px-[100px] py-3 w-full z-50 bg-[#ffffff0d] backdrop-blur-md"
         >
           <div className="flex items-center gap-3">
@@ -31,7 +33,9 @@ import { Modal } from "./ui/Modal";
             </button>
 
           </div>
-            <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
+      
+        </nav>
+              <Modal isOpen={showCalendly} onClose={() => setShowCalendly(false)}>
             <iframe
               src="https://calendly.com/numair-swiftnine/30min"
               width="100%"
@@ -40,7 +44,8 @@ import { Modal } from "./ui/Modal";
               className="rounded-b-xl"
             ></iframe>
           </Modal>
-        </nav>
+</>  
+
    );
  };
  
