@@ -6,7 +6,7 @@ import { TestimonialsSection } from "../src/screens/Desktop/sections/Testimonial
 import HomeClient from "./homeClient";
 import Nav from "@/components/nav";
 
-
+export const dynamic = "force-static";
 export default function Page() {
  
   return (

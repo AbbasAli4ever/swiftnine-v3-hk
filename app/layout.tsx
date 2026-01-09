@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: 'Swiftnine',
   description: 'Hong Kong Payment Solutions by SwiftNine Limited',
 }
-
+export const dynamic = "force-static";
 export default function RootLayout({
   children,
 }: {
