@@ -4,7 +4,6 @@ import { Badge } from "../../../../components/ui/badge";
 import { LinkButton } from "@/components/ui/linkButton";
 import { Card, CardContent } from "../../../../components/ui/card";
 import Image from "next/image";
-import { handleWhatsAppClick } from "@/lib/whatsappClick";
 
 const pricingPlans = [
   {
@@ -197,11 +196,8 @@ export const PricingPlansSection = () => {
 
                   <LinkButton
                     variant={plan.buttonVariant}
-                    href="#"
-  onClick={(e) => {
-    e.preventDefault();
-    handleWhatsAppClick("Start HK PSP Setup");
-  }}
+                    href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
+ 
                   target="_blank"
                     rel="noopener noreferrer"
                     className={`h-9 px-4 py-2 w-full sm:px-5 md:px-[23.25px] sm:py-2.5 md:py-[7.75px] rounded-full sm:rounded-[96.88px] ${

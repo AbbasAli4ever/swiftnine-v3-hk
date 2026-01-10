@@ -5,7 +5,7 @@ import { Button } from "../../../../components/ui/button";
 import gsap from "gsap";
 import { Modal } from "../../../../components/ui/Modal";
 import Image from "next/image";
-import { handleWhatsAppClick } from "@/lib/whatsappClick";
+
 const featureBadges = [
   {
     text: "Insider‑backed Hong Kong setup",
@@ -148,11 +148,7 @@ export const HeroBannerSection = () => {
         <div className="flex flex-col items-start w-full gap-3 sm:gap-4">
           <div className="flex w-auto flex-row items-center justify-center mx-auto lg:w-full gap-2 sm:gap-3">
             <a
-            href="#"
-  onClick={(e) => {
-    e.preventDefault();
-    handleWhatsAppClick("Start HK PSP Setup");
-  }}
+            href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
    target="_blank"
               rel="noopener noreferrer"
               className="

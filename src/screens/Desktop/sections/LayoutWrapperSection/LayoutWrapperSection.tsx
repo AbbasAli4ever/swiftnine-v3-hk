@@ -2,7 +2,6 @@ import React from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import Image from "next/image";
-import { handleWhatsAppClick } from "@/lib/whatsappClick";
 
 const features = [
   { text: "Backed by insiders" },
@@ -44,11 +43,8 @@ export const LayoutWrapperSection = () => {
         <div className="flex flex-col items-center w-full gap-4 md:gap-4">
           <div className="flex items-center justify-center w-full">
             <a
-            href="#"
-  onClick={(e) => {
-    e.preventDefault();
-    handleWhatsAppClick("Start HK PSP Setup");
-  }}
+            href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
+
              target="_blank"
               rel="noopener noreferrer"
               className="
