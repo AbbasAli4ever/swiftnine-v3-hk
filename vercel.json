@@ -1,3 +1,4 @@
 {
-  "regions": ["fra1"]
+  "installCommand": "npm ci --legacy-peer-deps || npm install --legacy-peer-deps",
+  "buildCommand": "npm run build"
 }

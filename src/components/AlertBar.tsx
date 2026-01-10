@@ -35,7 +35,7 @@ const AlertBar = () => {
 
   return (
     <div className="w-full bg-[#FF2D55] text-white text-center py-1 px-2 sm:px-4 flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-4 z-[1000] font-semibold">
-      <span className="text-xs ">
+      <span className="text-[11px] lg:text-xs ">
         🔥 Avail 10% Black Friday discount on all our packages. Avail within:
       </span>
 

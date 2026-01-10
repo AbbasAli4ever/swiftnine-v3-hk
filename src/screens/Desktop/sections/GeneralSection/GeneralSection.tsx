@@ -139,11 +139,11 @@ export const GeneralSection = () => {
           Our Clients Come
           <br />
           First, {" "}
-
-
-          <span className="[font-family:'Inter',Helvetica]">
-            Always
-          </span>
+          
+         
+              <span className="[font-family:'Inter',Helvetica]">
+                Always
+              </span> 
         </h2>
 
         <p className="text-[#efedfdb2] mt-4 text-[14px] sm:text-base max-w-[600px] mx-auto">
@@ -156,7 +156,7 @@ export const GeneralSection = () => {
         ref={swiperSectionRef}
         className="relative w-full max-w-[1216px] px-0 lg:px-2"
       >
-      
+
         {showSwipeHint && (
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-[70] sm:hidden pointer-events-none">
             <Image
@@ -170,6 +170,7 @@ export const GeneralSection = () => {
           </div>
         )}
 
+       
         <Swiper
           modules={[Navigation]}
           navigation={{
@@ -189,7 +190,7 @@ export const GeneralSection = () => {
             <SwiperSlide key={index}>
               <Card className="relative w-full h-[480px] bg-[#171717] rounded-[20px] border-[15px] border-[#171717] overflow-hidden">
                 <CardContent className="relative w-full h-full p-0 rounded-[20px]">
-         
+          
                   <video
                     ref={(el) => {
                       videoRefs.current[index] = el;
@@ -202,10 +203,10 @@ export const GeneralSection = () => {
                     playsInline
                   />
 
-           
+          
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 rounded-[20px] to-transparent" />
 
-              
+                 
                   <button
                     onClick={() => toggleMute(index)}
                     className="absolute z-20 flex items-center justify-center w-10 h-10 text-white rounded-full top-4 right-4 bg-white/20 backdrop-blur-md"
@@ -224,7 +225,7 @@ export const GeneralSection = () => {
           ))}
         </Swiper>
 
-     
+        
         <button className="prevBtn hidden sm:flex absolute left-[-50px] top-1/2 -translate-y-1/2 z-[60] bg-white/15 hover:bg-white/25 backdrop-blur-md text-white  rounded-full items-center justify-center">
           <Image
             src="/left-arrow.png"

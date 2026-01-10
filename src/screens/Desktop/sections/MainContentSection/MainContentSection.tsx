@@ -3,6 +3,7 @@ import Image from "next/image";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
 import { Modal } from "../../../../components/ui/Modal";
+import { handleWhatsAppClick } from "@/lib/whatsappClick";
 
 const leftColumnContent = {
   title: "What Is a Hong Kong Payment Service Provider?",
@@ -128,9 +129,7 @@ export const MainContentSection = () => {
               <span className="[font-family:'Inter',Helvetica] ">
                 Hong Kong Payment{" "}
               </span>
-              <span className="">
-                Service Provider Guide 2025
-              </span>
+              <span className="">Service Provider Guide 2025</span>
             </h2>
             <p className="w-full">
               <span className="block w-full max-w-[835px] mx-auto [font-family:'Inter',Helvetica] font-normal text-zinc-400 text-sm md:text-base lg:text-[16.9px] text-center tracking-[0] leading-relaxed md:leading-[26.3px] px-4">
@@ -220,46 +219,45 @@ export const MainContentSection = () => {
             </article>
           </div>
 
-         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[23px] w-full">
-  {cards.map((card, index) => (
-    <Card
-      key={index}
-      className="bg-[#17161a] rounded-2xl overflow-hidden border-0"
-    >
-      <CardContent className="p-[23px] relative">
-        <div className="top-[-69px] w-[238px] rounded-[119px] absolute left-[-17px] h-[238px] blur-[82px] bg-[linear-gradient(270deg,rgba(109,5,254,0.3)_0%,rgba(151,103,228,0.3)_100%)]" />
-        
-        <div className="relative z-10 flex flex-col gap-4">
-          <h3 className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[18.8px] tracking-[0] leading-[30.3px]">
-            {card.title}
-          </h3>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[23px] w-full">
+            {cards.map((card, index) => (
+              <Card
+                key={index}
+                className="bg-[#17161a] rounded-2xl overflow-hidden border-0"
+              >
+                <CardContent className="p-[23px] relative">
+                  <div className="top-[-69px] w-[238px] rounded-[119px] absolute left-[-17px] h-[238px] blur-[82px] bg-[linear-gradient(270deg,rgba(109,5,254,0.3)_0%,rgba(151,103,228,0.3)_100%)]" />
 
-          <p className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-[15.1px] tracking-[0] leading-[20.8px]">
-            {card.description}
-          </p>
+                  <div className="relative z-10 flex flex-col gap-4">
+                    <h3 className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[18.8px] tracking-[0] leading-[30.3px]">
+                      {card.title}
+                    </h3>
 
-          <div className="flex flex-col gap-3 mt-4">
-            <h4 className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[15.1px] tracking-[0] leading-[18.8px]">
-              {card.listTitle}
-            </h4>
+                    <p className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-[15.1px] tracking-[0] leading-[20.8px]">
+                      {card.description}
+                    </p>
 
-            <ul className="flex flex-col gap-[5.63px]">
-              {card.items.map((item, itemIndex) => (
-                <li
-                  key={itemIndex}
-                  className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-[15.1px] tracking-[0] leading-[18.8px]"
-                >
-                  • {item}
-                </li>
-              ))}
-            </ul>
+                    <div className="flex flex-col gap-3 mt-4">
+                      <h4 className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[15.1px] tracking-[0] leading-[18.8px]">
+                        {card.listTitle}
+                      </h4>
+
+                      <ul className="flex flex-col gap-[5.63px]">
+                        {card.items.map((item, itemIndex) => (
+                          <li
+                            key={itemIndex}
+                            className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-[15.1px] tracking-[0] leading-[18.8px]"
+                          >
+                            • {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            ))}
           </div>
-        </div>
-      </CardContent>
-    </Card>
-  ))}
-</div>
-
 
           <Card className="bg-[#17161a] rounded-2xl overflow-hidden border-0 w-full">
             <CardContent className="p-[30.98px] relative">
@@ -268,47 +266,42 @@ export const MainContentSection = () => {
                 <h2 className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[28.2px] text-center tracking-[0] leading-[33.8px]">
                   Hong Kong PSP Technical Specifications
                 </h2>
-             <div className="relative z-10 flex flex-col gap-[30.04px]">
+                <div className="relative z-10 flex flex-col gap-[30.04px]">
+                  {/* Responsive Grid */}
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-[45.06px]">
+                    <div className="flex flex-col gap-[15.02px]">
+                      <h3 className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[16.9px] tracking-[0] leading-[26.3px]">
+                        {technicalSpecs.left.title}
+                      </h3>
+                      <ul className="flex flex-col gap-[7.51px]">
+                        {technicalSpecs.left.items.map((item, index) => (
+                          <li
+                            key={index}
+                            className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-[15.1px] tracking-[0] leading-[18.8px]"
+                          >
+                            • {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
 
-
-  {/* Responsive Grid */}
-  <div className="grid grid-cols-1 md:grid-cols-2 gap-[45.06px]">
-    
-    <div className="flex flex-col gap-[15.02px]">
-      <h3 className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[16.9px] tracking-[0] leading-[26.3px]">
-        {technicalSpecs.left.title}
-      </h3>
-      <ul className="flex flex-col gap-[7.51px]">
-        {technicalSpecs.left.items.map((item, index) => (
-          <li
-            key={index}
-            className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-[15.1px] tracking-[0] leading-[18.8px]"
-          >
-            • {item}
-          </li>
-        ))}
-      </ul>
-    </div>
-
-    <div className="flex flex-col gap-[15.02px]">
-      <h3 className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[16.9px] tracking-[0] leading-[26.3px]">
-        {technicalSpecs.right.title}
-      </h3>
-      <ul className="flex flex-col gap-[7.51px]">
-        {technicalSpecs.right.items.map((item, index) => (
-          <li
-            key={index}
-            className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-[15.1px] tracking-[0] leading-[18.8px]"
-          >
-            • {item}
-          </li>
-        ))}
-      </ul>
-    </div>
-
-  </div>
-</div>
-
+                    <div className="flex flex-col gap-[15.02px]">
+                      <h3 className="[font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-[16.9px] tracking-[0] leading-[26.3px]">
+                        {technicalSpecs.right.title}
+                      </h3>
+                      <ul className="flex flex-col gap-[7.51px]">
+                        {technicalSpecs.right.items.map((item, index) => (
+                          <li
+                            key={index}
+                            className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-[15.1px] tracking-[0] leading-[18.8px]"
+                          >
+                            • {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+                </div>
               </div>
             </CardContent>
           </Card>
@@ -320,20 +313,29 @@ export const MainContentSection = () => {
         style={{ backgroundImage: "url(/div-lazy-background-image.png)" }}
       >
         <div className="absolute top-[-9.66%] left-[-5.32%] w-[110.64%] h-[31.46%] opacity-50 flex items-start pt-[221.34px]">
-          <Image             className="absolute w-full h-full top-[-4682.08%] left-[-2.65%]"
+          <Image
+            className="absolute w-full h-full top-[-4682.08%] left-[-2.65%]"
             alt="Div lazy background"
             src="/div-lazy-background-image-mask.png"
-          width={800} height={600} />
-          <Image             className="relative flex-1 h-px mb-[-1.00px]"
+            width={800}
+            height={600}
+          />
+          <Image
+            className="relative flex-1 h-px mb-[-1.00px]"
             alt="Div"
             src="/div.svg"
-          width={800} height={600} />
+            width={800}
+            height={600}
+          />
         </div>
 
-        <Image           className="absolute w-full h-full top-0 left-0 rounded-lg "
+        <Image
+          className="absolute w-full h-full top-0 left-0 rounded-lg "
           alt="Image"
           src="/bluebg.png"
-        width={800} height={600} />
+          width={800}
+          height={600}
+        />
 
         <div className="relative flex flex-col items-center gap-4 mx-auto px-0 lg:px-4  py-[70px] lg:py-[143px]">
           <h2 className="font-bold text-[26px] sm:text-[56px]  leading-[34px] max-w-[755px] text-center sm:leading-[48px] md:leading-[58px] lg:leading-[67.2px] tracking-[0] [font-family:'Inter',Helvetica] bg-[linear-gradient(180deg,rgba(255,255,255,1)_22%,rgba(255,255,255,0.7)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent]">
@@ -354,39 +356,21 @@ export const MainContentSection = () => {
 
           <div className="flex flex-col items-center gap-3 mt-1 lg:mt-8">
             <div className="flex w-auto flex-col sm:flex-row items-center justify-center mx-auto lg:w-full gap-3">
-             <Button
-              onClick={() => {
-    // ✅ Google Analytics
-    if (typeof window !== "undefined" && (window as any).gtag) {
-      (window as any).gtag("event", "contact_button_click", {
-        event_category: "engagement",
-        event_label: "Claim HK Company",
-      });
-    }
-
-    // ✅ Meta Pixel
-    if (typeof window !== "undefined" && (window as any).fbq) {
-      (window as any).fbq("track", "Contact");
-    }
-
-    // ✅ Detect UTM source
-    const params = new URLSearchParams(window.location.search);
-    const utmSource = params.get("utm_source");
-
-    // ✅ WhatsApp message logic
-    const whatsappUrl =
-      utmSource === "google"
-        ? "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team%2C%20I%20found%20you%20on%20Google!%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
-        : "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions";
-
-    // ✅ Open WhatsApp
-    window.open(whatsappUrl, "_blank");
+              <a
+              href="#"
+  onClick={(e) => {
+    e.preventDefault();
+    handleWhatsAppClick("Start HK PSP Setup");
   }}
-              className="
+               target="_blank"
+                rel="noopener noreferrer"
+                className="
+                h-9 px-4 py-2
     relative
     w-full sm:w-auto
     inline-flex items-center justify-center gap-2
-    px-3 sm:px-7 py-2.5 sm:py-6
+     sm:py-6
+     px-3 py-1.5
     rounded-xl
     bg-[#6d05fe]
     text-white
@@ -402,11 +386,11 @@ export const MainContentSection = () => {
     hover:bg-gradient-to-r hover:from-[#7f2bff] hover:to-[#5b00e6]
     active:scale-[0.98]
   "
-            >
-              {/* Shine Effect */}
-              <span className="absolute inset-0 overflow-hidden">
-                <span
-                  className="
+              >
+                {/* Shine Effect */}
+                <span className="absolute inset-0 overflow-hidden">
+                  <span
+                    className="
         absolute
         -left-full top-0
         h-full w-full
@@ -416,21 +400,21 @@ export const MainContentSection = () => {
         transition-all duration-700
         hover:opacity-100 hover:left-full
       "
-                />
-              </span>
+                  />
+                </span>
 
-              <span className="relative text-sm sm:text-base tracking-[-0.32px] leading-6 sm:leading-7">
-                TALK TO A SPECIALIST NOW!
-              </span>
-            </Button>
+                <span className="uppercase relative text-[9px] sm:text-base tracking-[-0.32px] leading-6 sm:leading-7">
+                  TALK TO A SPECIALIST NOW!
+                </span>
+              </a>
 
-            <Button
-              onClick={() => setShowCalendly(true)}
-              className="
+              <Button
+                onClick={() => setShowCalendly(true)}
+                className="
     relative
     w-auto
     inline-flex items-center justify-center gap-2
-    px-3 sm:px-7 py-2.5 sm:py-6
+    px-3 py-1.5 sm:px-7 py-2.5 sm:py-6
     rounded-xl
     bg-[#212121]
     text-white
@@ -446,11 +430,11 @@ export const MainContentSection = () => {
     hover:shadow-[0_12px_30px_rgba(0,0,0,0.65)]
     active:scale-[0.98]
   "
-            >
-              {/* Shine Effect */}
-              <span className="absolute inset-0 overflow-hidden">
-                <span
-                  className="
+              >
+                {/* Shine Effect */}
+                <span className="absolute inset-0 overflow-hidden">
+                  <span
+                    className="
         absolute
         -left-full top-0
         h-full w-full
@@ -460,14 +444,14 @@ export const MainContentSection = () => {
         transition-all duration-700
         hover:opacity-100 hover:left-full
       "
-                />
-              </span>
+                  />
+                </span>
 
-              <span className="relative text-sm sm:text-base tracking-[-0.32px] leading-6 sm:leading-7">
-                BOOK A FREE CONSULTATION!
-              </span>
-            </Button>
-          </div>
+                <span className="relative text-[9px] sm:text-base tracking-[-0.32px] leading-6 sm:leading-7">
+                  BOOK A FREE CONSULTATION!
+                </span>
+              </Button>
+            </div>
 
             <p className="font-normal text-sm leading-5 tracking-[0] text-zinc-400 text-center [font-family:'Inter',Helvetica]">
               ⚡ 100% Money-Back Guarantee

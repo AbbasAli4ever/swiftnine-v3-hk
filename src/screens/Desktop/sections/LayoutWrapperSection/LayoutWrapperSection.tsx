@@ -2,6 +2,7 @@ import React from "react";
 import { Badge } from "../../../../components/ui/badge";
 import { Button } from "../../../../components/ui/button";
 import Image from "next/image";
+import { handleWhatsAppClick } from "@/lib/whatsappClick";
 
 const features = [
   { text: "Backed by insiders" },
@@ -12,8 +13,6 @@ const features = [
 export const LayoutWrapperSection = () => {
   return (
     <section className="relative w-full max-w-[1200px] mx-auto bg-[#1d1c20] rounded-2xl md:rounded-3xl overflow-hidden backdrop-blur-[58px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(58px)_brightness(100%)] py-8 md:py-12 lg:py-16 px-4 md:px-6 lg:px-8">
-     
-     
       <div className="flex flex-col w-full max-w-[974px] mx-auto items-center gap-6 md:gap-8 lg:gap-10">
         <div className="flex flex-col items-center gap-4 md:gap-[19px] w-full">
           <Badge className="px-3 py-2 bg-[#4ade801a] border-green-400 inline-flex items-center gap-1.5 rounded-[48px] border border-solid">
@@ -32,47 +31,32 @@ export const LayoutWrapperSection = () => {
         <h2 className="w-full max-w-[1002px] [font-family:'Inter',Helvetica]  text-transparent font-bold text-[26px] sm:text-3xl md:text-[36px] lg:text-[40px] text-center tracking-[0] leading-[34px] md:leading-[47.6px] px-2">
           <span className="bg-gradient-to-r from-[rgba(74,222,128,1)] to-[rgba(255,255,255,1)] bg-clip-text text-transparent">
             Smart entrepreneurs don't play roulette with{" "}
-            <span className="hidden md:inline"><br /></span>
+            <span className="hidden md:inline">
+              <br />
+            </span>
             Stripe. They choose a Hong Kong PSP setup{" "}
-            <span className="hidden md:inline"><br /></span>
+            <span className="hidden md:inline">
+              <br />
+            </span>
             engineered by insiders for guaranteed reliability.
           </span>
         </h2>
         <div className="flex flex-col items-center w-full gap-4 md:gap-4">
           <div className="flex items-center justify-center w-full">
-            <Button
-             onClick={() => {
-    // ✅ Google Analytics
-    if (typeof window !== "undefined" && (window as any).gtag) {
-      (window as any).gtag("event", "contact_button_click", {
-        event_category: "engagement",
-        event_label: "Claim HK Company",
-      });
-    }
-
-    // ✅ Meta Pixel
-    if (typeof window !== "undefined" && (window as any).fbq) {
-      (window as any).fbq("track", "Contact");
-    }
-
-    // ✅ Detect UTM source
-    const params = new URLSearchParams(window.location.search);
-    const utmSource = params.get("utm_source");
-
-    // ✅ WhatsApp message logic
-    const whatsappUrl =
-      utmSource === "google"
-        ? "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team%2C%20I%20found%20you%20on%20Google!%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
-        : "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions";
-
-    // ✅ Open WhatsApp
-    window.open(whatsappUrl, "_blank");
+            <a
+            href="#"
+  onClick={(e) => {
+    e.preventDefault();
+    handleWhatsAppClick("Start HK PSP Setup");
   }}
-                    className="
+             target="_blank"
+              rel="noopener noreferrer"
+              className="
+                h-9 px-4 py-2
     relative
     w-full sm:w-auto
     inline-flex items-center justify-center gap-2
-    px-3 sm:px-7 py-2.5 sm:py-6
+     sm:py-6
     rounded-xl
     bg-[#6d05fe]
     text-white
@@ -87,12 +71,13 @@ export const LayoutWrapperSection = () => {
     hover:shadow-[0_12px_30px_rgba(109,5,254,0.45)]
     hover:bg-gradient-to-r hover:from-[#7f2bff] hover:to-[#5b00e6]
     active:scale-[0.98]
-  ">
+  "
+            >
               <div className="absolute top-10 left-1 w-[326px] h-20 rounded-[163px/40px] bg-[#d9d9d9] blur-[27px] hidden sm:block" />
               <span className="relative [font-family:'Inter',Helvetica] font-medium text-[#ffffff] text-[11px] lg:text-[17px] tracking-[-0.36px] leading-tight sm:leading-7 text-center sm:whitespace-nowrap">
                 Escape Stripe/PayPal/Shopify Bans – Unlock a Stable PSP Setup
               </span>
-            </Button>
+            </a>
           </div>
 
           <div className="flex flex-wrap justify-center items-center gap-2 lg:gap-7 md:inline-flex md:items-start">
@@ -100,7 +85,9 @@ export const LayoutWrapperSection = () => {
               <Badge
                 key={index}
                 variant="outline"
-                className={`h-auto md:h-10 inline-flex bg-[#29292a] items-center gap-2 px-3 md:px-4 lg:py-2 py-0 rounded-xl backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] border-0  ${index > 0 ? "md:ml-[-18px]" : ""}`}
+                className={`h-auto md:h-10 inline-flex bg-[#29292a] items-center gap-2 px-3 md:px-4 lg:py-2 py-0 rounded-xl backdrop-blur-[2px] backdrop-brightness-[100%] [-webkit-backdrop-filter:blur(2px)_brightness(100%)] border-0  ${
+                  index > 0 ? "md:ml-[-18px]" : ""
+                }`}
               >
                 <span className="[font-family:'Inter',Helvetica] font-normal text-green-400 text-sm md:text-base text-center tracking-[0] leading-6 whitespace-nowrap">
                   ✓

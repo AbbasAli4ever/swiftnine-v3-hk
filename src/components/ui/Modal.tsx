@@ -21,11 +21,11 @@ export const Modal = ({
 
   return (
     <div
-      className="fixed inset-0 z-[1000] flex items-center justify-center bg-black/70 backdrop-blur-sm animate-fadeIn p-2 sm:p-4"
+      className="fixed inset-0 z-[1000] flex items-center justify-center bg-black/70 backdrop-blur-sm animate-fadeIn p-2 sm:p-4 "
       onClick={onClose} // click outside closes modal
     >
       <div
-        className={`relative w-full h-[90vh] sm:h-[85vh] md:h-auto max-h-[95vh] ${maxWidth} bg-white rounded-lg sm:rounded-xl overflow-hidden shadow-2xl`}
+        className={`relative w-full h-auto max-h-[85vh] ${maxWidth} bg-white flex rounded-lg sm:rounded-xl overflow-hidden shadow-2xl`}
         onClick={(e) => e.stopPropagation()} // prevent closing when clicking inside
       >
         {/* Close Button */}

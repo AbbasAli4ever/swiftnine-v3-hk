@@ -40,7 +40,7 @@ const leftColumnFaqs = [
   {
     id: "item-6",
     question: "How do I get started with the Hong Kong\nPSP setup?",
-    answer:"You can contact us directly on whatsapp +44 7848 102776. We'll conduct a business assessment, explain the complete process, provide timeline expectations, and can begin Hong Kong company formation within 24-48 hours of payment confirmation."
+    answer:"You can contact us directly on whatsapp +1 (786) 927-4708. We'll conduct a business assessment, explain the complete process, provide timeline expectations, and can begin Hong Kong company formation within 24-48 hours of payment confirmation."
  },
 ];
 

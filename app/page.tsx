@@ -6,7 +6,7 @@ import { TestimonialsSection } from "../src/screens/Desktop/sections/Testimonial
 import HomeClient from "./homeClient";
 import Nav from "@/components/nav";
 
-export const dynamic = "force-static";
+
 export default function Page() {
  
   return (
@@ -18,7 +18,7 @@ export default function Page() {
       </div>
 
       {/* Critical above-the-fold (SSR for fast LCP) */}
-      <div className="relative w-full pt-[79px]">
+      <div className="relative w-full lg:pt-[50px] pt-[70px]">
         <HeroBannerSection />
         <TestimonialsSection />
       </div>

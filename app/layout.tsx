@@ -1,19 +1,19 @@
-import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
-import Script from 'next/script'
-import '../tailwind.css'
+import type { Metadata } from "next";
+import { Inter } from "next/font/google";
+import Script from "next/script";
+import "../tailwind.css";
 
 const inter = Inter({
-  subsets: ['latin'],
-  weight: ['300', '400', '500', '700'],
-  display: 'swap',
-})
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "700"],
+  display: "swap",
+});
 
 export const metadata: Metadata = {
-  title: 'Swiftnine',
-  description: 'Hong Kong Payment Solutions by SwiftNine Limited',
-}
-export const dynamic = "force-static";
+  title: "Swiftnine",
+  description: "Hong Kong Payment Solutions by SwiftNine Limited",
+};
+
 export default function RootLayout({
   children,
 }: {

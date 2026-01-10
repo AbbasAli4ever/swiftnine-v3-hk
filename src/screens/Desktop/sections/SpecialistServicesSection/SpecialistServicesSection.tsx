@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import { Alert, AlertDescription } from "../../../../components/ui/alert";
 import { Badge } from "../../../../components/ui/badge";
+import { LinkButton } from "@/components/ui/linkButton";
 import { Button } from "../../../../components/ui/button";
 import { Card, CardContent } from "../../../../components/ui/card";
 
@@ -41,7 +42,7 @@ const benefits = [
   "Full support until PSP is active",
 
   "HK Company + Bank formation",
-   "Fully active payment processing ",
+  "Fully active payment processing ",
   "Personal guidance & insider strategies",
 ];
 
@@ -57,11 +58,9 @@ export const SpecialistServicesSection = () => {
             <span className="text-black tracking-[0.31px]">&nbsp;</span>
             <span className="[font-family:'Inter',Helvetica] text-black tracking-[0.31px]">
               PSP Fully{" "}
-                
-             
               <span className="[font-family:'Inter',Helvetica]">
                 Specialist
-              </span> 
+              </span>
             </span>
           </h2>
 
@@ -74,11 +73,17 @@ export const SpecialistServicesSection = () => {
 
         <div className="flex flex-col w-full lg:w-[664px] items-start gap-8 sm:gap-10 md:gap-12 lg:gap-[50px] relative">
           {features.map((feature, index) => (
-            <div key={index} className="relative flex items-start w-full gap-3 sm:gap-4">
-              <Image                 className="relative flex-shrink-0 w-10 h-10 sm:w-12 sm:h-12"
+            <div
+              key={index}
+              className="relative flex items-start w-full gap-3 sm:gap-4"
+            >
+              <Image
+                className="relative flex-shrink-0 w-10 h-10 sm:w-12 sm:h-12"
                 alt={feature.title}
                 src={feature.icon}
-              width={800} height={600} />
+                width={800}
+                height={600}
+              />
               <div className="relative flex flex-col items-start flex-1 gap-1.5 sm:gap-2">
                 <h3 className="relative w-full [font-family:'Inter',Helvetica] font-normal text-[#ffffff] text-base sm:text-lg tracking-[0] leading-5 sm:leading-6">
                   {feature.title}
@@ -100,10 +105,13 @@ export const SpecialistServicesSection = () => {
                 Swiftnine
               </div>
             </div>
-            <Image               className="absolute top-px left-1/2 transform -translate-x-1/2 md:left-[145px] md:transform-none w-[80px] h-[80px] sm:w-[90px] sm:h-[90px] md:w-[98px] md:h-[98px]"
+            <Image
+              className="absolute top-px left-1/2 transform -translate-x-1/2 md:left-[145px] md:transform-none w-[80px] h-[80px] sm:w-[90px] sm:h-[90px] md:w-[98px] md:h-[98px]"
               alt="Swiftnine"
               src="/container-11.svg"
-            width={800} height={600} />
+              width={800}
+              height={600}
+            />
           </div>
 
           <div className="grid grid-cols-2 gap-3 sm:gap-4 w-full mt-5 sm:mt-10 md:mt-[45px]">
@@ -162,10 +170,13 @@ export const SpecialistServicesSection = () => {
                     key={index}
                     className="flex items-center w-full h-5 gap-2"
                   >
-                    <Image                       className="relative flex-shrink-0 w-3.5 h-3.5 sm:w-4 sm:h-4"
+                    <Image
+                      className="relative flex-shrink-0 w-3.5 h-3.5 sm:w-4 sm:h-4"
                       alt="Check"
                       src="/icon.svg"
-                    width={800} height={600} />
+                      width={800}
+                      height={600}
+                    />
                     <div className="flex items-start">
                       <span className="[font-family:'Inter',Helvetica] font-normal text-[#cad5e2] text-xs sm:text-sm tracking-[0] leading-4 sm:leading-5">
                         {benefit}
@@ -174,58 +185,36 @@ export const SpecialistServicesSection = () => {
                   </div>
                 ))}
               </div>
- <div className="flex flex-col items-start gap-2 sm:gap-3 px-4 sm:px-5 md:px-[25px] mt-4 sm:mt-5 md:mt-6">
-
-              <Alert className="mt-4 sm:mt-5 md:mt-6 bg-[#82181a4c] rounded-[12px] sm:rounded-[14px] border border-solid border-[#9e071180] p-2 sm:p-[13px]">
-                <AlertDescription className="flex items-start gap-1.5 sm:gap-2">
-                  <Image                     className="w-3.5 h-3.5 sm:w-4 sm:h-4 flex-shrink-0 mt-0.5"
-                    alt="Warning"
-                    src="/icon-1.svg"
-                  width={800} height={600} />
-                  <span className="[font-family:'Inter',Helvetica] font-normal text-[#ffa1a2] text-[10px] sm:text-xs tracking-[0] leading-3 sm:leading-4">
-                    Please ensure you have{" "}
-                    <span className="[font-family:'Inter',Helvetica] font-bold">
-                      €4
+              <div className="flex flex-col items-start gap-2 sm:gap-3 px-4 sm:px-5 md:px-[25px] mt-4 sm:mt-5 md:mt-6">
+                <Alert className="mt-4 sm:mt-5 md:mt-6 bg-[#82181a4c] rounded-[12px] sm:rounded-[14px] border border-solid border-[#9e071180] p-2 sm:p-[13px]">
+                  <AlertDescription className="flex items-start gap-1.5 sm:gap-2">
+                    <Image
+                      className="w-3.5 h-3.5 sm:w-4 sm:h-4 flex-shrink-0 mt-0.5"
+                      alt="Warning"
+                      src="/icon-1.svg"
+                      width={800}
+                      height={600}
+                    />
+                    <span className="[font-family:'Inter',Helvetica] font-normal text-[#ffa1a2] text-[10px] sm:text-xs tracking-[0] leading-3 sm:leading-4">
+                      Please ensure you have{" "}
+                      <span className="[font-family:'Inter',Helvetica] font-bold">
+                        €4
+                      </span>
+                      000 ready before reaching out
                     </span>
-                    000 ready before reaching out
-                  </span>
-                </AlertDescription>
-              </Alert>
-</div>
+                  </AlertDescription>
+                </Alert>
+              </div>
               <div className="relative px-4 sm:px-5 md:px-[25px] mt-4 sm:mt-5 md:mt-[21px]">
-                <Button 
-               onClick={() => {
-    // ✅ Google Analytics
-    if (typeof window !== "undefined" && (window as any).gtag) {
-      (window as any).gtag("event", "contact_button_click", {
-        event_category: "engagement",
-        event_label: "Claim HK Company",
-      });
-    }
-
-    // ✅ Meta Pixel
-    if (typeof window !== "undefined" && (window as any).fbq) {
-      (window as any).fbq("track", "Contact");
-    }
-
-    // ✅ Detect UTM source
-    const params = new URLSearchParams(window.location.search);
-    const utmSource = params.get("utm_source");
-
-    // ✅ WhatsApp message logic
-    const whatsappUrl =
-      utmSource === "google"
-        ? "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team%2C%20I%20found%20you%20on%20Google!%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
-        : "https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions";
-
-    // ✅ Open WhatsApp
-    window.open(whatsappUrl, "_blank");
-  }}
-                      className="
+                <LinkButton
+                 href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
+  target="_blank"
+                  rel="noopener noreferrer"
+                  className="h-9 px-4 py-2 
     relative
     w-full sm:w-auto
     inline-flex items-center justify-center gap-2
-    px-3 sm:px-7 py-2.5 sm:py-6
+    sm:px-7  sm:py-6
     rounded-xl
     bg-[#6d05fe]
     text-white
@@ -239,12 +228,13 @@ export const SpecialistServicesSection = () => {
     hover:shadow-[0_12px_30px_rgba(109,5,254,0.45)]
     hover:bg-gradient-to-r hover:from-[#7f2bff] hover:to-[#5b00e6]
     active:scale-[0.98]
-    ">
+    "
+                >
                   <div className="hidden sm:block absolute top-[37px] left-1 w-[326px] h-20 bg-[#d9d9d9] rounded-[163px/40px] blur-[27px]" />
                   <span className="[font-family:'Inter',Helvetica] font-medium  text-[#ffffff] text-sm sm:text-base md:text-lg tracking-[-0.36px] leading-6 sm:leading-7 relative px-2">
                     Start Your Hong Kong PSP Setup
                   </span>
-                </Button>
+                </LinkButton>
               </div>
 
               <div className="flex justify-center px-4 sm:px-5 md:px-[25px] mt-3 sm:mt-4 pb-4 sm:pb-5 md:pb-[25px]">
@@ -262,10 +252,10 @@ export const SpecialistServicesSection = () => {
               </span>
             </div>
 
-           <Button
-  asChild
-  variant="outline"
-  className="
+            <Button
+              asChild
+              variant="outline"
+              className="
     w-full h-10 sm:h-11 md:h-[46px]
     bg-[#212124]
     rounded-[12px] sm:rounded-[14px]
@@ -276,23 +266,25 @@ export const SpecialistServicesSection = () => {
    
   
   "
->
-  <a
-    href="https://www.instagram.com/swiftninellc/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="flex items-center justify-center gap-1.5 sm:gap-2"
-  >
-    <Image       className="w-3.5 h-3.5 sm:w-4 sm:h-4"
-      alt="Instagram"
-      src="/icon-3.svg"
-    width={800} height={600} />
-    <span className="font-normal text-[#9143ff] text-xs sm:text-sm leading-4 sm:leading-5">
-      Instagram
-    </span>
-  </a>
-</Button>
-
+            >
+              <a
+                href="https://www.instagram.com/swiftninellc/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-center gap-1.5 sm:gap-2"
+              >
+                <Image
+                  className="w-3.5 h-3.5 sm:w-4 sm:h-4"
+                  alt="Instagram"
+                  src="/icon-3.svg"
+                  width={800}
+                  height={600}
+                />
+                <span className="font-normal text-[#9143ff] text-xs sm:text-sm leading-4 sm:leading-5">
+                  Instagram
+                </span>
+              </a>
+            </Button>
           </div>
         </CardContent>
       </Card>
