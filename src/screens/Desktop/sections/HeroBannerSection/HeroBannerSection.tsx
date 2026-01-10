@@ -23,35 +23,35 @@ export const HeroBannerSection = () => {
   const illustrationRef = useRef<HTMLDivElement>(null);
   const mobileIllustrationRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    const animate = (el: HTMLElement | null) => {
-      if (!el) return;
+  // useEffect(() => {
+  //   const animate = (el: HTMLElement | null) => {
+  //     if (!el) return;
 
-      gsap.fromTo(
-        el,
-        { opacity: 0, scale: 0.95, y: 20 },
-        {
-          opacity: 1,
-          scale: 1,
-          y: 0,
-          duration: 1.5,
-          ease: "power3.out",
-          delay: 0.3,
-        }
-      );
+  //     gsap.fromTo(
+  //       el,
+  //       { opacity: 0, scale: 0.95, y: 20 },
+  //       {
+  //         opacity: 1,
+  //         scale: 1,
+  //         y: 0,
+  //         duration: 1.5,
+  //         ease: "power3.out",
+  //         delay: 0.3,
+  //       }
+  //     );
 
-      gsap.to(el, {
-        y: -10,
-        repeat: -1,
-        yoyo: true,
-        ease: "sine.inOut",
-        duration: 3,
-      });
-    };
+  //     gsap.to(el, {
+  //       y: -10,
+  //       repeat: -1,
+  //       yoyo: true,
+  //       ease: "sine.inOut",
+  //       duration: 3,
+  //     });
+  //   };
 
-    animate(illustrationRef.current);
-    animate(mobileIllustrationRef.current);
-  }, []);
+  //   animate(illustrationRef.current);
+  //   animate(mobileIllustrationRef.current);
+  // }, []);
   return (
     <section className="flex flex-col w-full items-center gap-2 sm:gap-3 md:gap-4 px-4 sm:px-6 md:px-8 lg:px-0 py-4 sm:py-6 md:py-8 relative min-h-screen max-h-screen overflow-hidden justify-center">
       <Image
@@ -65,11 +65,11 @@ export const HeroBannerSection = () => {
       />
 
       <div
-        ref={illustrationRef}
+      
         className="relative w-full max-w-[350px] sm:max-w-[500px] md:max-w-[700px] lg:max-w-[900px] xl:max-w-[1100px] h-[120px] sm:h-[140px] md:h-[160px] lg:h-[180px] mx-auto"
       >
         <Image
-          className="w-full h-full object-contain"
+          className="w-full h-full object-contain "
           alt="Illustration"
           src="/nillus.svg"
           width={1400}
@@ -78,14 +78,7 @@ export const HeroBannerSection = () => {
         />
       </div>
 
-      {/* <img
-        ref={mobileIllustrationRef}
-        className="block lg:hidden relative w-[100%] max-w-none sm:w-full sm:max-w-[1000px] md:max-w-[100%] h-auto object-contain mx-auto"
-        alt="MIllustration"
-        src="/Millustration.svg"
-        width={1200}
-        height={800}
-      /> */}
+    
 
       <div className="relative flex flex-col items-center w-full gap-4 sm:gap-5 md:gap-6">
         <div className="relative flex flex-col items-center w-full gap-3 sm:gap-4 md:gap-5">
