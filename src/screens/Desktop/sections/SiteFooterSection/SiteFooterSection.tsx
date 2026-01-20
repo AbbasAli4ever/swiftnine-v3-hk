@@ -1,6 +1,5 @@
-import { MailIcon, MapPin, PhoneIcon } from "lucide-react";
+import { MailIcon, PhoneIcon } from "lucide-react";
 import Image from "next/image";
-<link rel="preload" as="image" href="/footerbgse.webp" />;
 
 const achievements = [
   "2500+ Successful Setups",
@@ -25,76 +24,106 @@ export const SiteFooterSection = () => {
 
       {/* Foreground Content */}
       <div className="relative z-10 flex flex-col w-full gap-8">
-        {/* Top Footer: Info + Contact */}
-        <div className="flex flex-col p-8 items-start justify-center w-full gap-10 lg:flex-row lg:gap-8">
-          {/* Left Column */}
-          <div className="flex flex-col w-full lg:w-[560px] items-start gap-4">
+        {/* Top Footer */}
+        <div className="flex flex-col p-8 w-full gap-10 lg:flex-row lg:gap-12">
+          
+          {/* Column 1: Brand */}
+          <div className="flex flex-col w-full lg:w-1/3 gap-4">
             <Image
               className="w-[160px] lg:w-[214px] h-auto"
-              alt="Rectangle"
+              alt="SwiftNine Logo"
               src="/frame-427322003.webp"
               width={800}
               height={600}
             />
-            <p className="[font-family:'Inter',Helvetica] font-normal text-zinc-400 text-base lg:text-lg tracking-[0] leading-6 lg:leading-7">
+            <p className="font-normal text-zinc-400 text-base lg:text-lg leading-6 lg:leading-7">
               Your Gateway to Global eCommerce
             </p>
-            <div className="flex flex-col items-start w-full gap-2">
+
+            <div className="flex flex-col gap-2">
               {achievements.map((achievement, index) => (
-                <div key={index} className="flex items-center w-full gap-2">
+                <div key={index} className="flex items-center gap-2">
                   <span className="text-sm text-green-400">✅</span>
-                  <span className="[font-family:'Inter',Helvetica] text-zinc-50 text-sm leading-5">
+                  <span className="text-zinc-50 text-sm">
                     {achievement}
                   </span>
                 </div>
               ))}
             </div>
           </div>
+ <div className="flex flex-col w-full lg:w-1/3 gap-4">
+            <h3 className="text-white font-bold text-[17px]">
+              Follow us
+            </h3>
 
-          {/* Right Column */}
-          <div className="flex flex-col w-full lg:w-[560px] items-start gap-4">
-            <h4 className="[font-family:'Inter',Helvetica] font-normal text-zinc-50 text-lg lg:text-xl tracking-[-0.5px] leading-6 lg:leading-7">
+            <ul className="space-y-1 text-[15px]">
+              {[
+                {
+                  name: "Instagram",
+                  href: "https://www.instagram.com/swiftninellc?igsh=MWUzaDI2YXh2MGtoMg==",
+                },
+                {
+                  name: "LinkedIn",
+                  href: "https://www.linkedin.com/company/swiftnine/posts/?feedView=all",
+                },
+                {
+                  name: "X",
+                  href: "https://x.com/swiftninellc?s=21&t=4KD55ul52nQH_jCc3hWXmA",
+                },
+                {
+                  name: "Facebook",
+                  href: "https://www.facebook.com/share/17NnG9FUJg/?mibextid=wwXIfr",
+                },
+              ].map((social) => (
+                <li key={social.name}>
+                  <a
+                    href={social.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-zinc-400 hover:text-zinc-200 transition-colors"
+                  >
+                    {social.name}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          {/* Column 2: Contact */}
+          <div className="flex flex-col w-full lg:w-1/3 gap-4">
+            <h4 className="text-zinc-50 text-lg lg:text-xl">
               Get In Touch
             </h4>
-            <div className="flex flex-col items-start w-full gap-3">
-              <div className="flex items-center w-full gap-3">
+
+            <div className="flex flex-col gap-3">
+              <div className="flex items-center gap-3">
                 <MailIcon className="w-5 h-5 text-zinc-400" />
-                <span className="[font-family:'Inter',Helvetica] text-zinc-400 text-sm lg:text-base leading-6 whitespace-nowrap">
+                <span className="text-zinc-400 text-sm lg:text-base">
                   info@swiftnine.com
                 </span>
               </div>
-              <div className="flex items-center w-full gap-3">
+
+              <div className="flex items-center gap-3">
                 <PhoneIcon className="w-5 h-5 text-zinc-400" />
                 <a
-                 href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
-  target="_blank"
+                  href="https://api.whatsapp.com/send?phone=447848102776&text=Hello%20SwiftNine%20team.%20I%20would%20like%20to%20inquire%20more%20about%20your%20HK%20Payment%20Solutions"
+                  target="_blank"
                   rel="noopener noreferrer"
-                  className="cursor-pointer [font-family:'Inter',Helvetica] text-zinc-400 hover:text-zinc-200 text-sm lg:text-base leading-6 whitespace-nowrap transition-colors"
+                  className="text-zinc-400 hover:text-zinc-200 transition-colors text-sm lg:text-base"
                 >
                   WhatsApp: +44 7848 102776
                 </a>
               </div>
-              {/* <div className="flex items-center w-full gap-3">
-            <MapPin className="w-5 h-5 text-zinc-400" />
-            <span className="[font-family:'Inter',Helvetica] text-zinc-400 text-sm lg:text-base leading-6 whitespace-nowrap">
-              16192 Coastal Hwy, Lewes, DE 19958, USA.
-            </span>
-          </div>
-          <div className="flex items-center w-full gap-3">
-            <MapPin className="w-5 h-5 text-zinc-400" />
-            <span className="[font-family:'Inter',Helvetica] text-zinc-400 text-sm lg:text-base leading-6 whitespace-nowrap">
-              Sharjah Media City, Al Messaned, Al Mitsannid - Sharjah - United Arab Emirates.
-            </span>
-          </div> */}
             </div>
           </div>
+
+          {/* Column 3: Social Links */}
+         
         </div>
 
         {/* Bottom Footer */}
-        <div className="flex flex-col items-start pt-8 w-full border-t border-[#9767e433]">
-          <p className="w-full text-center [font-family:'Inter',Helvetica] font-normal text-zinc-400 text-xs lg:text-sm leading-5">
-            © 2026 SwiftNine. Turning payment problems into profit
-            opportunities.
+        <div className="pt-8 w-full border-t border-[#9767e433]">
+          <p className="text-center text-zinc-400 text-xs lg:text-sm">
+            © 2026 SwiftNine. Turning payment problems into profit opportunities.
           </p>
         </div>
       </div>

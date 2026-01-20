@@ -13,12 +13,12 @@ export default function Page() {
     <div className="relative w-full overflow-hidden bg-black">
       {/* Fixed Header */}
       <div className="fixed top-0 left-0 z-50 flex flex-col items-start w-full">
-        <AlertBar />
+        {/* <AlertBar /> */}
        <Nav/>
       </div>
 
       {/* Critical above-the-fold (SSR for fast LCP) */}
-      <div className="relative w-full lg:pt-[50px] pt-[70px]">
+      <div className="relative w-full lg:pt-[0px] pt-[70px]">
         <HeroBannerSection />
         <TestimonialsSection />
       </div>
