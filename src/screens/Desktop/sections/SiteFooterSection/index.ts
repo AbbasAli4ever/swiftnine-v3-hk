@@ -1,1 +1,1 @@
-export { SiteFooterSection } from "./SiteFooterSection";
+export { default as SiteFooterSection } from "./SiteFooterSection";

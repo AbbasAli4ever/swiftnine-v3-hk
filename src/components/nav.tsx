@@ -10,7 +10,7 @@ import { Modal } from "./ui/Modal";
    return (
     <>
      <nav
-          className="flex items-center justify-between px-1 sm:px-8 md:px-12 lg:px-[100px] py-3 w-full z-50 bg-[#ffffff0d] backdrop-blur-md"
+          className="flex items-center justify-between px-4 sm:px-8 md:px-12 lg:px-[100px] py-3 w-full z-50 bg-[#ffffff0d] backdrop-blur-md"
         >
           <div className="flex items-center gap-3">
             <Image
